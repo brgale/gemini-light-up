@@ -1464,10 +1464,10 @@ class LightUpApp {
 
     if (drawStyle === 'cycle') {
       // empty -> bulb -> cross -> empty
-      // Never drag-paint bulbs on mouse movement during a click; only allow drag-sweeping crosses or erasing
+      // Allow click & drag for placing lights on valid non-clashing squares (wouldClashWithExistingBulb blocks side-by-side slips)
       if (!this.bulbs.has(key) && !this.crosses.has(key)) {
         this.setCellState(r, c, 'bulb');
-        this.dragAction = null;
+        this.dragAction = 'bulb';
       } else if (this.bulbs.has(key)) {
         this.setCellState(r, c, 'cross');
         this.dragAction = 'cross';
@@ -1481,7 +1481,7 @@ class LightUpApp {
         this.dragAction = 'erase';
       } else {
         this.setCellState(r, c, 'bulb');
-        this.dragAction = null;
+        this.dragAction = 'bulb';
       }
     } else if (drawStyle === 'cross') {
       if (this.crosses.has(key)) {
