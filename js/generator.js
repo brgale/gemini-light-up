@@ -1,6 +1,7 @@
 /**
  * Akari / Light Up Procedural Puzzle Generator
- * Generates unique-solution puzzles offline with rotational symmetry and difficulty levels.
+ * Generates unique-solution puzzles offline with Nikoli-style rotational symmetry,
+ * geometric wall motifs, and balanced clue distributions.
  */
 
 class AkariGenerator {
@@ -15,7 +16,7 @@ class AkariGenerator {
 
   static getSeedForDate(dateStr) {
     // dateStr: "YYYY-MM-DD"
-    let h = 53;
+    let h = 79;
     for (let i = 0; i < dateStr.length; i++) {
       h = (Math.imul(31, h) + dateStr.charCodeAt(i)) | 0;
     }
@@ -26,42 +27,79 @@ class AkariGenerator {
     const rng = seed !== null && seed !== undefined ? this.seededRng(seed) : Math.random;
 
     const area = width * height;
-    const wallRatio = width <= 7 ? 0.22 : (width <= 10 ? 0.24 : (width <= 14 ? 0.26 : 0.275));
+    const wallRatio = width <= 7 ? 0.21 : (width <= 10 ? 0.22 : (width <= 14 ? 0.225 : 0.215));
     const targetWalls = Math.floor(area * wallRatio);
     const maxAttempts = 50;
 
     const dirs = [[0, -1], [0, 1], [-1, 0], [1, 0]];
 
+    // Nikoli-inspired geometric motifs (bars, diagonal stairsteps, L-corners, pillars)
+    const motifs = [
+      [[0, 0]],
+      [[0, 0], [0, 1]],
+      [[0, 0], [1, 0]],
+      [[0, 0], [1, 1]],
+      [[0, 0], [1, -1]],
+      [[0, 0], [1, 0], [0, 1]],
+      [[0, 0], [0, 1], [1, 1]],
+      [[0, 0], [1, 1], [2, 2]],
+      [[0, 0], [0, 1], [0, 2]],
+      [[0, 0], [1, 0], [2, 0]]
+    ];
+
     for (let attempt = 0; attempt < maxAttempts; attempt++) {
       const grid = Array.from({ length: height }, () => Array(width).fill(-1));
       let currentWalls = 0;
 
-      // 1a. Seed symmetric random walls first (48% of target) so natural clusters form
-      const initialTarget = Math.floor(targetWalls * 0.48);
+      // 1a. Place symmetric Nikoli motifs first so walls form clean architectural clusters & diagonals
+      const motifTarget = Math.floor(targetWalls * (width >= 14 ? 0.72 : 0.60));
       let tries = 0;
-      const maxWallTries = targetWalls * 6;
-      while (currentWalls < initialTarget && tries < maxWallTries) {
+      const maxWallTries = targetWalls * 8;
+      const motifPoolLen = width <= 7 ? 5 : motifs.length;
+
+      while (currentWalls < motifTarget && tries < targetWalls * 5) {
         tries++;
         const r = Math.floor(rng() * height);
         const c = Math.floor(rng() * width);
-        const sr = height - 1 - r;
-        const sc = width - 1 - c;
+        const m = motifs[Math.floor(rng() * motifPoolLen)];
+        const cellsToAdd = [];
+        let ok = true;
 
-        if (grid[r][c] === -1 && grid[sr][sc] === -1) {
-          grid[r][c] = -2;
-          grid[sr][sc] = -2;
-          currentWalls += (r === sr && c === sc) ? 1 : 2;
+        for (let k = 0; k < m.length; k++) {
+          const mr = r + m[k][0];
+          const mc = c + m[k][1];
+          if (mr < 0 || mr >= height || mc < 0 || mc >= width) {
+            ok = false;
+            break;
+          }
+          const sr = height - 1 - mr;
+          const sc = width - 1 - mc;
+          if (grid[mr][mc] !== -1 || grid[sr][sc] !== -1) {
+            ok = false;
+            break;
+          }
+          cellsToAdd.push([mr, mc], [sr, sc]);
+        }
+        if (!ok) continue;
+
+        for (let k = 0; k < cellsToAdd.length; k++) {
+          const pr = cellsToAdd[k][0];
+          const pc = cellsToAdd[k][1];
+          if (grid[pr][pc] === -1) {
+            grid[pr][pc] = -2;
+            currentWalls++;
+          }
         }
       }
 
-      // 1b. Break long horizontal and vertical corridors so no wide-open strips remain (max corridor 5-6)
+      // 1b. Gentle corridor breaking only for very long hallways (8-11+ cells)
       if (width >= 10) {
         for (let r = 0; r < Math.ceil(height / 2); r++) {
           let run = 0;
           for (let c = 0; c < width; c++) {
             if (grid[r][c] === -1) run++;
             else run = 0;
-            if ((run >= 5 && rng() < 0.55) || run >= 7) {
+            if ((run >= 8 && rng() < 0.45) || run >= 11) {
               const sr = height - 1 - r;
               const sc = width - 1 - c;
               if (grid[r][c] === -1 && grid[sr][sc] === -1) {
@@ -78,7 +116,7 @@ class AkariGenerator {
           for (let r = 0; r < height; r++) {
             if (grid[r][c] === -1) run++;
             else run = 0;
-            if ((run >= 5 && rng() < 0.55) || run >= 7) {
+            if ((run >= 8 && rng() < 0.45) || run >= 11) {
               const sr = height - 1 - r;
               const sc = width - 1 - c;
               if (grid[r][c] === -1 && grid[sr][sc] === -1) {
@@ -92,7 +130,7 @@ class AkariGenerator {
         }
       }
 
-      // 1c. Top up to targetWalls
+      // 1c. Top up to targetWalls with symmetric pillars
       while (currentWalls < targetWalls && tries < maxWallTries) {
         tries++;
         const r = Math.floor(rng() * height);
@@ -107,10 +145,11 @@ class AkariGenerator {
         }
       }
 
-      // 2. Place bulbs preferring wall-adjacent positions so clues naturally form 2s, 3s, and 4s
-      // and allow the majority of black walls (~62-68%) to remain unnumbered (B)
+      // 2. Balanced bulb placement with intentional 0-clue anchor zones
       const whiteCells = [];
       const adjWallScore = new Int8Array(area);
+      const wallList = [];
+
       for (let r = 0; r < height; r++) {
         for (let c = 0; c < width; c++) {
           if (grid[r][c] === -1) {
@@ -122,14 +161,10 @@ class AkariGenerator {
               if (nr >= 0 && nr < height && nc >= 0 && nc < width && grid[nr][nc] === -2) aw++;
             }
             adjWallScore[idx] = aw;
+          } else {
+            wallList.push([r, c]);
           }
         }
-      }
-
-      // Shuffle first for variety among equal-length LOS cells
-      for (let i = whiteCells.length - 1; i > 0; i--) {
-        const j = Math.floor(rng() * (i + 1));
-        [whiteCells[i], whiteCells[j]] = [whiteCells[j], whiteCells[i]];
       }
 
       const losMap = {};
@@ -148,25 +183,72 @@ class AkariGenerator {
         losMap[idx] = los;
       }
 
-      // Satisfy constrained cells first
+      // Reserve ~8% of eligible walls as 0-clue anchor candidates so boards start with natural 0s
+      const forbidden = new Set();
+      for (let i = wallList.length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [wallList[i], wallList[j]] = [wallList[j], wallList[i]];
+      }
+
+      const zeroGoal = Math.floor(wallList.length * 0.08);
+      let zeroSeeded = 0;
+      for (let i = 0; i < wallList.length && zeroSeeded < zeroGoal; i++) {
+        const wr = wallList[i][0], wc = wallList[i][1];
+        const neigh = [];
+        let canZero = true;
+        for (let d = 0; d < 4; d++) {
+          const nr = wr + dirs[d][0], nc = wc + dirs[d][1];
+          if (nr >= 0 && nr < height && nc >= 0 && nc < width && grid[nr][nc] === -1) {
+            const nidx = nr * width + nc;
+            let alt = 0;
+            for (let q = 0; q < losMap[nidx].length; q++) {
+              const candIdx = losMap[nidx][q];
+              if (candIdx !== nidx && !forbidden.has(candIdx)) alt++;
+            }
+            if (alt < 2) {
+              canZero = false;
+              break;
+            }
+            neigh.push(nidx);
+          }
+        }
+        if (canZero && neigh.length >= 2) {
+          for (let q = 0; q < neigh.length; q++) forbidden.add(neigh[q]);
+          zeroSeeded++;
+        }
+      }
+
+      // Shuffle white cells for variety, then satisfy most constrained cells first
+      for (let i = whiteCells.length - 1; i > 0; i--) {
+        const j = Math.floor(rng() * (i + 1));
+        [whiteCells[i], whiteCells[j]] = [whiteCells[j], whiteCells[i]];
+      }
       whiteCells.sort((a, b) => losMap[a].length - losMap[b].length);
 
       const bulbs = new Set();
       const lit = new Set();
-      const forbidden = new Set();
       let stuck = false;
 
       for (let i = 0; i < whiteCells.length; i++) {
         const targetCell = whiteCells[i];
         if (lit.has(targetCell)) continue;
 
-        const cand = losMap[targetCell].filter(k => !forbidden.has(k));
+        let cand = losMap[targetCell].filter(k => !forbidden.has(k));
         if (cand.length === 0) {
-          stuck = true;
-          break;
+          // Allow overriding a reserved 0-zone neighbor if needed to guarantee illumination
+          cand = losMap[targetCell].filter(k => {
+            for (let q = 0; q < losMap[k].length; q++) {
+              if (bulbs.has(losMap[k][q])) return false;
+            }
+            return true;
+          });
+          if (cand.length === 0) {
+            stuck = true;
+            break;
+          }
         }
 
-        cand.sort((a, b) => (adjWallScore[b] * 4 - losMap[b].length * 0.2) - (adjWallScore[a] * 4 - losMap[a].length * 0.2));
+        cand.sort((a, b) => (adjWallScore[b] * 2.4 - losMap[b].length * 0.15) - (adjWallScore[a] * 2.4 - losMap[a].length * 0.15));
 
         const chosen = cand[Math.floor(rng() * Math.min(2, cand.length))];
         bulbs.add(chosen);
@@ -194,7 +276,6 @@ class AkariGenerator {
         }
       }
 
-      // Helper to verify that adding symmetric walls does not block all illumination for any white cell
       const allLitByBulbs = () => {
         const litSet = new Set();
         for (const b of bulbs) {
@@ -220,7 +301,7 @@ class AkariGenerator {
 
       // 4. Resolve undetermined regions using fast propagation so the board is cleanly human-solvable
       let solver;
-      const maxRounds = area >= 600 ? 15 : 10;
+      const maxRounds = area >= 600 ? 16 : 10;
       const maxFixesPerRound = area >= 600 ? 4 : 2;
 
       for (let round = 0; round < maxRounds; round++) {
@@ -287,21 +368,26 @@ class AkariGenerator {
         }
       }
 
+      const maxPruneNodes = difficulty === 'easy' ? 4 : (difficulty === 'normal' ? 10 : 28);
       solver = new AkariSolver(width, height, grid);
       solver._initFastStructures();
-      const sols = solver.solve(2, 40);
+      const sols = solver.solve(2, maxPruneNodes);
       if (sols.length !== 1) continue;
 
-      // 5. Prune clues aggressively so most black walls (~62-68%) are unnumbered (B) like authentic puzzles,
-      // prioritizing removing redundant 0 and 1 clues while preserving higher anchor clues
+      // 5. Prune clues with balanced retention (~25-30% 0s, ~38-42% 1s, ~20-25% 2s, ~9-13% 3/4s)
       const clueIndices = solver.clues.map((_, i) => i);
-      const clueOrderNoise = clueIndices.map(() => rng() * 1.6);
-      clueIndices.sort((a, b) => (solver.clues[a].clue + clueOrderNoise[a]) - (solver.clues[b].clue + clueOrderNoise[b]));
+      const priorityWeight = (val) => {
+        if (val === 0) return 0.90;
+        if (val === 1) return 0.65;
+        if (val === 2) return 0.50;
+        return 1.80;
+      };
+      const clueOrderNoise = clueIndices.map(() => rng() * 1.35);
+      clueIndices.sort((a, b) => (priorityWeight(solver.clues[a].clue) + clueOrderNoise[a]) - (priorityWeight(solver.clues[b].clue) + clueOrderNoise[b]));
 
       const pruneRatio = difficulty === 'hard' ? 0.76 : (difficulty === 'normal' ? 0.68 : 0.65);
       const pruneTarget = Math.floor(clueIndices.length * pruneRatio);
-      const maxPruneNodes = difficulty === 'easy' ? 2 : (difficulty === 'normal' ? 6 : 24);
-      const maxTests = area >= 1200 ? Math.min(260, clueIndices.length) : clueIndices.length;
+      const maxTests = area >= 1200 ? Math.min(280, clueIndices.length) : clueIndices.length;
       let pruned = 0;
 
       for (let i = 0; i < maxTests && pruned < pruneTarget; i++) {

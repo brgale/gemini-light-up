@@ -608,7 +608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1",
     "width": 7,
     "height": 7,
-    "task": "c3cBc2b2hBaBh1b2cBc2c",
+    "task": "c2dBB1k1cBk112dBc",
     "puzzleID": "8046975"
   },
   {
@@ -618,7 +618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #2",
     "width": 7,
     "height": 7,
-    "task": "b2dBf1d0c1B1c1dBf1d1b",
+    "task": "dBcBb0aBf0g1fBa2b2c1d",
     "puzzleID": "8047128"
   },
   {
@@ -628,7 +628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #3",
     "width": 7,
     "height": 7,
-    "task": "bB1fBBa1dBd2a2dBd2a21fBBb",
+    "task": "dBaBe2f0c2a0cBf3eBa3d",
     "puzzleID": "8047224"
   },
   {
@@ -638,7 +638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #4",
     "width": 7,
     "height": 7,
-    "task": "Ba1BdBb3g2Bg2Bg1bBdBBa1",
+    "task": "aBB1oB1Ba3aBaBB2o1B0a",
     "puzzleID": "8048169"
   },
   {
@@ -648,7 +648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #5",
     "width": 7,
     "height": 7,
-    "task": "bBe2c0f1BBe1B0f3c1eBb",
+    "task": "dBaBd2Bf3iBf20dBaBd",
     "puzzleID": "8049371"
   },
   {
@@ -658,7 +658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #6",
     "width": 7,
     "height": 7,
-    "task": "aBd0fBa3cBBBe2BBc2aBfBd1a",
+    "task": "eBBa20a2b1eBg2eBb0a1BaBBe",
     "puzzleID": "8049771"
   },
   {
@@ -668,7 +668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7",
     "width": 7,
     "height": 7,
-    "task": "10fB1lBc1l2Bf0B",
+    "task": "d1BkBa3BcBcB2aBk01d",
     "puzzleID": "8050174"
   },
   {
@@ -678,7 +678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #8",
     "width": 7,
     "height": 7,
-    "task": "f1Ba2e3BaBkBaB1e2a2Bf",
+    "task": "a2B0f0j1e2j1fBBBa",
     "puzzleID": "8050687"
   },
   {
@@ -688,7 +688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #1",
     "width": 7,
     "height": 7,
-    "task": "2g3aBiBbBB3bBi2aBgB",
+    "task": "Bg3aBdBa1e3aBe2a2d1aBgB",
     "puzzleID": "8046967"
   },
   {
@@ -698,7 +698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #2",
     "width": 7,
     "height": 7,
-    "task": "a2e2i2bBb1a1bBb2i2e2a",
+    "task": "a3eBa3cB0sBBc4aBeBa",
     "puzzleID": "8047120"
   },
   {
@@ -708,7 +708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #3",
     "width": 7,
     "height": 7,
-    "task": "aBgBc1a21cBg1cB2a1cBg2a",
+    "task": "a2bBeBeBaB3i2Ba0eBeBbBa",
     "puzzleID": "8047265"
   },
   {
@@ -718,7 +718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4",
     "width": 7,
     "height": 7,
-    "task": "aBd1h1B11k10BBh1d1a",
+    "task": "aBbBc1111f1k1fBB01c1bBa",
     "puzzleID": "8047376"
   },
   {
@@ -728,7 +728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #5",
     "width": 7,
     "height": 7,
-    "task": "f1cBc2b2eBa3e2b2cBc1f",
+    "task": "2cBe1BfB0bBc3b1BfBBeBcB",
     "puzzleID": "8049279"
   },
   {
@@ -738,7 +738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #6",
     "width": 7,
     "height": 7,
-    "task": "eBc4dBdB1gB1dBd3cBe",
+    "task": "aBb11aBa3zc3aBa1BbBa",
     "puzzleID": "8050640"
   },
   {
@@ -748,7 +748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #1",
     "width": 7,
     "height": 7,
-    "task": "b2b1Be1fBa2e1aBfBeBBb2b",
+    "task": "0aBaBa2b02iBg2i10bBaBaBa1",
     "puzzleID": "8046974"
   },
   {
@@ -758,7 +758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #2",
     "width": 7,
     "height": 7,
-    "task": "dBBc13cBa2eBc1e1a2cBBc20d",
+    "task": "1l1aBBe2a4aBe30aBl1",
     "puzzleID": "8047120"
   },
   {
@@ -768,7 +768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #3",
     "width": 7,
     "height": 7,
-    "task": "aBBg2b11i0i11b2g1Ba",
+    "task": "Bk1Bh20a1Bh11k1",
     "puzzleID": "8047225"
   },
   {
@@ -778,7 +778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #4",
     "width": 7,
     "height": 7,
-    "task": "e2g2B2aBm1aBB2g2e",
+    "task": "e0c2i1b1Ba0Bb2i1cBe",
     "puzzleID": "8047602"
   },
   {
@@ -788,7 +788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #5",
     "width": 7,
     "height": 7,
-    "task": "cB1c1eBc0k2c2e2c0Bc",
+    "task": "cBBBa0bBb1gBe2g2bBbBaBB1c",
     "puzzleID": "8047692"
   },
   {
@@ -798,7 +798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #6",
     "width": 7,
     "height": 7,
-    "task": "cBBa2b0e1h3hBeBbBa20c",
+    "task": "a2eBBdBaBg3aBg1aBdB1e2a",
     "puzzleID": "8047779"
   },
   {
@@ -808,7 +808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #7",
     "width": 7,
     "height": 7,
-    "task": "d2bBh1BbBgBb22h1bBd",
+    "task": "BBBf3e4qBe0fBBB",
     "puzzleID": "8047946"
   },
   {
@@ -818,7 +818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #8",
     "width": 7,
     "height": 7,
-    "task": "Bb1aBBg2c1aBg2a3cBgBBaBbB",
+    "task": "dBd3bBb2d0gBd0b1b2dBd",
     "puzzleID": "8048309"
   },
   {
@@ -828,7 +828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #9",
     "width": 7,
     "height": 7,
-    "task": "Ba2c1f1d1BbBcBbB1d1fBc2aB",
+    "task": "i11Bf00i21f2BBi",
     "puzzleID": "8048389"
   },
   {
@@ -838,7 +838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #10",
     "width": 7,
     "height": 7,
-    "task": "a2b1hBBhBaBh2Bh3bBa",
+    "task": "aBa1aB12cBe0m2e2cB1BaBaBa",
     "puzzleID": "8050871"
   },
   {
@@ -848,7 +848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #1",
     "width": 10,
     "height": 10,
-    "task": "d2gBd01b2dBa1eBdBeBB1a11a1BBeBd1e0aBd1bB2dBgBd",
+    "task": "1f1bBhB1Ba3h3b0B0iBdBi012b0hBaB1Bh1b0fB",
     "puzzleID": "8046969"
   },
   {
@@ -858,7 +858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #2",
     "width": 10,
     "height": 10,
-    "task": "1fBhBB2d2b2bBdBb3d2bBb4bBbBb3d2bBdBb2b2d2BBh2fB",
+    "task": "bBa2jBeBcB0bBd1Bf0e1b1eBfBBd1b2Bc4e1j1a0b",
     "puzzleID": "8047125"
   },
   {
@@ -868,7 +868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3",
     "width": 10,
     "height": 10,
-    "task": "a1dB1cBa3bBbBcBd1fBdBd2aBd1aBd1d1fBdBc2b2bBa1cBBd2a",
+    "task": "e1BcBfBd2BcB0dBgBd2b11b2d1g2d0Bc10dBf1c1Be",
     "puzzleID": "8047220"
   },
   {
@@ -878,7 +878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4",
     "width": 10,
     "height": 10,
-    "task": "b0c2iBf2d2dBdBe2B1BaBBaB101e1d2d2d2fBiBc1b",
+    "task": "iBg0b1fBBaBcBB1b2eBcBBc3eBbB12cBa3BfBb3gBi",
     "puzzleID": "8048466"
   },
   {
@@ -888,7 +888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #5",
     "width": 10,
     "height": 10,
-    "task": "eBb2gBf2bBgBb3aBa2cBBa2bBaB3c2aBa1bBgBbBfBg3b1e",
+    "task": "1a0b3aBdBa3d2bBbBgBiBbBf2bBiBg2b1bBdBaBd2aBb2aB",
     "puzzleID": "8049077"
   },
   {
@@ -898,7 +898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6",
     "width": 10,
     "height": 10,
-    "task": "d2aBBfB2c2a2bBg2eBaBaBBdBBBBdB2aBaBeBg2b2aBc3Bf1Ba2d",
+    "task": "b3aBaBd2cB2kBj0B1BnB11Bj2kB2cBdBa1aBb",
     "puzzleID": "8049175"
   },
   {
@@ -908,7 +908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #7",
     "width": 10,
     "height": 10,
-    "task": "a1c2aBBeBa1b3dBbBfBa2bB2aBaBcBb1cBaBaBBb4aBf3bBdBb3aBeB2aBc3a",
+    "task": "d1b2i1dBb0cBeBbBb2B2aBhBaBB2bBb1eBcBb2d0i1b2d",
     "puzzleID": "8049679"
   },
   {
@@ -918,7 +918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #8",
     "width": 10,
     "height": 10,
-    "task": "aBbBbB2eBdBdBi0aB1aBa3cBc1Bc1c2aBa11aBi1dBdBe2Bb1bBa",
+    "task": "aBk2B1cBdBa0Bh1d1dBa3b0a1dBdBhBBa0dBc2BBk1a",
     "puzzleID": "8050282"
   },
   {
@@ -928,7 +928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #9",
     "width": 10,
     "height": 10,
-    "task": "dBk1c2aBa2b11b1BaBcBdBa2cBBc3a2dBc1aB1b11b1aBa2c1kBd",
+    "task": "hBBb2a3c2cBe1d1aBaBfBjBf1aBa2dBe0c1c1a0bBBh",
     "puzzleID": "8050539"
   },
   {
@@ -938,7 +938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #10",
     "width": 10,
     "height": 10,
-    "task": "Bc1a1e1d3dBbBhBb3aBa2aBa2cBBcBaBa1aBaBb2hBbBd4d1eBaBc1",
+    "task": "BdBBaB1c21BaBBeBaBgBm0b2m2g2aBe1BaBB1c0BaBBd1",
     "puzzleID": "8050783"
   },
   {
@@ -948,7 +948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #1",
     "width": 10,
     "height": 10,
-    "task": "c2cBa2fBc2dBhBgBaBa3a2B1Ba3aBaBg1hBdBc2f2a1c2c",
+    "task": "b2j4eB0a2a2cBBc2BBc1d1j1d1c1BBcB1cBaBa2BeBj1b",
     "puzzleID": "8046978"
   },
   {
@@ -958,7 +958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #2",
     "width": 10,
     "height": 10,
-    "task": "e3d2bBdBfBBg1cB2BB2aBb1d1bBaBBB11cBg1Bf1dBb2d1e",
+    "task": "g2aBd1BBbBBd1bBBh1gBB2bB2BgBh1BbBdBBbB12d0aBg",
     "puzzleID": "8047121"
   },
   {
@@ -968,7 +968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #3",
     "width": 10,
     "height": 10,
-    "task": "e2Ba2Ba1bBa2g1d11fBbBBB1aBh1aBBBBb1f1Bd2gBa1bBaB1aB1e",
+    "task": "aBa01c1d1B1k0Bd2d0jB2jBdBd10k111dBc0Ba1a",
     "puzzleID": "8047213"
   },
   {
@@ -978,7 +978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #4",
     "width": 10,
     "height": 10,
-    "task": "dBBbBeBb31d2eBdBaBaBa2BBaBjBaBB2a0aBaBdBe2d1Bb2eBb2Bd",
+    "task": "gBBg2BBBa1eBc2l11hB1l2cBe2aBBBBgB0g",
     "puzzleID": "8047466"
   },
   {
@@ -988,7 +988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #5",
     "width": 10,
     "height": 10,
-    "task": "dBb3aB0dBcBa1bBc2bBbBaBc2aBb3h2bBaBcBaBbBb3cBb3a2cBdBBaBb0d",
+    "task": "BpBa3dB3aBBb2k0BBhB1Bk2b1BaB2dBa0pB",
     "puzzleID": "8048614"
   },
   {
@@ -998,7 +998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #6",
     "width": 10,
     "height": 10,
-    "task": "0dBc1d11gBeB1bBcB2bBdBf3dBb11c1b12eBgB2dBc2dB",
+    "task": "gBBb0a1c1aBhBBaB1BBa2j2d0jBa10B1aB1hBaBc1aBbB1g",
     "puzzleID": "8048699"
   },
   {
@@ -1008,7 +1008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #7",
     "width": 10,
     "height": 10,
-    "task": "d1k2dBaBbBa1BdBdBb3bBa2a2Ba1aBb2bBd1dB1aBbBaBdBk2d",
+    "task": "BB1hBeBB22bBa0g0dBh2d2hBd0g2a0b2BBBeBhBBB",
     "puzzleID": "8049592"
   },
   {
@@ -1018,7 +1018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #1",
     "width": 10,
     "height": 10,
-    "task": "aBbBaBf2bBa2eBb4d1e2B1BbBdBBdBbB111eBd2bBeBa2bBfBaBb2a",
+    "task": "Bb1a1BaBiBa2bBbBB1aBeBaBb2d0Bd2Bd1bBaBeBaBBBb1b1aBiBa11aBbB",
     "puzzleID": "8046977"
   },
   {
@@ -1028,7 +1028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #2",
     "width": 10,
     "height": 10,
-    "task": "dBdBb1d1BdBaBgBd3a2bBa2h3aBb2a2dBg3aBdB1d1bBdBd",
+    "task": "hBb2e1BBBBc22bBhBb1eB1bB1eBbBh2bBBc2BBB1e0bBh",
     "puzzleID": "8047129"
   },
   {
@@ -1038,7 +1038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #3",
     "width": 10,
     "height": 10,
-    "task": "d2fBaBa3e2b3cB2eBBcBc2bBa21aBb2cBcB3eB1cBbBe3aBa3fBd",
+    "task": "d1BaBBiBBa1iBg22aBcBf2cBa0BgBi0aB2iBBaBBd",
     "puzzleID": "8047220"
   },
   {
@@ -1048,7 +1048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #4",
     "width": 10,
     "height": 10,
-    "task": "eBBBf4c1c1Bc1fBdBa1bB1bBBB1bBBb2aBdBfBcB2c2c2fBB2e",
+    "task": "0fBc1a1aBb12e0g1a1d1e1bBBbBeBd0aBgBeB2b1aBaBcBf2",
     "puzzleID": "8048078"
   },
   {
@@ -1058,7 +1058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #5",
     "width": 10,
     "height": 10,
-    "task": "bBBc2Be1d1dBb1gBaBb1BcBBfB1c0Bb2a3gBbBd2dBe1Bc21b",
+    "task": "aBaBBBaBa1bBf0c1gB1a3f1fBBB0fBf1aB2gBc1f2bBaBaBBBaBa",
     "puzzleID": "8048797"
   },
   {
@@ -1068,7 +1068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #6",
     "width": 10,
     "height": 10,
-    "task": "d2b2bBdBb3eBBc2dBdBa1Bc2fBcB1a1d2dBcBBe0bBd2b1bBd",
+    "task": "gB1f1BaBc3aBBaBBbBgBe2aBdBaBe3gBbBBaB2a1cBa3BfBBg",
     "puzzleID": "8048880"
   },
   {
@@ -1078,7 +1078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #7",
     "width": 10,
     "height": 10,
-    "task": "aBdBBaBbBb3bBcBaBbBfBe3bBbBa2b4aBb2bBeBfBbBa1cBb2bBbBaB2d1a",
+    "task": "f01dBb1aBaBa00fBgBiBdBiBg1f10aBaBa3b1d1Bf",
     "puzzleID": "8049911"
   },
   {
@@ -1088,7 +1088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #8",
     "width": 10,
     "height": 10,
-    "task": "aBeBaBd3Ba3gBhBg0BBaBaB21Ba2aBBBg2hBg2aB1dBaBe0a",
+    "task": "g3aBdBcBb2BBe1f1a1fBBfBBf1aBfBe3B1bBcBdBa3g",
     "puzzleID": "8049995"
   },
   {
@@ -1098,7 +1098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #9",
     "width": 10,
     "height": 10,
-    "task": "c3b1aBBd2gBaBBcBc1aBcBa1BaBj2aB3a0cBa3cBcBBa2gBdBBa3bBc",
+    "task": "i1a0eBbBBb2B2iBi0b1BbBiBiB11b0Bb2e2aBi",
     "puzzleID": "8050388"
   },
   {
@@ -1108,7 +1108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #1",
     "width": 14,
     "height": 14,
-    "task": "B2c1cBBaBc3dBeBeBc2aBf3aBaBd2a2aBa3aBBdB1dBd3g2aBBcB2bBBcBBaBg3d1dBBdBBaBa4aBaBdBa3a3f2aBcBeBe2dBcBaBBcBc11",
+    "task": "h0i1B1e1j00dB1Bd1cBBgBBcBaBg1aBBb1gBb22bB0bBgBb0Ba1gBaBcBBg1BcBd1B2dB2jBe2B1i1h",
     "puzzleID": "8047029"
   },
   {
@@ -1118,7 +1118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2",
     "width": 14,
     "height": 14,
-    "task": "2a2bBBbBaBfBaBa3cBeBbBbBa2eBa3fBBBd0cBb2b2aBdBe1a3bBaBbBd2bBaBb3aBe1dBaBb1bBcBdB1Bf1a1eBaBbBb1e0cBa1aBfBa3bBBb2a1",
+    "task": "Bf1aBcB1fBd2kBcBBBb2B2c0cBaBBBeBdBb2g1cBgBdBg2c2gBb2dBeBB2aBcBcBB2bBBBc2kBd2fB1c1aBf1",
     "puzzleID": "8047114"
   },
   {
@@ -1128,7 +1128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #3",
     "width": 14,
     "height": 14,
-    "task": "a1e1Bd1dBcB1BgBdBe2dB1dBa2b1a0Bd4d0bBBeBBBd2cBBaBbBa1BcBdBBBeB1b2d4dBBaBbBaBd1BdBeBdBgB1Bc2d1dB1e1a",
+    "task": "jBh3dBBa0c0bBBfBg1aBcBa1gB2dBc1a01BB2cBe1aBf2aBeBc1BBB1aBc1dB1gBaBcBaBgBf00b2cBa3Bd2hBj",
     "puzzleID": "8047220"
   },
   {
@@ -1138,7 +1138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #4",
     "width": 14,
     "height": 14,
-    "task": "BaBbBa2bB1e2BcBBcBd1Bd3a0eBdBe2BbB1e3a1c2bBc3e2d0c2bBc2dBeBcBbBcBa1e21b1BeBdBe3aBdBBdBcB2cB2eBBbBaBb1aB",
+    "task": "a1bBBBa0B1gBBgBa1b1g2e0cBh1Bb11mBBaBBBiBBb2BbB1i10BaBBmB1b10h2cBeBg1b0a2gB1gBBBaBBBb0a",
     "puzzleID": "8047995"
   },
   {
@@ -1148,7 +1148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #5",
     "width": 14,
     "height": 14,
-    "task": "BdBeBf2d1aB0BdBaBb2d1BbBe2Bb2a2cBBe3bB3d11b3eB1eBdBeBBeBbBBd2BbBeBBcBaBb1BeBb2Bd2bBaBd2BBa2d2fBeBdB",
+    "task": "Bc0b2fBfBBeBcBcBbBaBj0B2gBa0aBbBa1d2c1b0a1gBcB0cBgBaBb1cBd3aBbBa2aBg3BBjBa3b0cBcBe11fBfBb1cB",
     "puzzleID": "8048978"
   },
   {
@@ -1158,7 +1158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #6",
     "width": 14,
     "height": 14,
-    "task": "eBd2bBaBb0aB1bBa2d1BdBhBfBBBB11Bb2aBd1eBBd2eBBa2d1dBd3aBBeBdBBe2dBaBb1B0B1BBfBh2d12dBa2bBBaBbBaBbBd2e",
+    "task": "b0j2bBB2cBbBBbBfB0e1gBe1cBn3cBf1BBa3aBBb1BbBBa3aB1BfBcBn1c1e1g1e0BfBb2Bb1cB20bBjBb",
     "puzzleID": "8049475"
   },
   {
@@ -1168,7 +1168,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #1",
     "width": 14,
     "height": 14,
-    "task": "dBfBf3a2d2b1bBc1Bc3dBd2aB2f1BbBaBb1b3b1dBdBbBaBb1BfB1bBaBb2dBd0b2b1bBa0b2BfBBaBd0d2cB1c1b1bBdBaBf2fBd",
+    "task": "bBiBb4fBa2aBc3Ba1dBhBe3g1f2h0a0bBbBBd1b1aBBBBa1b1dB1bBbBa1h1f1g0e1h0dBa1BcBaBaBf2b1i2b",
     "puzzleID": "8046966"
   },
   {
@@ -1178,7 +1178,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #2",
     "width": 14,
     "height": 14,
-    "task": "a0bBc2BaBaBeBeBb1bBbBd2hBe4b2a0cBbBbBbBa2d3aBgBaBeBBe2aBg3aBdBaBb2bBb2c2a3b2eBhBdBbBbBbBeBeBaBa21c1b1a",
+    "task": "b2cBiBb12b1a2iB1bBi0fBa0BBcBfBbBgBdBeBBfB0e0d2gBb3fBcBBBaBf1i3bBBi0a0bBBb2i1c1b",
     "puzzleID": "8047119"
   },
   {
@@ -1188,7 +1188,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #3",
     "width": 14,
     "height": 14,
-    "task": "bBeBB1h2cBe1aBf2BfBf1b2d0BBb1a11d1dBcBbBe1c2BB1cBe2bBc3d1d11a3bBB0dBbBf2f1BfBa2eBc1h0BBe1b",
+    "task": "f1Bb2cBcBBg1d1Bk2aBfBhB0d21BB000iBc1e0d3eBcBi1B1BBBBd3BhBfBa2k11d2gB1c0cBbBBf",
     "puzzleID": "8047229"
   },
   {
@@ -1198,7 +1198,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #4",
     "width": 14,
     "height": 14,
-    "task": "c1BB0BcBBdBcBBdBf1c2aBeBd2Bd3BBd2d1BdB1b2a3g1aBcBdBcBaBgBaBb21d01dBdBB1d21dBeBa1cBfBdB2c1dBBc1BBB1c",
+    "task": "1eBBa2kBBc0f3gBB1bBB2eBBd0gBcBa2eB2aBj1fBj3aBBe2a2c3gBdBBe2BBb20Bg1f0c1BkBaBBe0",
     "puzzleID": "8050065"
   },
   {
@@ -1208,7 +1208,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #1",
     "width": 14,
     "height": 14,
-    "task": "d01dBa2fBdBBc2a2d3b1aBbBaBb1cBd1a1a1BBbBbBa2aBd3iBdBB1b121dBiBdBa2aBbBbB1Ba1aBdBc1b1a1b2aBb3d2a2cBBdBfBaBdB1d",
+    "task": "1eBBaBh1cBBaBkBb1h2Ba4b0iBa3b0c1BbBBBgB1a2aB1BBBB0B0BaBaBBgBBBbBBc1b4a3iBb3aB2hBbBk0aBBcBhBaB1e0",
     "puzzleID": "8051172"
   },
   {
@@ -1218,7 +1218,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #2",
     "width": 14,
     "height": 14,
-    "task": "1cBd1cBc2a3a2b2g2c1BhBaBBcBaBaBbB1cBb2a2a2cBc1fBa2dBfBdBa2fBc3c2aBa2bBcBBbBaBaBc1Ba2h1BcBg2b0aBaBcBc1dBc2",
+    "task": "b10g1h1aB1d0e0b1c0aBd1bBBe4h1BhBb0BBeBBbBjBb0BeBBBbBhBBh3eB1b1dBa1cBb0e3d10aBh2gBBb",
     "puzzleID": "8052180"
   },
   {
@@ -1228,7 +1228,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #3",
     "width": 14,
     "height": 14,
-    "task": "aBBe2Bb1gBc2aBgBbBaBBcBa2d1a2b3cBBBBaBeB2bBbBdBaBaBb4aBjBaBb2aBa1dBbBbB2eBaBBBBcBb1aBd2a2cBBaBbBgBaBcBg2bB2eB1a",
+    "task": "f2BmBd2aBaBa1Bd3h12cBd1g0aBBBbBaBBfBgBB0aBb1BbBa0BBg3fBBa1bBBBaBg0d2c20h0dB1aBaBa1dBm11f",
     "puzzleID": "8052687"
   },
   {
@@ -1238,7 +1238,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #4",
     "width": 14,
     "height": 14,
-    "task": "c1c1a2aBBeBaBe2cBe1e2c2cBaBd2c2dBaBBdBb1c1f2dB1Ba21aBBBdBfBcBb2dBBa3d2cBd1aBc2c3eBeBcBe2a2e1BaBa2c1c",
+    "task": "h11fBb02cBbB3aBgBB10aBB0d1gBdBaBc1cBB1Bq0aBb3aBqB011cBcBaBdBg3dBB2aBBBBg0aBBb2c21bBfB1h",
     "puzzleID": "8052776"
   },
   {
@@ -1248,7 +1248,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #5",
     "width": 14,
     "height": 14,
-    "task": "eBaBa2bBd3a3b2dBd3a2e2Be2dBdBc2b2bBfBb2a2aBBa2aBBBdBaBdBaBdBBBa2a11aBa1bBfBbBbBc2d2dBeB2eBaBdBdBb2a4dBbBaBaBe",
+    "task": "aBaBb1bBBBhBf0e0b0cBbB2g3kBbBaBj3aBcBdBBBaB1bBBa201d1cBa2j1aBbBkBg01b2c1b2eBfBh2B0bBbBaBa",
     "puzzleID": "8053101"
   },
   {
@@ -1258,7 +1258,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #6",
     "width": 14,
     "height": 14,
-    "task": "dBd1dBd3b1aBgBbBb1cBa3d1d1dBaBd0c2d1cBBBa2aBb2aBb2cB2cBb1aBb2aBaBBBcBdBcBd2aBd3dBdBa2cBbBbBgBa3b2d2dBd2d",
+    "task": "iBb1bBB3bBdBf3BBcBj3bB00iBBaB1c0cBaBaBbBbBcBa01hB1aBc0b1b3a1aBc1cBBaBBi0BBbBj1c0B0fBdBb1BBb1b0i",
     "puzzleID": "8053183"
   },
   {
@@ -1268,7 +1268,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #7",
     "width": 14,
     "height": 14,
-    "task": "fBaBb2aBBaB2fBaBc3d3aBb1fBd2gBBbBcBeBaBa1e11aBBf2dBf1BaBBeBa1aBeBc1bBBgBdBf1b1a1d2cBaBf3Ba2BaBb2aBf",
+    "task": "BBBeBbBi2d1dBb2d2Bd1fBBBBfBa1a0fBBBBa1d1a2bBBaB0a2fBaBBaBBb1a2dBaB0BBf2a3aBfBBBBfBd1Bd0bBdBd1i2bBeBB1",
     "puzzleID": "8053273"
   },
   {
@@ -1278,7 +1278,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #8",
     "width": 14,
     "height": 14,
-    "task": "a2dBb1cBc2c2c3b1dBfBeBb2aBhBf3dBc1BBaBa3bBbBdBaBa2BaBaBd2bBb3aBa2BBc1d1fBhBa2bBe2fBd2b1cBcBc1cBb3dBa",
+    "task": "a1aBb01gBeBh3eBb0B1a1a3dBb1BBgBBlBaBB2eBb0BBaBf1aBB1b1e1BBa1l20gBB0bBd1a2a1B0b1eBhBeBgBBbBaBa",
     "puzzleID": "8053699"
   },
   {
@@ -1288,7 +1288,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #9",
     "width": 14,
     "height": 14,
-    "task": "1e2aBcBeBBdB1c2bB2c2hBbBbBb2BaBBfBdBBcBa3bB2d21dBhBdBBd2Bb2aBcBBdBf3BaBBb1b2bBhBcBBb1c1Bd2BeBcBaBe0",
+    "task": "iB0BaBd3bBc1eBc1h3b1e1iBdBdBcBBcBe3bB2d22d2BbBe2cBBcBd0dBiBe1b3h0cBe2c0b4dBaBBBi",
     "puzzleID": "8053783"
   },
   {
@@ -1298,7 +1298,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #10",
     "width": 14,
     "height": 14,
-    "task": "a1dBa2BBdBeBc1bBd1a1b2cBb1aBeBbBa2Ba2bBaBbBdBaBb2b3Bd1aBdBdBdBa2dB1b3bBaBdBb2aBb2aB2aBbBeBa2bBc1bBaBdBb3cBeBd2BBa2d1a",
+    "task": "1cBf2Be0m0a0cB2cBhBaBb2eBb2b0bB1gBaBdBbBBaB0B0B2BBaBBbBdBaBg0BbBb3bBe2bBaBh0cBBc1a1mBe2Bf2cB",
     "puzzleID": "8053876"
   },
   {
@@ -1308,7 +1308,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #11",
     "width": 14,
     "height": 14,
-    "task": "a2bBa2aB1cBfBd1BeBf2b0b2dBjBBBe1e2cBB2aBbBeBBb2BB1bB2eBbBa2BBcBeBeB1Bj1d1b2b2f1eBBdBf1cBBa2a2bBa",
+    "task": "Bd2cBc21d11c0iBi0BBb1b1cBBfBfBb2BaBhBbB1Bc1d1c1B2bBhBaBBbBf0fBBc0bBbBB2i2iBcB1dB2cBcBd1",
     "puzzleID": "8054116"
   },
   {
@@ -1318,7 +1318,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1",
     "width": 25,
     "height": 25,
-    "task": "d0c2aBbBc11d2e11d1cBd1d21b2cBd2cBBBb2aBg1fBBBc2bBb1BcBBd1Bd1f1bBd2Be2eBaBd1aBbBaBcBdBB1cBfBd1Ba4aBBcBa2f3a3b1BaBa2b2bBbBb1BBbBdBeBeBBbBcBBcBdBBd2bBb3d2a1e2dBb3dBd2cBdBd2bBdBe2a1dBb1bBd12d1cBBc2bBBeBeBdBbBB2b1b1bBbBa2aB2bBaBf3aBcBBaBaB2dBfBcBBBdBcBaBb2a1dBaBe4eBBd0b2fBdBBdBBcB1b3bBcBB1fBgBa4b2BBcBd2c1b3BdBdBc2dBBeBdB1cBbBa1c1d",
+    "task": "Bf2gBBBBe1g1gBaBdBa11BBBdBB3cB2bBfBbBh00eBBa0f1dB2gBa0bBhBhBgBg0aBc1aBBgB1e1bBBfBbBB2bBeBa1bBe10dB1a4fB2gBbBfBbBbBb0eB1c2cBaBd0aBh2cBcBe1cBcBeBcBc3h2aBdBa2cBcBBe2bBb1b4f0bBg0BfBaB1d2BeBbBa1eBb10BbBfBBbBeBBg01aBc3a3gBgBh1hBb3aBgBBdBf1aB1e0BhBb2f1b11c2BBdB1BBBa0dBaBgBgBe0BBBg1f1",
     "puzzleID": "8051292"
   },
   {
@@ -1328,7 +1328,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2",
     "width": 25,
     "height": 25,
-    "task": "BaBbBdBdBbBBbB2fB0c1b1a3d1B1bBdB2c1bB2aBfBe2fBd1a1dBdBaBBB1BaB2eBdBBa3cBeBeBBB3bBBbBdBcBcBBBc3Be2dBB2bBBdBb3bBcBBa2d2fBa2d2cB2BBeBdBBBbBc2eBbBe3dBc3cBdBdBBf3dBaBb2BcB2bBaBdBf0Bd2dBcBcBd1e2bBeBcBb1BBd3eB1B1cBdBaBfBdBa12cBb1b1d2BbB1Bd2eBBc1BBc2c1dBb1Bb2B1Be1eBc2aBBdBeBBaBB1BBaBdBd2a2dBf2eBf1aBBb2cBBdBb1B1dBa1bBc2BfBBbB1b2dBd2b2aB",
+    "task": "g2g1fBjBj2c0e4j0gBBaBaBfBg2a1b2d2aBeBeBm0eBcBcBBeBeBd2eBa1aBa1aBBB2bB2dBb1eBBaBcBbBaBb1B1f0f3b0eB1b0cB1iBBcB1dBa1l2bB1dBBg1BhBaBh2BgB1dB1bBlBa1dBBc0Bi12c0bBBeBb1fBf1BBbBaBb2c3a11eBbBd01bB0B1a3aBaBa1eBd1e2eBBcBc0eBm3eBeBaBdBb3a3g0f1a0a0BgBj3e1c1jBjBf1g2g",
     "puzzleID": "8051370"
   },
   {
@@ -1338,7 +1338,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3",
     "width": 25,
     "height": 25,
-    "task": "d0d2d1bBb2bBd1bBf2b2BcBi2dBb1c11d1Bc2d1d2a2cBaBBe1eBaBBbBd1Bc2BcBe1c2bBjBBBBeBBa3d1e1Bc2e1a3aBbBb1BcBd2aBbBe2iBdB1eBdB2b2bBaBa1cBB1bBe2BbBb3a2aBb2eBBaBbBbBa3dBe1dBaBbBbBaBBeBbBaBa2bBbB2eBb21Bc3aBaBb2bBBd1eBBdBiBeBb2a0d3c13bBbBaBaBeBc1Be1d4aB1eBBB1jBbBcBe1c01cBBdBbBBa1eBeBBa2cBa1d0d1c01dB1cBb1dBi1cBBb3fBb0dBb1bBb3d1dBd",
+    "task": "b0b1c1g2d2g1BcBgBd1hBf1cBmBB1aBg2b0cBb1fBeBaBbBc1BBc2c1g1a2jBBcBb11bBgB2g1aBaBBe20a0bBBaBe2g1cBe2BBa3fBaBcBaBgBb4bBBBg1bBcBBhBb2d1hBaBa0a1aBaBhBd0bBh2BcBb3gBBBb0b2gBa2c1a3fBa11Be1cBgBe1a0Bb0a1BeB1aBaBgB1g0b0BbBcBBj2aBg2c0c2B1cBbBaBe1f1b1c0b2gBaB10mBc2fBhBd1gBcB2g3dBg2cBbBb",
     "puzzleID": "8051567"
   },
   {
@@ -1348,7 +1348,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4",
     "width": 25,
     "height": 25,
-    "task": "eBe2d2aBBaB1cBBeBbB2aBdB3c11f1d1bBBaBcBBb1BeBdBdBdBeB2d1fBBaBbBe2aBb1a2a2dBaBbBc2Bc1BdB1d3c2BeBeBBaBBa2cBBb2Bd3dBdBaB2bB1BaBe4dB3eBeBbBdBbBdB1cBe4bBaBb3aBBeBe1cBBBb2aBaBaBbBBBc2eBe2BaBb3aBb3eBc2BdBb3dBbBe1e2Bd3eBaBBBbBBaBdBd3dB2bBBcBaBBaBBe2eB2c2d2Bd1BcB1cBbBaBd2a1a1bBaBeBb1aBBfBd2BeBdBd2d2eB1bBBc2a2Bb1dBfB2c2BdBa1Bb2e2Bc1BaBBaBd2eBe",
+    "task": "a1BdBgBb0iB0c0B1Ba1e1c1b1a1cBBb2cB0bB1n1cBbBaBa1b2gBbBb0BfBjBc1g0e1B1g1gBBfBB0Bg0aBg2fBB1f0f1Bf1BBc1c21h1d2e0a1BbBb1mBBc1b2aBB1B1bBBBeBaBeBaBeB10bBBB10aBbBcBBm1bBbB0aBeBdBhBBcBc010fBBfBfBBBf0g3a1gBBBBf11g0g1B1eBg1cBj0f0BbBb1g3b1aBa0bBcBnBBbBBc0bBBcBa0b1c1e0aB1BBc3Bi1b0gBdBBa",
     "puzzleID": "8052065"
   },
   {
@@ -1358,7 +1358,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5",
     "width": 25,
     "height": 25,
-    "task": "1bBdBc1bBd1g1d1cBd12cBd1d11d3Bd2dBd1fBeBcBb1aBb1dBf2cBb1BbBaBB1cBa1Ba2fBe0Be2aBBdBaBdBeBaBcBa1BaBd0c3b0dBaBb1aBdBBf2b3aBdBb2a3cB1e2Ba3fBBbBBaBaBbBBa1d1bBd1d2Bd2e1BB12eBdB2dBdBbBd1aBBbBa2aBBbBBfBa1Be1BcBa3bBdBaBb3fBBd3aBbBa2d0b2cBd2aBBa2cBa0e2dBaBdB1aBeBBe2fBaBBa1c1BBa0bB3b1c3fBd1bBaBbBc1eBfBdBdBdBBd12d3dBcB1dBcBdBg2dBb2cBd1bB",
+    "task": "cBBh1Bg1dBaBgB1Bf10c0Bg2c1aBBBcBd2dBBb2h3aBBhBbBaBaBhBj2Bb2cBBBBkBg0aBe2a1gBBfB2f2b10a11bBBiBjBa3BBgBeBgBgBa1B3bBc10B0gB1dBh0BaBd2c2d2aBBh3dBBgB1B2c0b3B1aBgBgBeBg10BaBjBiBBbB1a11bBf1Bf10g1aBeBaBg0k2BB1c4bBBj1hBaBa0b2h0Ba1hBb3Bd2dBcB12aBcBgBBc01fBB2gBaBdBgB0hB0c",
     "puzzleID": "8053019"
   },
   {
@@ -1368,7 +1368,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6",
     "width": 25,
     "height": 25,
-    "task": "dB2cBd1d1b2fBcBd2fBcB2dBBdBd1aBd2e1d2aBa2B1d1e2BBBb3bBaBd1BbBa2eBbBcBBdBa2cBb2dBd2cBaBd1B1Bd2bBa3e3cBBBcBd2bBa2aB0bBeBcBB1e2eBc3bBe1b1bBaBa3b3aBaB1eBdBd3aBbBBBd1c1aBdBa1dBaBcBdBBBb3aBd2d2e12aBa1b2aBaBbBb2e1b2cBeBeB1Bc3e1bB2a3aBbBd3cBBBcBe2a2bBdBBBBdBa1cBdBd4b2cBaBdBBc1bBeBaBbBBd2a3b0bBB1Be2d2B2aBa2dBeBd2a1d1dB2dBBcBfBdBc2f1bBdBdBc2Bd",
+    "task": "0g1BgB2b1bBaBa1bBBBBb0a0BBBfBg2cBBgBcBa0eBaBbBa2eBn2hBfBa0cBaBB1BgBnBh1Bb2a2aBBB20gB0bBBBaBdBBgBc0b0b2eB1fBb3aBBa0g2eBBcBBBaBa0mBdBa2bBfBd0BBb2eBbBB1dBf3bBaBd0mBaBaB1BcBBe3g1aBBaBb2fBBeBb1b0c0g1BdBaB0Bb11gB1BB0a1aBb10h1nBg10BBa1cBa0f2hBnBeBaBbBa1e1a1cBgB2c1g1fBB10a1bB1B1bBa1aBb1b1Bg0Bg1",
     "puzzleID": "8054170"
   },
   {
@@ -1378,7 +1378,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7",
     "width": 25,
     "height": 25,
-    "task": "a1b1b1BdBd1d1gBaBd2d1b2g0eBeBBBkBb2aBd1bBaBaB1a1a1f3aBBa3dBdBBBdB2bBd3aBaBdBc1b2fBdBBa4bBdBBdBc2cBBBcBd2dB1e2dBaBa1dBbBbBBBBBd3iBaBBcBc2BdBc3BBb2Bd2b2a2bBaBb3dBdBcBd2d2bBaBbBa3bBdB2bB12cBd2BcBc1BaBi2d2BBB1b2bBdBaBa3dBeBBdBdBcBBBcBcBdBBd1bBaBBd3fBb3cBdBaBaBd3bB1d1BBd1dBaB2aBfBaBaB2aBaBb3d3a2bBkBB3eBe0g1b1dBd0aBg2dBd2dBBb2b1a",
+    "task": "aBBhBgBb2bBBe1c11f1a1d2b1a0e1h0hBd0b1g1h1g2j2c0b0aBBBaB01dBc1j1BdBd0bBBcBdBa1c01k1cB1gBaBBcBaBgB0aBa2cB1h0c1BiBbBB2mBBd1Bg1c2bBaBb1b1a0b3cBgBBdBBmBB1b1iB1c1hBBcBaBaB2gBa1cBBa3gB2c1kB2cBaBd0cB2bBd1dB0jBcBd1B3aBBBa1b1c2jBgBh1gBbBdBhBhBe3aBb1dBa1f1Bc4eBBb2b1gBhBBa",
     "puzzleID": "8054370"
   },
   {
@@ -1388,7 +1388,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8",
     "width": 25,
     "height": 25,
-    "task": "cBBe3d1cB1bBBdBf2aBBbB0d1b2dBBcBdBd2a2aBb2dBfBeBc2dBa1a1b1b3dBa0dBaBBaBbBBdBbBd1aBd2d2aBaBbBfBc12BBbBbBc2c2aBa1bBdBeBbBBbBbBdBd1aBBcBc1a1d2b2a3dBBa2c1dBaBdBdBa12c1b2bB1cBcBbBaBbBcBc1BbBb2c3BaBd4dBaBd4c2aBBd3a3bBd3aBcBcBBaBdBdBbBbB1bBe3dBb1aBa2cBcBb1b2BB1cBfBbBa2aBd1d2aBdBb1d1BbBaBBaBd1a1dBbBbBaBaBdBcBe1f3dBbBaBa1dBd1cB1d2b1dB1bBBaBf1dB1bBBc2dBe12c",
+    "task": "g1d1eBaBBBBhBBBa2B1fBf01B0c1aBhBa1B0fBBi1c31hB1gBdBe3a2cBd0g1BcBBBBBi0d1BcBB2aBi2f1dBhB0BdB2gBb2dB1aBBe2dBaBd0b2eBeB2iBBgBf2h1BBc1c1BBhBf3gBBiB0e2e1b1dBa1d1e1Ba1Bd2bBgBBdBB1hBd0f0i0a1B1cBBdBiBB1BBcB1g2d1c1a2eBd1gBBh1Bc1iB0f2BBaBhBaBc1B01fBf1B1a0B1hBBBBa2eBd1g",
     "puzzleID": "8054615"
   },
   {
@@ -1398,7 +1398,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9",
     "width": 25,
     "height": 25,
-    "task": "b1dBBd2aBaBfBe3fBdBb1B1bBaBB3cBa1e2d1fBd2d1c3dB3b1b2BcBa2bBaBa1BBBi1a3eBa2c2h1b2aBb2aBbBd2bBaBaBe2dBdBcB1bBb2BdB1cB1dBb1c2a1cBBBd1bBa2fBbBbBBcBbBbBh1b1BbBBdBcBBbBaBd1e1d2aBb2BcBdB2bBBbBhBbBbBcBBb3b2fBa2b2d0BBcBa2c2bBdBBcBBdBBbBbBBcBd2d1eBa2aBb2d2b1a1bBa4bBhBc2aBeBaBi3BBBaBaBb2a3c2Bb1bBBdBcBdBdBfBd3e2aBcBB1aBb2BBb2dBf2e1fBaBaBdBBd1b",
+    "task": "f1Bd1cBgBj1c13aB2mBfBaBcBdBa2Bg0bBaBBa2B00BcBbB0bBc1BaBBdBBfBhBbBe1fBBgBBgBd2c3aBe20h1dBfBa2bBa1dBBb3BaBjBBg1bB2BB2fBBBaBB2lBe1B1aBaBe1g2BaBBg2eBaBaBBBeBl0BBaBB0f00BB0b2g2BjBaBBbBBd2aBbBa1f3dBh20e1a1cBdBgBBg12f1e0b1hBfBBdBBaBBc1b00bBc11B1Ba0BaBb2g1Ba2d2cBaBfBmBBa3Bc2jBg3cBdBBf",
     "puzzleID": "8054937"
   },
   {
@@ -1408,7 +1408,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1",
     "width": 25,
     "height": 25,
-    "task": "BcBBBdBdBb1b2a1d3c1e1aBbBaBfBa3d3bBBa1cBbBdBeBcBaBbBa3e1Ba3bBaBbBc1d3c0dBBcBBc2a3dBaBBcB1b2bBBeBf1dBdBBbBa0bBc4eBaBdBdBB1aBBdB1c12a2c2dBb1aBb1a2cBdBfBb2aBd2bB2dBd1eBaBcB1bBBcB2bBBc2aBeBd3d2BbBdBaBb3fBdBcBa1b4aBbBdBc1aB1cB1dBBaBB1d2dBa3e2c2bBaBbB3dBdBf2e2BbBb11cB1aBdBa1c2BcBBdBcBdBc2b1aBb3a21e2aBb3aBcBeBdBbBcBaB2b1dBa2fBaBbBa2e1cBdBa2b2bBdBd1BBcB",
+    "task": "1BBh1g2mB1gBfBaBaBeBe3cBBiB2iB0aBb0hBg1b0fBc3BBa1fBB1BaBa1a1BhBfBb1bBbBb0BfB10e0d2a1a0hBf1aB1Ba3g1gBg3k3b1bBc0e0cBcBcBc1bBBi20iB0i10bBc1cBcBc1eBc2b1b1k2g3gBgBaB0Ba1f1h1aBaBdBe0B1fB2bBbBbBbBf1hB0aBaBa00B1fBa1BBc0fBbBgBhBbBa0BiB3i1Bc0eBeBa1a1fBg11m1g2hBBB",
     "puzzleID": "8051486"
   },
   {
@@ -1418,7 +1418,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2",
     "width": 25,
     "height": 25,
-    "task": "2bBd2Bd2dBBf2aBdBcBb3aBaBc2dBdBBdBdB2h1f3BcBb2a3a2aBBc2BcBb2f3bBBBeB1aBdBaBdBbBBaBbBBBbBcBBaBbBBBBBa4aBb2aBb2eB1dBdBBcBc2BdBBBiBdBd3bBdBd2e2f3aBf1B2d1BbBBf2cBaBdBd2a3dBd3a2cBf1BbBBdB2BfBa2f2e2dBdBbBd3dBi2BBdBBcBc2BdBdBBeBbBaBbBa2aBBBBBb2a2BcBbBBBbBaBBbBd3aBd2aBBeBBBbBf3bBcBBc3BaBa3aBb1cB1fBh1BdBdBBd1d1cBa0aBb3c2dBa1fBBd2dB2dBb1",
+    "task": "h1d1a0eBaBBfBBa1cBc3cBa2f2BBaBBBh1kB1Bg2BaBeBcB1Bg2bB3i1BBe1a3aBeBBcBBB1i2gB13cBcBb0e2aBfBdBdBBj20c1c4cBgBhBBc3aBjBa01cBaBf3g2aBe3bBb2aBaBaBbBbBeBa3gBf3aBc01a3jBa0cBBh0gBcBcBcBBjB1dBd1fBaBe0bBc1cB1BgBi1BB3cBBe3aBa1eBBBi1Bb4gBB1c0e0a0BgBBBkBh101aB1Bf3aBc0cBcBaB2fBBaBeBaBd1h",
     "puzzleID": "8051692"
   },
   {
@@ -1428,7 +1428,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #3",
     "width": 25,
     "height": 25,
-    "task": "2aBBBaBcBd1Be1gBe2e1b1a1bBbBbBfBd1d1g22eBBd1dBaB2b2b2bB1c1d1f2eBBBd3cBb2BdBd21dBa4aB2aBb2cBbBfBcBBi2d2cBf3e11bBBa0BB1BbBBd2fBbBbBbBaBd2b2BBd1cBeBfBcBc2aBBb2c1bBBaBcBc3fBeBcBd2BBb2dBa2bBb2b2fBdB1b1BBBBaBBbB2eBfBcBd1iB2cBfBbBc1bBa2Ba3a2dB2d1dB1bBcBdBB1e1fBdBc2BbBb2bB1a2d2dBBeBBgBdBdBfBb2bBb2aBb2e1e2g1e21d1c2aBBBa2",
+    "task": "2aBBg1dBc1f2c2c1fB0k1g1BgB1eBbB0c01g1fBBbBjBd1BcBBgBb2aBaB0101dB1fB2bBdBeBbBBcBdBc2d0aBbBBBe1BcBiBBcBdBBBBaB2f0bBiBc1dBg1eBc1gBa1c0d2bBa0b2d0c1aBg3c0eBg1d2cBi0b1fBBaBBB0dBcBBiBc0Be2BBb2a0dBc1d0cBBbBeBdBbB0fB2dB11B2a1a0bBg0Bc0Bd2jBb0BfBgBBc1BbBe0Bg1Bg1k1Bf2cBc2fBc2d2g1BaB",
     "puzzleID": "8052376"
   },
   {
@@ -1438,7 +1438,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #4",
     "width": 25,
     "height": 25,
-    "task": "fB1dBdBaBBi1a1a1b1aBb2bBaBa1b1eBdBb2a2d2gBc1bBdBb2d2BaBb1aBb1fBdB2c1d3a2cBa11dBBcBBaBa3eBaBaBBBa1c2bBd2bBBdBdBfBd1b1dBc3BaBeBBd1dBBb4bBBB2a2fBc3bBcBh2dBa1BaBb2Ba2eBbBBd2dBBbBe2a3BbBaBBa2dBhBc1bBcBf2aBBB1b2bBBd4d2Be1aB2cBdBbBdBfBdBdBBbBdBbBcBaBB1a2a2e3aBa13c12dBBaBc3aBdBcBBdBf2bBaBbBaB1dBb2dBbBc2g2dBa2b1dBe3bBa3aBb2bBaBbBaBa0iBBaBdBd1Bf",
+    "task": "bBa11a0BdBeBbBBiB11cBb20d0cBb1aBBaBfBBBl0g0c0b0BBe1a0h1g0cBe2i0m2iBg1aBaBa1aB1a1eBbBbBcBBdBa0eBa0a1B1BcBbBg0eBdBa3Bb1b1g0g1e1bB0aBBBe1gBc2BBeBBBcBg0eB11aB1bBeBg2gBbBb02aBdBe1gBb0cBB1Ba0a2e1a1dBBcBbBb1eBaBBaBa2a2a2g1i3mBiBe1c1gBhBa0eBB2b2c0gBlBBBf1aB0a1b1cBd21b1c00Bi0Bb2eBdBBaBBaBb",
     "puzzleID": "8052539"
   },
   {
@@ -1448,7 +1448,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #5",
     "width": 25,
     "height": 25,
-    "task": "d2eB2dB1cBaBc0b2aBb2d2e2gBeBaBa2aBBaBBc0dB2dBd2eBd1a2bBc0d1c2aBa1BBaBa3a2B1cBe2cBbBaBdBaBaBaBcBdBBeBd2d2aBdBaBc3dBbBd1d1g2aB1f2aBBBb0B1aBBBBdBB2bBBeBaBd2dBf0Bc2d3e2BBeBeBB2eBd1cBBfBdBdBa0eBBb2BBd1BBBa2BBbB0Ba1fBBaBgBdBdBbBd1cBaBdBa3dBdBeBBd2cBaBa1a2d2aBbBc2eBc0BBaBaBa11Ba2a2cBdBcBb1aBdBeBdBdBBd0cB2a2Ba2a0aBeBg2e2d2b3a1b1c1a1cBBdBBeBd",
+    "task": "1hBaBBBe2aBi1Bd2b2g2iBBf2Bg2BcBc0hBg1f1Bh1c11iBe1a2eBBd2g2h1Be2cBcBcBfBBaBd0bBBgBBBBbB0B00f1cBc3dBdBa00bBe2aBd1Bb0cB0b1iBf1eBaBaBeBa0a1e0fBiBbBBcBbB0d4aBe0bB1aBd1dBcBcBfB1BBBbB00Bg0BbBd0aB0fBc1cBc2eB1h3g1dBBeBa1e0i21cBhBBfBg0hBc2c1Bg1BfBBi0g1bBdBBiBaBe1BBa3h1",
     "puzzleID": "8052883"
   },
   {
@@ -1458,7 +1458,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #6",
     "width": 25,
     "height": 25,
-    "task": "dBdBfBaBeB1eBa1d1Bd2a2aBaBc3d1Bb1eB3aBbBcBdBBd0b2BcB1BaBaBb1b10Bb1BbBbBaBa0aBBBfBd2fBd1a2aBeBeBhBa1dBa1eBc1BeBc2aBfBbBa2Bb3BdBd2aBBBdBbB2e1aBBaBaBdB2a2fBd2dBc2aBbBBaBbBBd2c2dBBbBa2BbBa1cBdBd1fBaBBdBaBa2BaBeB2bBdBB1aBd4dBBbBBaBb2fBaBcBeB1c2e3a3dBa2hBeBeBaBaBdBfBdBf2BBa1a1a2bBbB1b2BBb2bBa1aBBBcB2bBdBBd1cBb2aBBeBb2Bd0c1a3a1a1d2BdBa1eBBeBaBfBdBd",
+    "task": "g1jBbBBaBa1bBaBBBBj0BBBbBbB0Bb1dBb2Bb0k0d1bBBBl2Be1aBaBcBfBc0gBB0aBb2j1i1hB00eBBBg1d1dBd2jBbBjBg0Bb3cBa01BeBb2cBBf0e0BBb0aBcBd2b0hBcBhBb0d2c1a0bB2BeBf21cBb1e2BBaBc2bBBgBjBb1j1dBdBd1gB1BeB02hBi0jBb3aBBBgBcBf0cBaBaBeB3lBB2b2dBkBbBBbBd2bBBBb1bBBBBjB2B0a1bBa2aBBb1jBg",
     "puzzleID": "8053390"
   },
   {
@@ -1468,7 +1468,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #7",
     "width": 25,
     "height": 25,
-    "task": "1BbBe1cB2d2i1dBBd3b2dBe2c1e1bBb1a2aBb2e2b1dBdBBc1a2cBbBa1fBiBBaBe2BBbBBcBa3cBa3bBa1dBdB2c3fBcBBc3cBBd2d1d1Bb3c3bBBc1aBaBbBBBBdBdBa1d2e2c2BbBc1a1a0fBd2aBcBeBb2BBcBaBcBB2bBeBcBa2dBfBaBaBc1bB1c2e2d2aBdBdBBB2bBaBaBcB1b2c1bB1d2dBdBBc2c1Bc2f1cB1dBd1a1b1a2c2aBcB2bBBBeBaBBi2fBaBbBc2a2cBBdBdBb1eBbBa2aBb2b2e2cBeBdBbBd1BdBi3d11cBe3bBB",
+    "task": "0hBg1aBc2a0e1b0d0jBa1fBdBg02d1B0bB11Bb1h1c1BBBb1f11cBBBcBBj1jBbBe1i3l0Ba0aBBBg0eBa0bBcBBd1B1BfBBgB1eBcBbBc0cBB11f1Bc2aBiBd11b1dBb3g1c1g1bBd1b01dBiBaBcB1f0BBBc2c1bBc2eBBgBBf1BBBd11cBbBa0eBg2BBaBaB0l1iBe1b1jBj1BcBB2cBBf1bBBBBc2h2b1BB1bB11dB2gBdBfBa0jBdBb1eBaBcBaBg2hB",
     "puzzleID": "8053472"
   },
   {
@@ -1478,7 +1478,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8",
     "width": 25,
     "height": 25,
-    "task": "1BbBcBd2f0hBdBcB2cBBBgB2a2b3aBdB2c1b2eBeBb1d1bB1b1aBBBaBB2b2bBb1a22eBaBBdBaBdBBd0e1b3dBdBBc1BaBdBBdBaB0dBh2e1dBbBb2e3b2bB1aBe3cBBBaBbBaBeBc3BcBdBa3eBdBbBc2bBBaBaBcBaBa2BaB3aBa3cBaBaBBbBcBb2dBeBaBd1cBBc2eBaBbBa2BBc3eBa2BbBb2eBb2bBd2e2h2dB1aBdBBdBaBBcBBdBdBbBeBdB1dBa3dBBaBe2BaBb2b2b1BBaBB2a2b3BbBdBbBe2e3bBcBBd1aBbBaBBgBB2c2BcBdBh1fBd3cBb2B",
+    "task": "f3gBc2cBj0f1g0gBBd1c2f1b2h1a12gBB1b0b0aBBb0cBiBaBBBBfBgB2gBBc0bB1aBgBBaB11aBhBa1a0cBcBBc2bBBB1dBBBBmBb1fBc4b02g3b1dBkB11iB0g1hBe0hBgB1i01BkBd1b0g0Bb2c2f1bBmBBBBd0BB1b0cBBcBc1a1a0hBaBBBa1Bg1aB0b1cBBg2Bg0fBBB0aBiBcBbB1a2b1bB1BgBBaBh1bBfBc2dBBg0g1f3j1cBc0g1f",
     "puzzleID": "8054022"
   },
   {
@@ -1488,7 +1488,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9",
     "width": 25,
     "height": 25,
-    "task": "c1d0BdBd1eBb1aBaBdB1Bb2BeBa2eBBc11bBa1b1BBBBfBdBaBB2bBf1e1b1BBdBdB3dB1dBeBdBBeBBBa3dB3aBd1aBa3cBBa4bBdBd2BdB2cBdBdBf2d2bBbBb2BeBdBc2dBdBc2BcBaBb2dBd3a3cB2cBB1cBc2d2aBdBcBcBBBcBBcBa3d1dBbBa2cB2cBdBd3c1dBeBBb3b1bBdBfBd1dBcBBdB1dBdBb1aB1cBa2aBdBaB2dBaBBBe2BdBeBd1Bd2Bd2dBBBbBeBfBbBBBaBd1f3BBBBb2aBb21cBBe3aBeB2b21Bd2a1aBb2e2dBd1BdBc",
+    "task": "Ba00d1bBcBBmBa1cB0Bg0bBgBe0gBa1d2f3aBa1e1b0a0Bb3gBc1cBbB1e1aBBBBaBcBb2aBBkBaBdBdBiB2gBa2Bc0dBeBhBBm0h00g2cBg00aBB11bBcBcBgBfBeB2b1e2c1e1b1BeBf0gBcBcBbBB1Ba0Bg1cBgBBh3m0Bh3e1d0c2Ba2gBBiBdBd3a1kB1a2bBcBaB1BBa2eB0bBc1cBg0bB1aBbBe0aBaBf1d2a1gBeBgBb0g00BcBa1mB1cBb1d2BaB",
     "puzzleID": "8054328"
   },
   {
@@ -1498,7 +1498,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #10",
     "width": 25,
     "height": 25,
-    "task": "d2f1cBBBb2fBb2a3bBBd1e1c2cBeBdBBaB1f2dBdBBcB1dB1BaBb00aBB2a3a1bBdBBdBBe1dBe1c2fBdBd2eBb2Ba2b2cBcBBcBb1eBbBBd3aBcBa2bBdBBBbBdBcB1iBb2bBa2d1dBBBcB1eBbB2aBBf2c2BbBbBcBbBbBBcBfBBaBBbBeBBcBBBdBdBa2b1bBiB2c2dBb11BdBb1aBcBa1d20bBe1b0cBBcBc2b2a2BbBe3d1dBf1c2e1dBeBBdBBdBb2a3aB1Ba1Bb1a11Bd2Bc2Bd1dBfBBa2BdBeBc1c2eBdB1b2a2b1fBbBBBc1fBd",
+    "task": "cBcBfBaBiBa02bBBjBa22g3B1gBb3nBcBbBaBb2bB1BhBc0b2BBBbBBaBaB1e1bBd0dBBa1iBfBBBd1BBa0g3BfBBlBgBBBb2eBa1fBg1bBBc1bBB2cB1j1cBb1d2c1BaBe1jBBcB2jBeBaBBcBd0bBc0j1Bc0BBb1cBBbBg1fBaBe1bB0BgBl2BfB1gBa1B1dBB1fBi1a0BdBdBb0e1BaBaB2b0BBBb0cBhBB1bBbBa2b2cBn1b2gB1BgB2aBjB0b20a1iBa1fBc2c",
     "puzzleID": "8054719"
   },
   {
@@ -1508,7 +1508,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #11",
     "width": 25,
     "height": 25,
-    "task": "a2eBfBfB1f2d1b2c2a1a3d2dBdBd2a1cBbBdBeBbBeBBbBBbBBBa2cBBa1BBdBcBaBBBa1bBaBBdBdB2dBd1BBaBBe2eBBdBd3d1BcBe1B3fBdBaBBa3fBcBBc1b3dBa3aBBBcB1bBd2BdBBaBd2dBbBaBBa2dBdBdBcBBcBBcBd1dBd3aB0aBb2d3d2aBBdBBd1bB1cB2BaBa2dBb1cBBcBf2aB0aBdBf2BBe2c1Bd3dBd3BeBe1BaBBBd1d2Bd2dBBaBbBaBB0aBcBd1BBaBBc2aBB1bBBb2BeBbBeBd2bBc1a2d1d3dBdBaBaBc2bBd3fBBf1fBeBa",
+    "task": "gBBBb2d0aBb2c0g2cBe0f2f3g2b1eBa2BBBcBgB2gBaBgBi1jBbBe2g21BeBBb1gB1BhBd0gBk2dBa1a10f1BfB1gBh0d2B1BgBbBfBaBhBa3BaBBiBBf1BBaBBBf00iBBaB2aBhBa3fBbBgB1B2d3hBg1BfBBf10aBaBd0kBg1d0hB01gBb21e0B1g1eBb0j1i2gBa1gBBgBcB001a2e1b1gBfBfBeBcBg1c3b0a2d2bBB1g",
     "puzzleID": "8054804"
   },
   {
@@ -1518,7 +1518,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #1",
     "width": 25,
     "height": 25,
-    "task": "2dBeBaBa3aBaBbBfBb4dBdBd1gBdBaBaBf2dBB2dBeBaBc3aBbBdBcBBa2dB1eBd2aB2cBBb1aBBd2b1dBaBd3e1fBeB2dBdBaB2cBbBb3BdBaBe2aBcB3bBcBBBd2bBaBaBfBeBdBcBc1bBcBe2aBBa3c1g1cB2eBBcBgBc1aB1aBe1cBb2c2cBdBeBf2aBa2b2dBB1cBb22c3aBeBaBd13bBbBcBBaBd2dBBeBf2e1dBaBd2b2dBBa1bB1c3BaBdBe1BdBaBBc1d1b1a1c1aBeBd1BBd0fBa2a3dBgBdBdBd2bBfBb1aBaBa1aBe1d1",
+    "task": "a1jBh3bBaBhBaBc1aBBf1aBb1jBaBcBdBa0BBe3dB1BaB0f2bBeBb2bBB1gBc0dBcBo0eBb1fBc3b1g10Bi1d0b1dBd0BBdBBgBBj01aBBBgBc1bBlBc4aBf1Ba0Bb2cBb0bBaBb2b1c0bB1aB0fBaBcBl1bBc1gBB2aB2jBBgBBd1BBdBdBb1dBi0BBgBb2cBfBbBe1oBcBd0c1gB2Bb1b1eBb1f2BaBB1d1e3BBa1dBc2a2j3bBaBfBBa1cBaBh1a0bBh1jBa",
     "puzzleID": "8050987"
   },
   {
@@ -1528,7 +1528,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #2",
     "width": 25,
     "height": 25,
-    "task": "d1BeBd2bBe0e2b021cBb1bB2fBd2dBb1e2d2cBdBeBBBc2B2Ba2dBb1B2dBa1a2fBBaBdBdBgBd2cBBcBfBc3fBaBdBB1dBbBbBcBd2fB1Bb1d31cBbBeBbBaBaBaBBeBd2d2BdBBdB1d2BaBd1eBdBa11Bc2B2aBd2eBd2aBBdB1dBBdB2dBdBeB1aBaBa2bBe2b1cBBd2bBB2fBdBc2bBbBdBBBdBaBf2c1f1c2Bc1d2g2dBd4aBBfBaBa2dBBBbBd2a2BB3cBBBeBdBc3dBeBb2d2d2f3Bb1b2cBBBb2eBeBb1d1e11d",
+    "task": "B1f1bBi1dBfBaBg2gBa3dBc20cBBaBB1f3c1cBB12aBB1jBgBhBBBeBeB0Bf2c0f1d1c1BBg3aBb1aBaBbBe0eBa4cBfBfBl0d1d1iBeBa2g0gBBa1f0c0bBi2bBbBeBbBb2iBb1cBfBaB2gBg0aBeBi3dBd0lBfBf2cBa1eBe0b0aBaBb1aBg01Bc1d3f0c3fB1BeBeBB0hBg1jBBBaB0BBcBcBf1BBa11cB1cBdBa2g1gBa1fBd1i1b1f1B",
     "puzzleID": "8051068"
   },
   {
@@ -1538,7 +1538,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3",
     "width": 25,
     "height": 25,
-    "task": "Ba1fBaBa1c1c1bBd2cBf1fBfBa2b4dBdBB1B1dBfBBe12aBBc1BbBBdBaBbBBcBc2b1a2bBe2bBcBi2bBBfBaBaBj1dBc4a3aBb2e21d0dBfB1BaBc2dBBaBBBeBBbBBBB2eBBaBbBdBc1b3bBBd2aBbBcBhBbBa2BcB1a1b1h1cBb4a2dBBbBbBcBd2b3aBBe2BB1BbBBeBBBaBBd2c1aBBBf2d2dB0eBb2aBaBcBdBjBa3aBfBBb2iBcBb1eBb3a2b2cBcBBb1a2dBBb21cB1aBBeBBfBd11BBBdBdBb2a3fBf2f2cBdBb2cBcBa3aBfBaB",
+    "task": "iBg2b11j1hBBB1e10e1g2hBe1fBc2bBe1c1g0aBbBaB1i0aBB0d1hBaBBgBc0BhBbBa21BbBb2e2kBa2b3hB1BBe0dBBaBcBBfBdBBc1cBgBcB1gB0c2e1100Bc21eB1eBBeBBcB0BB1eBcBBg1BcBg2c1cBBd1f00cBa1Bd0e00B0h0b1a1kBe2b1bBB1aBb1hBBcBgB1aBhBdBBBa2i0Ba3b0aBg2cBeBbBc0f2e1h0g1e1BeB1BBh2j1Bb0g1i",
     "puzzleID": "8051825"
   },
   {
@@ -1548,7 +1548,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4",
     "width": 25,
     "height": 25,
-    "task": "d2bBd2dB11dBBcBe1cBdBcBa1dBeBaBb2bBBfBf4d1BdBa2c2aBBBBaBcBc2d2cBeB3d1dBBe1BcB2BdBdBBaBk2cBb2BbBc1a2c1fBdBdBBb1b1b1aBa2eB2a2cBbBcBBBBBeBdBc1bBd2BBBbBBBBc1cBbBe2dBa2dBe1bBcBcBB2Bb1BB1dBbBcBd2eBBB1Bc2b2c2a2BeBa3a2b2bBbBBdBdBfBc2a4cBbB1b1cBkBaBBd1dBBBcB1eBBdBdBBeBcBd2cBc3aBBBBa3cBa2dBBd4fBfB1bBb1aBeBd1a3cBd2cBe1c11dBBBd1d1bBd",
+    "task": "1gBh3n11eBBBgBaBj2cBaBc1d1jBb1BdBBh1bBaBB0e1aBa0f2BBa1aBbBBaB0Ba2jBh2BBaBhBaBa2aBfBf2cBBg0BgBa0c3b0h0g0BaBd0a1b00dBh0gBbBBBc3c0g2eBaBe2gBcBc1BBb1g2hBdBBb2a1d1aB1gBh0b2c0a1g01gBBcBf2f2aBa2a1hBaBBBhBj1aBBBa12bBa0aB1BfBa0a0e101aBb2hBBdBBbBjBd3cBaBc1j2a1gBB2e1BnBh1gB",
     "puzzleID": "8051908"
   },
   {
@@ -1558,7 +1558,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #5",
     "width": 25,
     "height": 25,
-    "task": "aBbBd1BaBa1Ba2aBaBd1a2dB1aBd2e2f2fBdBdBBgBBd3a1bBaBe2eBa2bBdBBBb3bBaBBB1d2BBaBaBd2gBBdBc2aBBcBa3cBeBBb2dBb0BBcBB3bBa1bBdBe2BBbBaBb3cBaBa2cBdBB21fBaBd2a2dBfBBd2bBaBf2hBBa2b3aBbBa1BhBfBa3bBdBBfBdBaBdBaBf1B11d2cBaBa1c2bBaBbBB2eBdBbBa2bBB1cBB2bBdBb2BeBc2aBcBBa2c2dBBgBdBaBa1BBd1B2Ba1b1bBBBdBbBaBeBe2a2b2a3dBBg1BdBdBf1fBeBdBaB2d1a1d2aBaBaBBaBaB0d1bBa",
+    "task": "2hBBgBaBeBf1b3BBg01bBBBg3a1c0f0a2gBBBaBeBc0BjBc11Bb1b1BbBjBgBb0bBd1Bb2gBBfBcBBBBf0bB1b2g0BBb2c0d1e0aBa1a0Bc1a1Bf1kBdBa3Bc11kBe3aBg1c0eBaBc3aBe1c1gBaBeBk21cB3aBd1kBfBBa2cB1aBa2aBe1d1c1bBB1g3bBBb2f1BBBc1f1Bg0b01dBb1bBgBjBbBBb1b2B0cBjBBc0eBaBBBg1a2f1cBa3gBBBb20g1B3b2fBeBa1gBBhB",
     "puzzleID": "8051993"
   },
   {
@@ -1568,7 +1568,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6",
     "width": 25,
     "height": 25,
-    "task": "f2d1cBBBcBBaBaBeBcBdBBd0BbBaBcBa2d3d2dBdBbBe4d11Bc2a12cBdBBdBdBcBBc2a2aBaBe2d2aBdBdBe1bBb2c2Bf2dBBeBhBaBaBBbBdBaBbBBBbB1aBc2d1a2cBbBdBcBBaBBBbBe2c2b3dBcBcBBd4aBaBbBd2c2dBb4aBaBdB3cBcBd1bBc3eBb1B2aBBcBdBbBcBa3dBc1aBBb3BBbBa2dBb21aBaBh1e1BdBfBBcBb2bBeBdBdBa0d3e0aBa1a2cB1cBdBdBBdBc21a2c1B2d2eBbBdBd2dBd1a0c0aBbBBdBBd1c2e1aBaB1cBBBc1dBf",
+    "task": "g2aBfBc1b1Bg11a1Bd1aBf1B0c1d0a2bBe1cBc1BfBgB1iBdBB1fBk0dBeBa2f0Bh1BB1aBe1a3cBB2fBb0iBfBa1c1d0fBeBa0aBBh1BaBd12Bh0Bb2Bb2hBbBBcBgBBg1b2a3b1g1BgBcBBbBhBb1BbBBhB1BdBa2BhBBa0a1e1f1d1c2aBfBiBbBfB1Bc0a1e2a3BBBh1BfBaBeBdBkBf1BBd0i10gBfB1cBc2e0b2aBd0cB11f1aBd11a1BgBBb2cBfBa2g",
     "puzzleID": "8052303"
   },
   {
@@ -1578,7 +1578,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #7",
     "width": 25,
     "height": 25,
-    "task": "c1fBa1cBaBc3b1e1d2b1dBc3e3b1cBBfBBBh2a1BfBa2d2aBa2BaBd0d0dBbBfBBe0dBbBa3cBeBaBdBd3d2bBa3cBb2a1bBa4dBf3dBcBBaBc1BfBe2eBbBeBa2c2BfBcBBBeBaBBBcB3aBc4bBd1bBBdBbBaBaBb1dBBb1d2bBc3a2Bc2BBa2e0BBc2fB2cBaBe2bBeBeBf3BcBa2BcBdBf3dBaBbBaBb3cBa4b1dBdBd2aBeBcBaBb3d3eBBf2bBdBdBd2aB2aBa2dBaBfBBaBhB20fBBc1bBeBcBd3bBd3eBb1c2aBc1a2f1c",
+    "task": "1bBB0a1h2fBBBbBhBaBBgBd2BgBbBd2aBiBBBe2cB1h1bBaBb1cBaBd1jBBa01cBa1aBaBiBdBBB2d1a0aB0d00c1BhBhBd1b0BBgBc1gBcBB0fBBc1c3cBaBBgBd11aBd0cB2g2cBa2a2cBcBc2aBa1c1gBBcBd2a1Bd2gBBa4c0cBcBBfBBBcBg2cBgB1BbBd2h0hBBcB1dBBa0aBd0BBBd1i0a1a0aBc22aBBjBdBaBcBb2a2bBhB2cBeBB2i1aBdBbBgBBdBg1Ba1hBb2B1fBhBa1B1bB",
     "puzzleID": "8052572"
   },
   {
@@ -1588,7 +1588,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #8",
     "width": 25,
     "height": 25,
-    "task": "aBd1aBaBBBdBdB1e2a2eB2d2a4aBc3b1d2dBBBaBBbBhBaBdBb2dBBbBd2bBe2b3d1c11BaBd1eBfBBd1bBaBbBaBe2cBfBB1bBBeBdBcBeBdBa1cBbBh4d1dBBcBaBaBbBBBaBbBa1Bf1c1a2cBcBbBcBa0c2Bd2BdB2c21dBBdBBc1a2cBbBc2c3aBcBfBBa4bBaBBBbBaBa3cBBdBdBh2b3cBa3dBe1c1d3eBBbB11fBc1e2aBbBaBb3dBBfBeBdBaBB1cBd3bBe1bBdBbBBd3bBd1a2hBbBBa1BBdBdBb0cBa0aBd12eBa2e2BdBdBBBa2aBdBa",
+    "task": "aBBaBf10dBbBa3dBa3g1bBhBb2gBd1dBcBg1g0e1aB1e1e1a0bBcBBc1c0BgBf2BdBcBg0BfBBeBbBf0g0j0aBa0aBB1BbBe1f1a1aBBd03dBBBa1dBBBaBaBi0b0fBBB1a1g0fB0d1eBdBBfBg1aBBBBf0b1i0a1aBB0d1aB1BdB2dBBaBa1fBe2bBB1BaBaBaBjBgBf2b1eB0fBBgBc3d11f0gBBc1cBBc1b0a1eBeB1a1e0gBg0cBd0d0g1bBhBb0g3aBdBaBbBd11fBaB1a",
     "puzzleID": "8053580"
   },
   {
@@ -1598,7 +1598,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #9",
     "width": 25,
     "height": 25,
-    "task": "b2eBaBa1b1dBBb2dBa3c1dBd1BcBfB3bBbBa2fBe2e1b1eBdBcBaBBa2dBaBBBb2a2cBBBaBBdBBe3dBB3eBb1c3dBeBa3eBf2bBdBf2dB1aBdBBb1hBcBaBcBBBaBBc1b2a1cBBdBa3e2bBbBb2dB2aBbBdBBaBbBdBb2aBb1d3bBaBBd2bBa2Bd2bBbBbBe1aBd11c2a1b2c3BaBB1cBaBcBhBbBBd1aBBd2f3d1b1fBe2aBeBdBcBbBe3BBd3eB1dBBaBBBcBaBbBBBaBd2aBBaBc2dBeBb2e3e3f3aBb3b2BfBcBBdBdBc2a3dBbB1d1bBaBaBe2b",
+    "task": "BBiBg1a0b01d2B1cBBe1Bk0BcBe1Ba2lBd0bBcBl1a1g2bBfBc1bBaBa3bBBb1a0gBBbBaBdB2dBbBa21b1aBeBBeBBb02dBBg1BBBbBBj3b1dBBBa2aBf2d2eBBa11b1kBB1Bc0a1cBBBfBd1dBf1BBcBa1c01BBkBbBBaB0e1dBfBaBaBBBd3bBjB1b1BBBg01d00bBBeB0eBaBb2BaBb1d0BdBa1bBBg2a2bB0b1a0a1b0c2fBb1g1aBl0c1b1dBl0a01eBc1BkB1e2Bc00Bd1BbBaBgBiBB",
     "puzzleID": "8054482"
   },
   {
@@ -1608,7 +1608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #10",
     "width": 25,
     "height": 25,
-    "task": "e1dBbBBa1aBbBBaBd0dBdBBd2bBc3cBa1d4bBbBcBf1BBdBcB2bBBcBBc2cBBBeBe3dBdBbBfBBb1aB1a3dBeBa2dBjBd4aBBa3bBd2d2e3a3bBeBaBB1dBcBa3dBBB2gBBd2dBa2aBd1c1d3BbBB1cB1b2hBBdBcBd2Bh2bB2cBBBb1BdBcBdBaBaBdBdBBgBBBBd4aBc2d1B1aBeBbBaBeBdBdBb3a3Ba2dBj4d2aBeBd2a2BaBbBBfBb2d1d3eBeBBBc3c1BcBBbBBc2dBB1fBc4bBbBd2a1c0cBb3dBBdBd1dBaBBbBaBaB2b1d1e",
+    "task": "1iBg1c1BaBh1BBf1BeBj1hBj0cBc0eBb0iBd1BaBiB1g1aBBaBBBeBh3cBBf2Bb2eBBg1b1a1bBaBfBB1BhBBc3aBc2d2hBBf1b1eBaBBd2eBcBBd2eBe1fBBBbBcBa1c3bBB1fBe3eBdBBc3eBdB1a0e2b1f1BhBd1c2a2cB0hBB1Bf2aBbBaBb1gB1e0b20fBBc1h1e1BBaBBa3g11iBaBBdBi2b0e3c2c1j0hBjBeBBf0B1hBa0Bc1gBi1",
     "puzzleID": "8054996"
   },
   {
@@ -1618,7 +1618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #11",
     "width": 25,
     "height": 25,
-    "task": "dBf2cBBd3bB2d3b2cBBcBb3b2eBbBdBaB1dBaBbBd1dBbBd3gBa1bBbB1bBBBcBa3gBc2bBbBaBaBaBd2a2dBc2eBfBbBdBdBBcBa3b1f2BBBfBdBcBa1b3aBdBd3bBbBhB2b1b3bBdBBa3bBc2cBa3bBaB3bBcBbBaBcBBeBBcBa2b3cBbBBa3bBa2cBc2bBaBBd2bBbBbBBh3b1b1dBdBaBb1aBcBdBfB1B2f1b1aBcB2d1dBb1fBeBcBd1aBd2a2aBa2b1b2c2g2a3cBBBbBBbBb1a1g3d2bBdBdBb2aBdBBa2dBb2e2bBbBc3Bc1b3d2BbBd1BcBfBd",
+    "task": "e2f1BaBiBf2aBdBBa10cBjBh1nBf3d2c1a2gBfBdBB0bBgBdBBa3c1bBBBa11g1aBBBaBf2a1aBBeBcBBBBk1B0cBa3aBBBBBkBBcBd2aBfBa1e3aBe12e1aBa0a0aBc2aBg1fBa1g2aBgBaBfBgBaBcBa0a1aBaBe2BeBa3eBa1fBaBdBcBBkBBBBBaBaBc0B0k1BBBc2eBBaBa1fBaBBBaBgB2aBBBb0cBaB1dBgBbBBBdBf1g1a4cBd2fBn1h1jBc10aB2dBaBf1iBaB1f2e",
     "puzzleID": "8055098"
   },
   {
@@ -1628,7 +1628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #12",
     "width": 25,
     "height": 25,
-    "task": "d1d2eBb1cBc2b1eBBa2cBBa1Bh3b1cBBaBBf1eBcBb2bBc11d0Ba11BaBbBb3a2d2b1BBfB2cBa3aBeBa2gBbBBdBa2bBBdBb2dBf2Bc3hBBa2bBaBdBa2aBfBfB1aBcBBd1a3aBb22aBdBdBe2aBaBBcBf2eBBBBdBd2cBdBd11B2e1f1cBBaBaBeBdBdBaBBbBaBaBdB1cBaBBf3f2a2aBdBaBb1a3BhBcB1fBd2b2dB2bBaBdBBbBgBaBe2aBa4cBBf11Bb1dBaBb2bBaBBBa01dB1c2bBbBc1eBfBBaBBc1b2h1Ba1Bc2a3Be1b2cBc1b1e1d1d",
+    "task": "bBBBgBa1h1Bj3gBi1bBBjBa0j10g1bBnBb1cBcBmBbBc1cB2b2g0a1bBdBa3bB1c3bBB1c1Bb1bBi4aBe1BBBb2B0B1e3aBBdBaBaBd2f1aBjBaBBgBc2c0cBcBBc1d2bBd1bBa3b1dBbBd0c0Bc0cBc1cBgBBaBjBa1f1dBaBaBd11a1eBB00BbBBBBeBaBi1b3bBBcBB1b1c00bBaBdBbBa1g1bBBc1c0bBm1cBc0b3nBb1gBBj1a0jB1b0iBg1j1BhBaBg0B0b",
     "puzzleID": "8055239"
   },
   {
@@ -1638,7 +1638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #14",
     "width": 7,
     "height": 7,
-    "task": "aBg2a4g4aBeBa1gBaBg2a",
+    "task": "Bg3Bb1BBa1oBa31BbB3gB",
     "puzzleID": "8065824"
   },
   {
@@ -1648,7 +1648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #15",
     "width": 7,
     "height": 7,
-    "task": "BeBd1bBa2d1e1dBa2bBd1eB",
+    "task": "BaBb1hBBa20k01a21hBb1aB",
     "puzzleID": "8065973"
   },
   {
@@ -1658,7 +1658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #16",
     "width": 7,
     "height": 7,
-    "task": "aBaBcBfBe3g2eBfBc1a1a",
+    "task": "bBe0c2Bc3m1cB1cBe1b",
     "puzzleID": "8066071"
   },
   {
@@ -1668,7 +1668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #17",
     "width": 7,
     "height": 7,
-    "task": "b1c21aBj1a1cBa1jBaBBc2b",
+    "task": "aBdBa1eBa0dBa3a3aBdBaBeBa0d1a",
     "puzzleID": "8067037"
   },
   {
@@ -1678,7 +1678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #18",
     "width": 7,
     "height": 7,
-    "task": "fBBc3a2eBa3eBa4eBaBc2Bf",
+    "task": "1fBeBd1c2c1cBd1e0f1",
     "puzzleID": "8067662"
   },
   {
@@ -1688,7 +1688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #19",
     "width": 7,
     "height": 7,
-    "task": "dBb2gBd3aBcBaBd2gBb2d",
+    "task": "f1a1a1BaBuBa1Ba2a1f",
     "puzzleID": "8067823"
   },
   {
@@ -1698,7 +1698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #12",
     "width": 7,
     "height": 7,
-    "task": "a2fBaBdBe1e2eBd0a1f1a",
+    "task": "a0k2dBB1gBB2dBk1a",
     "puzzleID": "8065819"
   },
   {
@@ -1708,7 +1708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #13",
     "width": 7,
     "height": 7,
-    "task": "b1c1bBd1c1kBcBdBb2c1b",
+    "task": "bBa2c0fBfB1a11fBfBc1a2b",
     "puzzleID": "8065977"
   },
   {
@@ -1718,7 +1718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #14",
     "width": 7,
     "height": 7,
-    "task": "dBa2c2hBa2e2a2h2cBaBd",
+    "task": "bBb1bBf10Be0BBeBB1f3bBb3b",
     "puzzleID": "8068354"
   },
   {
@@ -1728,7 +1728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #15",
     "width": 7,
     "height": 7,
-    "task": "aBbBhBa10f2a2fB3a1h1bBa",
+    "task": "j101dBd0aBa1dBd120j",
     "puzzleID": "8068431"
   },
   {
@@ -1738,7 +1738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #16",
     "width": 7,
     "height": 7,
-    "task": "1a1bBdBg2a3bBaBb1aBgBd2b0aB",
+    "task": "dBBf2c02mBBc1f12d",
     "puzzleID": "8065819"
   },
   {
@@ -1748,7 +1748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #17",
     "width": 7,
     "height": 7,
-    "task": "h12BBf2k2f1BB0h",
+    "task": "BfBa3b2b3q2bBbBaBf1",
     "puzzleID": "8065976"
   },
   {
@@ -1758,7 +1758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #18",
     "width": 7,
     "height": 7,
-    "task": "d2d2hB2a1b1bBaB1h2d1d",
+    "task": "b2b2k3d1BaBBd1k2b0b",
     "puzzleID": "8066131"
   },
   {
@@ -1768,7 +1768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #19",
     "width": 7,
     "height": 7,
-    "task": "g3aBBgB2iB0g11aBg",
+    "task": "e1b3b3bBaBo0aBb1bBb0e",
     "puzzleID": "8066728"
   },
   {
@@ -1778,7 +1778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #20",
     "width": 7,
     "height": 7,
-    "task": "aBc11b2gBBc1BaB2cBBgBbB1c1a",
+    "task": "bBcB3d0eBkBeBd2Bc2b",
     "puzzleID": "8067419"
   },
   {
@@ -1788,7 +1788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #21",
     "width": 7,
     "height": 7,
-    "task": "g1Ba0c1cBc1aBaBcBc1c2aB1g",
+    "task": "c0B1fBb11eBa2aBeBBb2fBB1c",
     "puzzleID": "8067744"
   },
   {
@@ -1798,7 +1798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #16",
     "width": 10,
     "height": 10,
-    "task": "aBcBBh2jB2cBfB1b2a1aBbB1b3aBa1b1Bf2c0Bj1hB1cBa",
+    "task": "hBfBa4cBdBd10aB3f0c3fBcBfBBaB1d1dBcBa3f1h",
     "puzzleID": "8066052"
   },
   {
@@ -1808,7 +1808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #17",
     "width": 10,
     "height": 10,
-    "task": "aBa0eBdBdBdB1b1a1dBbBbB2cBa1bBa3cBBbBb3d2a3bBBdBdBdBe3aBa",
+    "task": "1f1BbBa1aBBB1eBa2aBe01hB0h0BhB0e2aBaBeBBBBaBa1bB1fB",
     "puzzleID": "8067515"
   },
   {
@@ -1818,7 +1818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #13",
     "width": 10,
     "height": 10,
-    "task": "dBc3c2aBbBgBf1aBa2cBBBa2bBBb1BbBaB00cBa2a2fBg4bBa1cBcBd",
+    "task": "h1aBgBb1c1B01c0cBj2dBjBcBc11BBc0bBg1a1h",
     "puzzleID": "8065901"
   },
   {
@@ -1828,7 +1828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #14",
     "width": 10,
     "height": 10,
-    "task": "d1eBcBd2fBaBbB1BjBcB12Bc2jBB1bBa2fBd1c2e1d",
+    "task": "c1i1bBBeB0Ba0b3f0cBaBcB1bBBc2aBc1f1bBaBBBe1BbBi2c",
     "puzzleID": "8065980"
   },
   {
@@ -1838,7 +1838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #15",
     "width": 10,
     "height": 10,
-    "task": "B1aBa2eBdBb0BeBaBe1aBa3c1aBd3BdBa1cBa2a2eBaBeB1b0d2eBaBaBB",
+    "task": "Bf3aBBdBd1cBc2o1B1fB1Bo3cBcBd2dBBaBfB",
     "puzzleID": "8066133"
   },
   {
@@ -1848,7 +1848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #16",
     "width": 10,
     "height": 10,
-    "task": "dB2cBa2B1dBeBBbBb3dBBb2eBfBe3b1Bd3bBbB1e1d1BBaBc11d",
+    "task": "bBeBd2dBa0B1j1d21dBdB1d3dBBdBjBB2a2dBdBe2b",
     "puzzleID": "8066218"
   },
   {
@@ -1858,7 +1858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #17",
     "width": 10,
     "height": 10,
-    "task": "aBfBB1e0aBf1c111dBBBe2b1dBbBeBBBd1BBc3fBa2eBBBfBa",
+    "task": "a2jBaB1aBBBb0f1cBc1a1dBjBdBa0c2cBfBbBBBa3BaBjBa",
     "puzzleID": "8067184"
   },
   {
@@ -1868,7 +1868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #15",
     "width": 10,
     "height": 10,
-    "task": "BfBaBd2Bi3h4cBb2aBbBBa2Ba3BbBa4b2cBh2iB3dBaBfB",
+    "task": "c1iBf0BaBb2cBbBa2Bb1g4d2g1bBBa1bBc2bBa1BfBiBc",
     "puzzleID": "8065815"
   },
   {
@@ -1878,7 +1878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #16",
     "width": 10,
     "height": 10,
-    "task": "BcBdBdBb3aBa2c1jBcBBa4a2aBd3aBa3aB1c2jBcBa1a2bBdBdBc2",
+    "task": "c2dBr2a0b1aBi1BB0BbBBBBBiBa0b1a1r0d2c",
     "puzzleID": "8065978"
   },
   {
@@ -1888,7 +1888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #17",
     "width": 10,
     "height": 10,
-    "task": "cBaB1aBdBd2b3eBeBcBbBaBB3cBbBc2BBa1b1cBe2e1b1d1d1aBBaBc",
+    "task": "d1b0BhBBBg0a1b2bB1BiBd1iBB1b3b1aBgBBBhB0bBd",
     "puzzleID": "8066069"
   },
   {
@@ -1898,7 +1898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #18",
     "width": 10,
     "height": 10,
-    "task": "a1eB0fBh2Bc1b2fBB2aBb2fBb1a11Bf1bBcBBh1fBBe2a",
+    "task": "a2dBBeB2fBd2bBbBaBBa1i0d2i2aB1aBb1bBd0f0BeB1d1a",
     "puzzleID": "8066360"
   },
   {
@@ -1908,7 +1908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #19",
     "width": 10,
     "height": 10,
-    "task": "Bf1aBe2g2BaBb2dBcBBb1aBBcBBcBBa4bBBc1dBb2aB1g2eBaBfB",
+    "task": "hBa1BhBa0b0d1bBd0fB3fBBf1d1bBd1bBa0h11a1h",
     "puzzleID": "8066437"
   },
   {
@@ -1918,7 +1918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #20",
     "width": 10,
     "height": 10,
-    "task": "bBbBb1a1e2g3bBbBd3e11BcBa22aBc1BBeBd2b2b1gBe1aBbBb1b",
+    "task": "1Bg1e0bBf0a0eBcBe0b2fBbBe2c1e0a0fBbBe1g1B",
     "puzzleID": "8066517"
   },
   {
@@ -1928,7 +1928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #21",
     "width": 10,
     "height": 10,
-    "task": "d1cB1b2c2hBhBe2Ba3aBa2dBa4aBaB1eBh1h1c3bB1cBd",
+    "task": "bB1cBBg1BBhB0c0i3b0bBbBbBb1i2cBBhBB0g1Bc1Bb",
     "puzzleID": "8066834"
   },
   {
@@ -1938,7 +1938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #12",
     "width": 14,
     "height": 14,
-    "task": "a1b1dBbBf2b1dBb2a1dBcBfBBcBcBf2bB3aBc2e1Be2B0d1f1dBB2eBBeBc1a3Bb2fBcBcBBfBcBd2aBbBd4bBfBb3dBbBa",
+    "task": "gBh2g3c1b0gBBhB1bBBh0cBdBc2cBa0d1aBaBa0bB1BBbBa2aBa1dBa3cBcBd1cBhB0bB1hB1gBb2c2g2hBg",
     "puzzleID": "8066058"
   },
   {
@@ -1948,7 +1948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #13",
     "width": 14,
     "height": 14,
-    "task": "d2cBdBb2eBBh1eBa0eBaB2c1aBeBBbBa1b0Ba1b1dBc11b3dBfBd2b21cBdBbBa11b1aBbB1e1aBc1BaBe0a1e1hB1e2bBdBcBd",
+    "task": "iBcBd1Ba1bBb10BbBBdBaBi3aBb3dBeBf2d0a2hBaBBbBd3bBBaBh2a1dBfBe2d2bBa1i1a0d00b11BbBb0aB1dBc1i",
     "puzzleID": "8067265"
   },
   {
@@ -1958,7 +1958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #14",
     "width": 14,
     "height": 14,
-    "task": "a2aB1cBb1aBdBaBBBdBdB2dBa2e2dBBdB2eBc4aBb2aBc3a3bBfBeBBeBfBbBaBcBaBb1a2c2e2BdBBdBe3aBd31d2dBB3aBdBaBb1cBBaBa",
+    "task": "hBe1B2fB2eBgBeBaBB2gBdBBaBf4h1B1cBg10dBBgBc0BBhBfBa02dBgBB2aBe1gBe12fB2BeBh",
     "puzzleID": "8068135"
   },
   {
@@ -1968,7 +1968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #15",
     "width": 14,
     "height": 14,
-    "task": "c3bBa3b1gBa3b0iBdBBa2dBe1aB1BBaBa2bBaBdBeBfBaBbB2bB2dBBbBBbBa3fBeBdBa1b3aBaBBBBaBeBdBa3Bd3i1b3a2gBb3aBb3c",
+    "task": "bBc0dBaBBaBc11dBc1cBn1c00B0g1fBhBbBb2f2aBdBa2fBbBb1h2fBg01B1cBn2cBcBd2BcBaBBaBdBc1b",
     "puzzleID": "8068273"
   },
   {
@@ -1978,7 +1978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #10",
     "width": 14,
     "height": 14,
-    "task": "BbBfB11b3f2iBBdBgBbBeBBaBa3dB2BaBa2aBaBBaBf2d2dBdBdBd3fBa12aBaBaBaB1BdBaBaBBeBb1g1dB1i2fBb1B1f0b1",
+    "task": "j2cBa1dBB1i1aBe1d11eB2b1a0BBg2BBeBBBdBa3fBBfBBfBaBdB1BeBB3gBB0aBbBBe1Bd3eBa1iBBBd0a1c2j",
     "puzzleID": "8065823"
   },
   {
@@ -1988,7 +1988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #11",
     "width": 14,
     "height": 14,
-    "task": "aBbBa1aBd2dBaBdBBeBe3bB1cBBf1d3Bc2BBa1bBbBb2eBb2aBaBbBhBbBaBaBbBeBb1b1bBaB2BcB1dBf1Bc22bBeBe21dBaBdBd1aBa2bBa",
+    "task": "j1i1a0e1dBaBd1BiB00aBaB11BBgBe1eBBBb0BBb1d0BBBd3b0BBbBBBeBe0gBBBB3aBaB01i1BdBa2dBe0aBi1j",
     "puzzleID": "8065978"
   },
   {
@@ -1998,7 +1998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #12",
     "width": 14,
     "height": 14,
-    "task": "bBaBd21bB1d0f2d2Bd2e22d2dBeBaBdBBbBeBBdBd3eB1dBBeBd1dBBe2bB2d2a2eBd1d01eBdB1d3fBd1BbB2dBaBb",
+    "task": "a1BBgBjB0e1i1c1f10bB0a11Bh1Bb1Bg1a0c0bBBa3Bb0BbB0aB0bBcBaBgBBbBBhBB1aB2b1BfBc2i0e1Bj1g1B0a",
     "puzzleID": "8067973"
   },
   {
@@ -2008,7 +2008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #13",
     "width": 14,
     "height": 14,
-    "task": "e2eBaBa2dBb2BBfBbBcBcB2eBbBbBaB2BcBd3dBeBa3fB3cBb22b1cBBfBa1eBd2dBcB1Ba1bBb1e2BcBcBbBfBBBb3d2aBa2eBe",
+    "task": "cBg1BaBB20aBf1aBgBgBaBBB1dBBbBc0c0e3aBBBbBlBjBlBb002aBe1c1c1b1BdBBB1a1gBg1a0f1aBBBBa1Bg2c",
     "puzzleID": "8068845"
   },
   {
@@ -2018,7 +2018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #14",
     "width": 14,
     "height": 14,
-    "task": "a1dBBaBg1f02fBB1Bd3eBd1cBBa4a1b11dBdBcBbBeBBe2B1bBBBeB2e2b1cBd1dBBb1aBa1BcBdBe2d2BBBf1Bf1gBaB2d1a",
+    "task": "gBg1e0a2a2lB1cB2iBbBcBe0dBaB0aBdBb0f0B1bB1bB11f1bBdBaBBa2d2e1cBbBi2BcBBl0aBaBeBg1g",
     "puzzleID": "8068924"
   },
   {
@@ -2028,7 +2028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #17",
     "width": 14,
     "height": 14,
-    "task": "a1aBd1Ba2h1fBb21cBdBfBbBaBa2BaBbBe1cBdBdBBf1b1aBBaBbBa22a1bBfBBdBd3cBeBb4a2Ba2aBb2fBd2cBBb1fBhBaBBd2aBa",
+    "task": "1aB1f2eBgBaBhBc1BdB10g0a1g0bBa1BgBbBcBd4bBBdBBb3d0c3b1gB0aBb1gBaBg11BdB2c1h1aBg0eBf10aB",
     "puzzleID": "8065827"
   },
   {
@@ -2038,7 +2038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #18",
     "width": 14,
     "height": 14,
-    "task": "e2Bb3jBa3dBb1aBcBBaBBBBdBaBd2aBBb2e2cB1Bb1cBdBbBa21cBfBcBBa1bBdBcBbBBBc0e3bBBaBdBa3d2B11aBBc2aBbBdBaBj1b1Be",
+    "task": "b0h1d1B1dBBBa2h2dBb1Bg0aBb00h1cBf0k1BcB110cBBkBf1c3h1BbBaBgB1bBdBhBaB12dBB1dBh0b",
     "puzzleID": "8065969"
   },
   {
@@ -2048,7 +2048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #19",
     "width": 14,
     "height": 14,
-    "task": "b2c2d3fBBdBaBBdBBdB3fBdBd2bBa3b1a1gBbBgBBcBfBBf4cBBg2bBg2aBbBaBb3d2dBf2BdB1dB2a3d1Bf3dBcBb",
+    "task": "aBd0B2eBBdBbBaBcB3c1j4kBg2bBb1e1cBbBg0a0a0b2aBaBg1b3cBeBbBbBg0k2j1cBBc0a1bBd1Be0BBdBa",
     "puzzleID": "8066066"
   },
   {
@@ -2058,7 +2058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #20",
     "width": 14,
     "height": 14,
-    "task": "d3eBcBd2fB2cBBd2hB1dBd2BBbBBaBBB1eBc2cBdBeBbBB1Bb3eBdBcBc2e12BBaBBbB11dBdBBh2dB2cB1f2d1c1e2d",
+    "task": "bBbBeBd1BaBBb1cBd0aB0mBBc2BaBjBBb1aBhBb100d1aBdBaBdB01b1h1a1bBBj2a11cB1m0BaBd1c1bBBaB0dBe1bBb",
     "puzzleID": "8066616"
   },
   {
@@ -2068,7 +2068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #21",
     "width": 14,
     "height": 14,
-    "task": "fBeBd2d1dBdBb2a1cBdBbBaB3c2aBBa2BdBB1d2fBcBa0dBj0dBa3cBf3dB11dBBaBBaBcBBa1b3dBc2a2b0dBd2d1dBe1f",
+    "task": "e2g1eBBhBb2BBBf0gB1dBhB1d1dBbBfBbBa3aB3aBb0a0Ba4a3bBfBbBd2d1BhBd10g1fBBB0b1h2BeBg2e",
     "puzzleID": "8067351"
   },
   {
@@ -2078,7 +2078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #15",
     "width": 25,
     "height": 25,
-    "task": "dBaBBfBaBBBBBe3cBaBdBaBBBBa3c2BdB2d2eBc3Bg2aBeB1dBdBa2BdBbBaBd3eBBBcBd1BcBcBBa2bBc2aBeB2aBBd2bBaBdBd2e2eBgBBa2aBBa1bBe1cBBb2a2bBBdBBc1BeBBcBBeB2bBd2Bd1bBd3dBa2bBd0dBcBa2cBdBdBb1aBdBdBb3d1BdBb11eBBcB1eB3cBBdB1bBaBbB1c2eBb3aBBaBa2BgBe2eBd2d3aBbBd2Ba1BeBa1cBb1a2BcBcBBd2cBBBe1d2aBb1d11a3dBdBBeBaBgBBc2eBdB1dB2c2aBB2Ba2dBa2c2eBBBBBaBf1BaBd",
+    "task": "jBb2aBg2dBBfBbBb2d3aB02aBBaBaBg3f3aBaBaBb2a0dBBfBBaBaBg1dBaBBaBBBb10Bd0bBh3B1e0gBjBf1bB1a0aB2dBc1h1bBBiBaBjBa2bB1gBBh0BdBBBaBeB10d1aB1hB0gBcBcBa1c0aBcBc1g0BhBBaBdB2BeBaBB1d0BhBBg0Bb1a0j2aBiBBbBhBc0d0BaBaBBb1fBj2gBeBBBhBb1dBB1bBBBa22a2dBg2aBa1BfBBdBaBb1aBaBaBf3g1aBaBBaB0Ba2d3b1b1f10dBgBa2bBj",
     "puzzleID": "8065822"
   },
   {
@@ -2088,7 +2088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #16",
     "width": 25,
     "height": 25,
-    "task": "aBdBa2a2BfBaBBBe2dBd1eBdBa2dBf1Ba3d1b2dBdBfBBa2g4aB1aBb1B0eBdBa1cBbBaBbBBa3dBBBaBbBBcBB1aBd4cBa2aBaBd1cBcBdBi2d1d2cBaBBcBc02dBdBaBeBa1c2eBa2BBd1c3d2bB2cBaBBd1b3aBaBbBc2aBcBa3cBb1aBa3bBdBBa2cBBb1dBcBdB1BaBeBcBa1eBa3dBd1Bc1cBBaBcBdBd1i2d1c1c2d2aBaBa3cBdBaBB2cBBbBaBB1d1aBBb3aBb2cBa2d2eB1BbBa2BaBgBa2BfBdBdBb3dBaBBfBd1aBd1e2d1d2e1BBaBfB2aBaBdBa",
+    "task": "d0aBb2BBg1hBBgB1i2d2Bc0i1c2iBgBBBcBBkBa2aBaBBe0eB1aB0eBc2BBBc1aBbBa0f2d1c1aB1a0BBbBdBB2gBaBb2c1c0a1gBj1j1bBBaB0e2bBgBcBlBc02hBd0f0Ba0aBBf3d1hB1c1l1cBgBbBe2BaBBb0j0j1gBa0cBcBbBaBg1B2d2b10Ba2Ba3c1dBfBaBbBaBcB1BBcBe00aBBeBeB2aBaBa0kBBcBB1gBiBcBi2c2Bd2iBBgBBh1g1BBbBa0d",
     "puzzleID": "8065974"
   },
   {
@@ -2098,7 +2098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #17",
     "width": 25,
     "height": 25,
-    "task": "aBdBd3bBc2j3bBeBeBb2fBaBdBdBdBB0e1cBdBa1BBBb2Bd1BdB0b1bBdBd1B1d2f3d3dBdBBBcBBBBdBd3e2dBd2eBaBb2dBd4eBBeBBaBa2d1bBc2d2BbBbBbBeBd2bBc2BdBaBdBcBBcBh1a1BBa1a2a2aBB2a2hBcBBc2dBaBdB1cBb2dBe2b1bBb1Bd2cBbBdBaBaBBe1Be3dBd1b1a2eBd2d1eBdBdBBBBc3BBdBd2d4fBd11Bd2dBb1bBBdBBd2Bb1BBBaBd2cBe1BBd2dBdBaBf1b1eBe2b2jBcBb1dBd2a",
+    "task": "h2cBcBi2dBf2BBaB10e20aBc1f1aBaBBaB1e11BBaBe1a1aBbB1Bj2h1a1Bb2dBBbBbBgBbB2c1BiBh1d1a1BdBg1cBc1e1dBb2aBpBa1aBcB1bBd0gBaBaBc0cBBcBa0aBc010d1hBBBBBa0BBgBB3aBBBB1h3dB0BcBaBaBc11cBcBaBaBg1dBb0Bc3a2a2pBaBb3dBe0cBc0g1d1BaBd0hBi0BcB2b2g0bBbBBd2bBBaBhBj2BBbBaBa1eBaBBB1eB1a1Ba3aBf4c0a1Be1BBa3BBf3d0iBcBcBh",
     "puzzleID": "8066070"
   },
   {
@@ -2108,7 +2108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #18",
     "width": 25,
     "height": 25,
-    "task": "eBe1BaBfBBa2cB2fBa2Ba1c21f1B2BdBdBeBeBd1aBBeBBaBBBBa2BBBBBaBaBdBd2bBd1d1a21a2bBaBdBaBe2b3bBcBa2fBa1e1eBeBb2aBdBaBdBdBBBa3Ba2a1bBcBe4eBbBdBa3dBBBBa3d1d2cBa2b2BbBdBBc1aBa2cBcBBcBBcBcBa1aBc2Bd2bB3bBa2cBdBdBaBBBBdBa3d4bBe2eBc3bBaBa3BaBBBd2d3aBdBa3bBeBeBeBaBf2aBc3bBb3eBa2d2aBbBa3BaBdBdBbBdBd3aBa2BBB2Ba1BBBa0BeBBa3dBeBeBdBd1BB1f21c2a22aBfB1cBa2BfBaB1eBe",
+    "task": "Bg1hBBb2c1aBg2c2cBi0aBg1c02cB0Ba1b1aBbBBbBBh2b1hBbBjBaBgBBBgBb2aB1g2bBcB00hBeBaBb3bBdBnBc1c0aBBaBe12eBBb0aBaBBc1b1BBBeBg10c1bBBBgBhBi0a2gBa1iBhBg101b1c1Bg0e1BBBbBc1BaBa1b2BeBBe2a2Ba3cBc3n1d0bBbBaBe0h000cBb3gBBaBb0gBBBg0aBj1bBh0bBhB1bBBb2a3bBa2B0cB1c0g2a1iBc1cBg2a1c1b1BhBgB",
     "puzzleID": "8066935"
   },
   {
@@ -2118,7 +2118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #17",
     "width": 25,
     "height": 25,
-    "task": "d3dBfBaBBkBcBB1c3dB1dBcBe1dBe2gBc3dBdBa2bB1B1BBbBBbBBBd2dBdBBB3eBd2BdBeBcBaB1d1c2aBfBd2dBBdB0b2aBeBdBa2dBBaBaB1c2Bb2dBBaBaBaBg3bBfBc3Bb3BBc3a3eB2cBbBdBaBcBd12aB3dBcBaBdBb1cB2eBaBcBBBbBBcBfBb3gBaBaBaBBdBbB2cB1aBaB2dBaBd1e2aBb1BdBBdBdBfBa2cBd2Ba1cBeBdB1dBe2BBBd0dBd3BBbBBb2B1BBBbBaBd2dBcBg3e1d2eBc1dB1dBcB2BcBk1BaBf2d2d",
+    "task": "dBg2BBiBeBhBh3aB1dBg2k3gBgBd1jBb0e2pB1eBB3bB11g101eBdBBdBaBeBeBBd0Bd0aB0e1aBfBd1eBaB1BaBf1cBg0bBBBBBB1aBeBBbBe21g1f2hBiBh3fBgBBe0bBBe1aBBBB2BBb3gBc1f1aBBBaBeBdBf1a2eBBaBd00dB0eBe1a0d11dBeBBBgB0BbBB1eBBpBeBb3j0d2gBgBk1g1d20a3hBhBeBiB11gBd",
     "puzzleID": "8068528"
   },
   {
@@ -2128,7 +2128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #18",
     "width": 25,
     "height": 25,
-    "task": "aB1bBBd1b1d1b1BeBd1fB3cBaBeBdBeBBcBBh1c3dBa1cBb3b3bBBb2bBBeBBBa2b3aB2cBBd2BdBdBfBBbBbBcBBdBaBaBBBdBb1fBa3a2cBc3BfBa1b2BdB0aBaBc1BBc2dBaBe2dBcBBdBd2BdBe2f2cBgBaBcBcBcBa2gBc3fBeBd12dBdB2cBdBe2aBd2cBBBc3aBaB0dBBbBaBfB2c2cBaBaBf2b2dB0BaBa2d12cBbBbB1fBdBdBBdBBc11aBbBa21BeB3b1bB1bBb3bBcBa2dBcBhBBcBBeBd1e1aBc01fBdBeBBb1d1b1d1Bb11a",
+    "task": "c1b1gBb0a1a10eBhBa1BcBm2a0eBgBgBBcBcB2aBf1fB0BhBBaB2gB1Bd1BBe0bBi1cBb2aB1e2gBfBBaBfBBh1Bb1a0aBbBcBBBB2fBi11bBb3a2e1g0c1c2h1e01cBdBiBiBd1c11eBhBc2cBg0eBa1bBb1Bi1fB10BBc1bBaBaBb0Bh0Bf1aBBfBg1eBBaBbBc1i2b0eB2BdBB1gBBaB0h2BBf2fBaB0c0cB0g2gBe1aBm1c1Ba0hBeBBaBaBbBg1b1c",
     "puzzleID": "8068619"
   },
   {
@@ -2138,7 +2138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #19",
     "width": 25,
     "height": 25,
-    "task": "dBBc2c1BdBBc1eBcBdBb2b1e2d4dBbBa1bBBa11fBdBb1dBd1a1b3aBaBBbBBBdBeBeBd2a1BaBeBaBcBBBc2BcBb2aBd1bBaBBdBd3cBa3aBc1aBcBBb1c3aBa1c1B1d2BaB2BfBdBfBaBaBc1BBeBh1c2d1bB2cBBc2b2aBdBaBdBa1b3c3BcBBbBd2cBhBe2BBcBaBaBf3dBfB1BaB1dBBBcBa2aBc3bB1c2a2cBa1a2cBdBdBBaBbBdBa3bBcBBcBBBc3aBeBaBBaBd3e2eBdBB1b1BaBaBb2aBdBd2bBdBfB1a1BbBaBb1d3d0e0b1b1dBcBeBcBBdB1cBcB1d",
+    "task": "eBgBhBaBg1g2dBe1B2cBgBdBd0B1f1g3bBa3gBaBbBeBd2kBbBc3g2aBaBd4c00gBdBaBaBa4aBeB1a0B2aBhBbBcBBbBc2a2iBa21Bb10hBb01bBgBaBeBc2BBb1gBgBBcBcBa1gBa0cBcB1g1gBbBB2cBeBaBgBbB0bBh1Bb0BBa1i0aBc3bBBcBbBhBaBB2a20e1aBaBa1a1d2gBBcBd1a1a2g2cBbBkBdBeBb0aBg4aBbBg4f0B0d1dBgBc1BBe1d1g1gBaBh1gBe",
     "puzzleID": "8068731"
   },
   {
@@ -2148,7 +2148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #18",
     "width": 25,
     "height": 25,
-    "task": "dBBdBdB1b1bBa12eB2d2cBBBbBfBdBd2b1cBb2a1cB1c3eBBcBBd2BdBcBB2BBdBh2dBBaBa2d3b2a2BeBdBeBBbBd2aBb1dBcBbB3bBBbBaBbBa2bBb2a1c3cBbBaB1eBa3bBBcBa3eBBaBbBBBeBfBc0dBdBc1b2a2c2b2d2cBdBbBc3aBbBcBdBd1cBfBe1BBb1aBBe2aBc2Bb1a1eBBa3bBc2c2a2bBb2a2bBaBbBBbBBbBc1dBbBaBd1bBBeBd1e21aBbBd3aBaBBdBhBdB1BB2cBdB2dBBc11eBcB0c2a3b1cBbBd3d1fBbB1Bc2d3BeBBa1b1b1BdBdB0d",
+    "task": "0b1c0a1dBBhBbBd0gBa1eBh0a0c00g1kBaBBB1i0fBBdBdBg1e3aBBBe1b2dBhBBeBBbBc0aBB0b1Bd2BgBBBBb1aBb1e1c1g2d1b1a0aBBBcBkBdB2e1a3bBBcBB00BhBgBhBcBc1c0h0gBhBB000c11b1aBeB1dBk1c20Ba2aBb0d1g2cBe2bBaBbB1BBgBBd02b1BBaBcBbBBe1BhBd2bBe0BBa2e2g2d2dBBf2iBBB1aBkBgBBc0a1h2eBa1gBd1bBhB1d0aBcBbB",
     "puzzleID": "8068041"
   },
   {
@@ -2158,7 +2158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #19",
     "width": 25,
     "height": 25,
-    "task": "eBfBaBb2aBc1a2cBc2dBf3bBb2cBbBb2dBcBbBBaBdBeBb3aBBcB1Bc20d1fBd1bBaBd1aBBdBd2dB0aB1cBaB3aBBbBaBdBe1Bc2aBaBbBc2iBBd1b2Ba2c2f1aBd1d1fB1b2dBa2a0dBcB1f2d2dBe0aBbBBaBa2dBBaBaBa21d2aBa0BbBa1e2dBd2f2BcBdBaBaBdBbBBfBdBd2a2f1c3aB1bBdBBiBc2b1a3aBcB1e2dBaBbB3aBBa1c21aBBd3dBdB1aBd1aBbBdBf2d11cBBBc2Ba2bBeBdBaBBbBcBdBbBbBc2b1bBfBdBc0c3a1c1a2bBa2f1e",
+    "task": "gBe0cBgBd2b011gBb2Bc3c1BbBdBa1BaBaBb0b2eB0iBBdBBBh1f2c2i1aBaBBf1aBBBa1BdBBgBg1j2gBa2b0e20bBdBe3a2j0fBg2iBBb11dBg1a1B2gBbB2aBaBlBBg2BlBaBaB0b0gBB2a0gBdBBb0Bi2g4f0jBaBe4dBbB0e1b2aBgBjBg1gB1d11aBBBa2f0Ba1aBiBc0f2hBBBd0BiBBeBb1bBaBaB1aBdBb31c3c20bBgBB1b2dBgBcBeBg",
     "puzzleID": "8069102"
   },
   {
@@ -2168,7 +2168,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #20",
     "width": 25,
     "height": 25,
-    "task": "bBBeBBe1c1i11d1bBaBeB1g1b1c3d11Ba1hBBd2eBe1B3bBc2cBbBBBBBB2a2gBc1b1a1aBbBbBcBaBBcBeBdBaBe4bBbBd1e1e1bBd2a2cB1cBb2aBaBaBbBBBbBeBBBhBb2b1aB1a2cBa3b1a3cBb3e2c3aBaBdBBc3dBdBcBBd2a2aBcBeBb1c1a1bBaBcBaB1a2b1bBhB1BeBbBBBbBa2a1aBbBcBBc1aBdBb2eBe3dBb1bBe2aBd2e2c2BaBc2bBbBaBa1b2cBgBa1BBBBB1bBcBc1bB12eBeBd2BhBa2BBdBc2bBgB1eBa3bBdB2iBc1eBBeB1b",
+    "task": "e1bBg1a0p1BjBb1g1bBBdBf0f1aBBbBa1aBBa01a0fBa1eBBBBcBBn1j0cBg1b2b2e01aBaB1b1dBBg0bBb1e3aBBg0d1f2BbB1e1BaB0g1BbBBe2b2dBBi0dBaBbBl2BbBc3c2bBBlBb3a3dBiBBdBbBeB3bB1gBBa0Be1Bb3Bf0d1g01aBe1b2b0gBBd1b0BaBaBBe0b2b1gBcBjBnBBcBBBBeBaBfBa2Ba2BaBaBbBBa2f1fBd12bBgBb2jB2p0aBg1b1e",
     "puzzleID": "8069185"
   },
   {
@@ -2178,7 +2178,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Special Daily #1",
     "width": 30,
     "height": 30,
-    "task": "dBeBfBa3aB1eBg2a2e2BaBdBcBBBfBe2fBaBfBa32dBd1BdBf13cBaBBcBa2dBBc3dBb3f3aBdBa2aBa2bBBaBe2BbBaBbBaBdBBb3bBaBbBBd1dBBaBdBdBa2e2eBdBd3BaBBaBd1eBbBa2c3bBcBc3cBdBb4aBeBBdBBe2d1eBBbBdBd2cBbBdBBd2Bd1b1eBa4cBa2d1d2d1aBaBaB1bBa3d3aBaBfBeB1dBbBdBbBd1BeBfBa2a1d3aBb2BaBaBa3dBd3dBaBcBa1e1bBdBBdBBd3bBc3d2dBbBBeBdBeBBdBBeBa2bBdBcBcBcBb2cBa1bBeBdBa2BaBBd3dBe1e2aBdBd1aBBdBdBBb3aBb2b1BdBaBb2a2b3BeBaBBbBaBa2a1dBa2fBb2d2c1Bd3aBc3Ba3cBBfBdBBdBd1Ba2f2aBf3eBfBB1c2dBaB1e2a2g2eBBaBaBfBe1d",
+    "task": "c1gBgBB0a1h0B1bBbBBBb3dBcBd2bBa1g2g1Bd2aBbBd1dBb0cBc3l0eBgBa3eBe0fBBa10aBB1d0aBe1BBa1eBaBBaBh0e1eBdBgBb0fBBa3dB00d0dBa1B1bBk0BhBcBc0j1a1c0BBc1bBBBaBa0f1gBaB0Be1BBBg1dB1dBBhBBaBaBb1BbBd3cBdBc2aBjBgBb02p30bBgBj1aBc3dBc3dBbBBb1aBaBBhBBdBBd2g1B1BeB1BaBgBf1a1aB10bBcBBBc2a0jBcBcBhBBk1bBBBaBd1dBB2dBaB1f0b0g1d2eBeBh0a1Ba1e0a0BBe0a2d1B0aBBaB0fBeBeBaBgBeBl1c2c1b1dBdBb0aBdBBgBgBa1bBd3c1d0bB1Bb1bB01hBa0BBg2g0c",
     "puzzleID": "daily-1"
   },
   {
@@ -2188,7 +2188,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Special Weekly #1",
     "width": 30,
     "height": 40,
-    "task": "c2eBb1d1c2a2d2b1b2dBc2cB1bBc01b2dBd2b2dBeBBgBaBBdBcBe1eBa1a1a1aBbBBbB2c1b1a1d1BBf1e3cBcBbBdBc1a2b1aBdBa2a11a2d1d1d2Bb1cBaBdBaBBbB2a2d2cBdBB1dBdBBa4cB2dBcBc2a2b2bBa2Bc12dBa2BBbBe1d2a2fBbBd2aBdBB2d2cBa3aBBBdBBaBbBd11BdBdBdBeBeBfBcB1c21cBBb2d2a1g11e0e1cBfBaBbBBdBBBaBb2dBa2bBB2b3e2b0d3b2BBcBBc2b2e2BaBBcBe1a1dBb1dBe11c2BbBfBBdBBfBbBBc3BeBd2bBd3a2eBcBBa22eBb1c1BcB2BbBdBbBe1bBBBbBaBd2b1aBB1dBBbBaBfBc3eBe21g3aBd1b2BcBBcBBc2fBeBe2d1d2d2BBd2bBaBBd2B1a1a2cBdB1BdBaBd2bBfBa2d3e1bBB3aBdBBc22aBb3bBaBcBcBdBBc3aB2dBdB1Bd2c1d1a3BbBBaBd1aBc3bBBd1d2dBa1BaBaBd3aBb1a1cBd2bBcBc1eBf10Bd2a2b2c3BbB2bBa2a3aBaBeBe1cBdBBaBgB2eBd2bBdBd2bB1c1b2BcBc1d1b0b2d2aBc2dBb1eBc",
+    "task": "bBe2gBaBhBiBhBb0d1b0e20h1h0aBb1Bi1a1fB1iBh0BdB2cB2b0BdBh1BgBaBf2Bb2h00gBa1BBdB2hBaBaBa4bBBhBBd3c1a11b3c0g3h3dBcBBeB1aBaBf1b20bBeB10eB2a2fBB0BaBg1Bg3cBd2g1dBjBa2bBe0B0jBa110dBb2B1cBBe1BBa0BhBcBeBa01Bb0h0mBfB1e0aBk3aB1B0g0a01fBb0gBj2e2c0BaBBa2bBb01cBaBpBa1c1Bb1b1a0Ba0Bc1e0j1g2b0f11a1g00B0aBk1aBe0BfBmBhBb2BBaBe0c1h0BaBBBeBBcB11b1d2B1aBjBB2eBbBaBj1d1gBd2cBgB0gBaBB1BfBa2Be2BBeBbBBb2fBaBaB1e11c0dBh2gBc1b10a2c1dB0hBBbBaBaBaBh1BdBBBaBgBBhBb1BfBa3gBBh1d1Bb2Bc20d01h1iBBf0a1iBBb1a1h1h12eBb1dBbBhBi0h1a1gBe1b",
     "puzzleID": "weekly-1"
   },
   {
@@ -2198,7 +2198,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Special Monthly #1",
     "width": 40,
     "height": 50,
-    "task": "e1d2e2dBb2d2cBBe2d1a3a2cBc3c1c1e2f2c1dBf1f1cBBc1a2aBBaBf1b1cBe2a1cBBeBa1a1bBcBa2b1a2d12eBa21d11eBBg3d1Ba2b11a2e2bBa1aBa1a1cBc2B2Be1aBd2a2b1a1a1b1e4a2dBdBa2cBd2a2b1eBa1b3a3aBa1dBe1b2d2d1dB1aBjBc2e1bB3a1a1b2eBd1c2c2b2a2a2bBa1b2f3a2Ba2b0a1b11aB2f1a21cBe2Bd21dBbBe1BBcBeBdBdBc3d1a1eBd2b1fBeBaB1e2aBBBe1f1dBe0bBBeB2dBcBaBb12fBb3bBaBb3bBaBcBb2a21c1d2cBBd12c2dBaBa11bBBaBe12BdBb2aBdBcBd1a2d2aBBb3BdBBd2BfBaBb2dBfBd2bBe2dBd2cB2cBg1BBf1b1Bb1aBb2dBb2aBa2d2d1eB1d2d2b2aB1bBd2b1b3c2dBbB1e1cBdBBdBaBd2a2a1Bb2a1BaBb2d1bBc1Bb2a1c12BeB3a2e2b2b2dBd2b11b2dBd2b1bBe1a3Be1BBcBa1bBBc1b1dBb2a2Ba2bB3a3aBd3aBdB2d1c2e11b1d4c2b3b2d1bB2aBb2d2d1Be2d2d1a2a1b2d2bBa2bB1bBfBB1g1cB1cBd2dBe3b1dBfBd1bBaBfBBd22dB1bBBaBdBaBdBc1dBaBb2d1BBe1a11bBBaBa1d3c11dB1c2dBc2Ba1b1c2a1b3b1aBb3bBfB2bBa2cBd12eBBb3e1d1f1eB2Ba1eBBaBe2f2bBd2e1a1dBcBdBdBe2c1B3eBb2dB1dB1e2cB1aBf22a1Bb2a2b1aBBa1f1b2aBb1a2aBb2cBc1dBeBbBaBaBBb1e2cBjBa11dBd2d2bBe2d0a2a1aBb2a1e2bBa2d1c2a0d0dBaBeBb4aBa2b1aBdBa1e1BB1c1c2a2aBa2a2b2e2aBBb2a2Bd1gBBe21dB2a3eB1dBaBbBa1cBb2aBa2e2Bc1a1eBc1bBf2a21aBaBc21cBf2fBd1c1f2e1cBc3c2c2aBa2dBe2Bc1d1bBd1e2d1e",
+    "task": "g1g1g0b1c0cB0b1c0Bb22g0a1eBc12f2dBeBa4h1BbB1eBg2a1a0hB0gBB1a1b0g00a0BBa2bBf0gBa12Bb1aB11fBb0cBd0BaB1aBeBbBcBa0e1k0i2gBg4gBbBb2jBfBa0h1h0aBBeBa1gBe10Bi3e0b2bBBaBBiBg1h0B02d00b3b1a1aBa1B1gBc1b00BBeBf1B10dBBdBBbBa1Bd0BBg1d3f1e3a2B1aBf0bBe010cBB1h2f0dBf1BgBg0a1g10aBaBBBd2c11b1BBfBaBeBb0cBa2h2g1e0b2a1e1b0g1B0jBb2a1aBaBe0a1gBBeBBBa0eB1eBBb1c1j0B0c0BBh0c0o3dBbBh0B01cB0000cBb0bB2a3gBe200B1g001c2aBb2fBb1c111Bh1gBb0g0b1BB1aBBjBdB0a0dB0c1aB0a1gBa1dBa2a2nBaBaBd0a0g0aBBaBc0Bd1a1BdBj1BaBB10b0g0bBg3h00B0c2b0f2b1a1cB0BgBB001e2gBaB1b1bBc01001c0010h0b1d1o0c0hB00c11Bj0c0b1Be10e1aB01eB0gBa3eBaBa0a1bBj10Bg1b3e1aBbBe0g1h0aBc0b0e0aBf0B1b2BcBd1BBa1a0Bg0a1g0g0Bf1dBfBh011cBB1e3bBf0a00Ba0eBfBd0gBB2dB1a1bB1d00dB2B1f2eBBB0b0cBg1BBa0a1a1b2b02dBB01h0g2iB1aBBbBb0e1i210e0g2aBe20aBh1h1a0fBjBb1b2g0g0g1iBk0e0aBcBb0eBaB1aB1d1c1bBf0BBa0b111aBg0f2b1a011a1Bg0bBa210g11hBaBaBg1e2Bb0Bh1a1e1d2f00c2e2a2g00bB0c1b01cBc0bBgBg1g",
     "puzzleID": "monthly-1"
   },
   {
@@ -2208,7 +2208,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #4282857",
     "width": 7,
     "height": 7,
-    "task": "0b2e1a2g1c2a1c3g3a1e1b1",
+    "task": "a2c1aBb3lBBBl3b2a1cBa",
     "puzzleID": "4282857"
   },
   {
@@ -2218,7 +2218,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1739823",
     "width": 7,
     "height": 7,
-    "task": "d02a1aBdBg2a2a2gBd2aBaBBd",
+    "task": "a3cB0c0cBc1kBc0cBc10cBa",
     "puzzleID": "1739823"
   },
   {
@@ -2228,7 +2228,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #9303936",
     "width": 7,
     "height": 7,
-    "task": "c12b1b1gB0i1Bg1b1bB1c",
+    "task": "h2cBfBB2e1BBfBc2h",
     "puzzleID": "9303936"
   },
   {
@@ -2238,7 +2238,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1053033",
     "width": 7,
     "height": 7,
-    "task": "c1c1e1gB11aBBBgBe3c1c",
+    "task": "a1a1Bc1d2c1mBc1dBcB0a1a",
     "puzzleID": "1053033"
   },
   {
@@ -2248,7 +2248,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #5121174",
     "width": 7,
     "height": 7,
-    "task": "0b0cBk3a1eBa3kBcBb1",
+    "task": "2aB1bBcBb1uBb2cBbB1aB",
     "puzzleID": "5121174"
   },
   {
@@ -2258,7 +2258,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #2854726",
     "width": 7,
     "height": 7,
-    "task": "f2BBBaBi1aBa1a1iBa1BB0f",
+    "task": "d2c3e3cBdBa0d1c2e1cBd",
     "puzzleID": "2854726"
   },
   {
@@ -2268,7 +2268,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #8596118",
     "width": 7,
     "height": 7,
-    "task": "1c01bBl2e1lBbB1c2",
+    "task": "a0h1d11eBc1e20d3h1a",
     "puzzleID": "8596118"
   },
   {
@@ -2278,7 +2278,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #3315542",
     "width": 7,
     "height": 7,
-    "task": "c1BaBeBbBq2b3eBaB2c",
+    "task": "i2BcB2aBe4a2eBaB1cB3i",
     "puzzleID": "3315542"
   },
   {
@@ -2288,7 +2288,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #4119460",
     "width": 7,
     "height": 7,
-    "task": "d2a2BgBg2aBgBg12aBd",
+    "task": "c1BaB2cBcBa1a2i1aBaBcBc0Ba12c",
     "puzzleID": "4119460"
   },
   {
@@ -2298,7 +2298,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #5991343",
     "width": 7,
     "height": 7,
-    "task": "bBa1cBdBfB11cBB0f1dBc1a2b",
+    "task": "a1Be2aBb0cBmBcBbBa2e11a",
     "puzzleID": "5991343"
   },
   {
@@ -2308,7 +2308,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7632349",
     "width": 7,
     "height": 7,
-    "task": "c2a2b1B1e1o1eBB2b2aBc",
+    "task": "cBf1a3cBf3aBf2c2aBfBc",
     "puzzleID": "7632349"
   },
   {
@@ -2318,7 +2318,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #3879364",
     "width": 7,
     "height": 7,
-    "task": "a1a0g0c2a0c1e2c1a3c3g2a2a",
+    "task": "eB1Bb3aBdBmBd2a1b1BBe",
     "puzzleID": "3879364"
   },
   {
@@ -2328,7 +2328,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #3340752",
     "width": 7,
     "height": 7,
-    "task": "d1BBh3bBeBe1b4hBBBd",
+    "task": "cBb2cBaBc3eBcBe3cBaBc1b1c",
     "puzzleID": "3340752"
   },
   {
@@ -2338,7 +2338,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4933448",
     "width": 7,
     "height": 7,
-    "task": "cBBa2Ba3aBfB1aBeBa21fBaBa1BaBBc",
+    "task": "bBd2Bj1b1cBbBj11d2b",
     "puzzleID": "4933448"
   },
   {
@@ -2348,7 +2348,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4549048",
     "width": 7,
     "height": 7,
-    "task": "g2aBBBfBaBBe1Ba1f102aBg",
+    "task": "0c0BkBBcBc0c01k2Bc1",
     "puzzleID": "4549048"
   },
   {
@@ -2358,7 +2358,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #6579839",
     "width": 7,
     "height": 7,
-    "task": "BaB1iB3sBBi2Ba1",
+    "task": "gBaBaB3a1eBg1eBaBBa2aBg",
     "puzzleID": "6579839"
   },
   {
@@ -2368,7 +2368,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #2448248",
     "width": 7,
     "height": 7,
-    "task": "e2BaBgBb3i3bBg1aBBe",
+    "task": "dBgBbBa3b0b3a3b1bBaBb0g1d",
     "puzzleID": "2448248"
   },
   {
@@ -2378,7 +2378,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4862667",
     "width": 7,
     "height": 7,
-    "task": "a3d1dBbBfBeBf1b1dBd2a",
+    "task": "b2kB0a2b1gBbBaB1k2b",
     "puzzleID": "4862667"
   },
   {
@@ -2388,7 +2388,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4593473",
     "width": 7,
     "height": 7,
-    "task": "d1dB2Bb0aBeBBaBBeBa1b21BdBd",
+    "task": "eBgBb13eBa2e2Bb2g2e",
     "puzzleID": "4593473"
   },
   {
@@ -2398,7 +2398,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #2467102",
     "width": 7,
     "height": 7,
-    "task": "cBB1bBcBb1qBb1cBb1B2c",
+    "task": "h2f121dBc1dBBBf2h",
     "puzzleID": "2467102"
   },
   {
@@ -2408,7 +2408,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #7056626",
     "width": 7,
     "height": 7,
-    "task": "aBBe1Bc0f1a1c2aBfBcBBe11a",
+    "task": "BBe0Ba0b2aBBe0cBe1Ba1bBaBBe1B",
     "puzzleID": "7056626"
   },
   {
@@ -2418,7 +2418,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #4697658",
     "width": 7,
     "height": 7,
-    "task": "BeBa2aB3dBoBd12a3aBeB",
+    "task": "aB1b1c1Ba1hBb1b0h0aBBc0bBBa",
     "puzzleID": "4697658"
   },
   {
@@ -2428,7 +2428,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #5857341",
     "width": 7,
     "height": 7,
-    "task": "fBbBb1eBc4c0cBeBb3b1f",
+    "task": "h1a02eB0c1c2cBBe0Ba2h",
     "puzzleID": "5857341"
   },
   {
@@ -2438,7 +2438,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Normal #6507255",
     "width": 7,
     "height": 7,
-    "task": "B1n1e12aB2eBn2B",
+    "task": "BaBj2e2BBa3a3aBBBe2jBaB",
     "puzzleID": "6507255"
   },
   {
@@ -2448,7 +2448,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #5686995",
     "width": 7,
     "height": 7,
-    "task": "Bd1b2cBbBeBe2eBb1cBb1d2",
+    "task": "cBa1aBl2B0cBB0l2a1a1c",
     "puzzleID": "5686995"
   },
   {
@@ -2458,7 +2458,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #9017698",
     "width": 7,
     "height": 7,
-    "task": "cBBb2h2a2k2aBh2bB1c",
+    "task": "0gB2BgB1BaBaBa2aBBBg2B1gB",
     "puzzleID": "9017698"
   },
   {
@@ -2468,7 +2468,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #3478210",
     "width": 7,
     "height": 7,
-    "task": "bB1aBb2eBgBBB12gBe2b1aBBb",
+    "task": "a2d1eBBaBd10aBaBaBBd2aB2eBdBa",
     "puzzleID": "3478210"
   },
   {
@@ -2478,7 +2478,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #1342921",
     "width": 7,
     "height": 7,
-    "task": "BcBBb1a2d2BoB1d3aBbBBcB",
+    "task": "fBh1b22aBb3bBaBBb1h2f",
     "puzzleID": "1342921"
   },
   {
@@ -2488,7 +2488,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #9627837",
     "width": 7,
     "height": 7,
-    "task": "b2a1bBd2c2bBcBaBc2bBcBdBbBa2b",
+    "task": "aBaB1l1c3bBbBcBlB2a1a",
     "puzzleID": "9627837"
   },
   {
@@ -2498,7 +2498,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #5903259",
     "width": 7,
     "height": 7,
-    "task": "g3aBgBa2BcBcBBa3g3aBg",
+    "task": "i2b2d21dBaBd21d3b1i",
     "puzzleID": "5903259"
   },
   {
@@ -2508,7 +2508,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #4279932",
     "width": 7,
     "height": 7,
-    "task": "a20g2b1a2eBeBe2aBb2gBBa",
+    "task": "fB2gB1BfBfBB2gB2f",
     "puzzleID": "4279932"
   },
   {
@@ -2518,7 +2518,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #1696907",
     "width": 7,
     "height": 7,
-    "task": "Ba1a2aBe3cBaBa2gBaBa3cBeBaBaBaB",
+    "task": "Be11dB1gBBBaBBBgB2dBBe1",
     "puzzleID": "1696907"
   },
   {
@@ -2528,7 +2528,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #5699753",
     "width": 7,
     "height": 7,
-    "task": "2aBfBb12gBeBg2Bb2fBaB",
+    "task": "a1f0a0Ba2c1c0e1cBcBaB2a1fBa",
     "puzzleID": "5699753"
   },
   {
@@ -2538,7 +2538,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #6570478",
     "width": 7,
     "height": 7,
-    "task": "gBBBcBc2a1i2a1c2cBB2g",
+    "task": "dB1cB0f0mBf13c1Bd",
     "puzzleID": "6570478"
   },
   {
@@ -2548,7 +2548,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #7221796",
     "width": 7,
     "height": 7,
-    "task": "a2dBcBdBBbBi2b22dBcBd2a",
+    "task": "a1BB0cBa1d1q0dBaBc1BB1a",
     "puzzleID": "7221796"
   },
   {
@@ -2558,7 +2558,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Hard #6074542",
     "width": 7,
     "height": 7,
-    "task": "c3aB1d3d2gBg1dBd0Ba3c",
+    "task": "dBbBa21BBb1f1cBf2bBB11aBb1d",
     "puzzleID": "6074542"
   },
   {
@@ -2568,7 +2568,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3917365",
     "width": 10,
     "height": 10,
-    "task": "aBd2aBcBeB22dBi1b1dBBb2dBb02dBbBiBd12BeBcBa2dBa",
+    "task": "f1BiBBa2eB0gBBgBBhB1g2BgBBe3a0BiB1f",
     "puzzleID": "3917365"
   },
   {
@@ -2578,7 +2578,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3675932",
     "width": 10,
     "height": 10,
-    "task": "cBd11dBfB1d3c2bBdB3dBB2d1BBdB2d2bBcBdB2f1dB1dBc",
+    "task": "bBb1BBBh0aBeBBb11d2e1p0e2d1BbBBe1a1hBBBBbBb",
     "puzzleID": "3675932"
   },
   {
@@ -2588,7 +2588,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #8721168",
     "width": 10,
     "height": 10,
-    "task": "BaBd3gBeBBeBBd1i2aBBd12a2iBd21eB2eBg2d2aB",
+    "task": "a1f1cBBhB0f1cBbBB11bBaBh4a4bBB1BbBc0fBBh11c1f1a",
     "puzzleID": "8721168"
   },
   {
@@ -2598,7 +2598,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #5124393",
     "width": 10,
     "height": 10,
-    "task": "dBaB2aB1cBg13cBaBBc4cBaBBBBa3hBaBBB1aBc2cB2a2cBBgBc22aBBa2d",
+    "task": "iBaBB1aBe0f11a1gBbB3l1BbBg2aB0fBeBa2BBa1i",
     "puzzleID": "5124393"
   },
   {
@@ -2608,7 +2608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6381240",
     "width": 10,
     "height": 10,
-    "task": "cBe2e2b3c2dBgBBc1Bb2dBBd3bB1cB2g2d2c3bBe2eBc",
+    "task": "aBdBBBBe0BiBb3a30n0dBn1Ba0bBiB2eBBB0dBa",
     "puzzleID": "6381240"
   },
   {
@@ -2618,7 +2618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #8851657",
     "width": 10,
     "height": 10,
-    "task": "Bc3a2hBh2d1dBaB1BB2cBdBBd1c0BBBBaBd2d1hBhBa1c1",
+    "task": "BgBbBa3aBj1b1gBdBBb1B2b0BBb2BdBgBb0j1a1aBb1g1",
     "puzzleID": "8851657"
   },
   {
@@ -2628,7 +2628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3255626",
     "width": 10,
     "height": 10,
-    "task": "BBb20bBgBa1aBcBdBa3dBeBBBb1d2b2BBeBdBaBd2c2a1a1g1b1BbB1",
+    "task": "g1dBc1dBBb1c1g2aBbBdBaB1aBd1bBa0gBc1bB2d0c3dBg",
     "puzzleID": "3255626"
   },
   {
@@ -2638,7 +2638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #9684134",
     "width": 10,
     "height": 10,
-    "task": "b1bBBa1eBdBdBd22cBfBaBaBaBd2aBa3aBfBcB1dBdBd1eBa2Bb2b",
+    "task": "gBf2B1j0aBfBd10Bc2d0cB0BdBf0aBj2B2fBg",
     "puzzleID": "9684134"
   },
   {
@@ -2648,7 +2648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #9250791",
     "width": 10,
     "height": 10,
-    "task": "a0c1Be1a1b2a3fBg1aBcBbBBcBBBBcB2bBc1a2gBf2a2b2a1eBBcBa",
+    "task": "cBBBb1b2BBBaBd2bBa1gBgBd2aBBaBd1gBg1aBb0dBaB110b2b1BBc",
     "puzzleID": "9250791"
   },
   {
@@ -2658,7 +2658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4764211",
     "width": 10,
     "height": 10,
-    "task": "e2aBBfBe3a2e2fBeB0BbBa3Ba1b3BBeBfBe2aBeBf1Ba1e",
+    "task": "BBBcBf2Bb2aBg12fBh01h1Bh2f3Bg3aBbBBfBc01B",
     "puzzleID": "4764211"
   },
   {
@@ -2668,7 +2668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #9406480",
     "width": 10,
     "height": 10,
-    "task": "B0fBg3d2f0d2cBBBcBa1bB1BBb2aBc1B1cBdBf1d3gBfBB",
+    "task": "bB1jBfB1b11a1a3a2h2aBeBBeBa3h1a3a2a1BbBBf3j11b",
     "puzzleID": "9406480"
   },
   {
@@ -2678,7 +2678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #2252636",
     "width": 10,
     "height": 10,
-    "task": "c2d0BBa1d1hBfBc1bBdB2a1b0a2BdBbBc3fBh2dBaB1Bd1c",
+    "task": "0hBBd2f2B1eBfB3aBhBBhBa02fBeBB2f1dBBhB",
     "puzzleID": "2252636"
   },
   {
@@ -2688,7 +2688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #1454263",
     "width": 10,
     "height": 10,
-    "task": "1bBcB1e1a2gBiBa3bB1BcBaBd3aBc1BBb3aBiBgBaBe1Bc3bB",
+    "task": "BBg2a1e1c1cB1cBdBbBbBgBBgBbBb1dBc11c2c3eBaBgB1",
     "puzzleID": "1454263"
   },
   {
@@ -2698,7 +2698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #2019398",
     "width": 10,
     "height": 10,
-    "task": "BdBBaBe1BhBd2dBb2c3aBdBBBBdBa3c1b2d2d1hBBeBaBBdB",
+    "task": "gBaBa2aBBgBbBB2c0b000aBa0r1a1a101bBcB0Bb2g12a1a1aBg",
     "puzzleID": "2019398"
   },
   {
@@ -2708,7 +2708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #7538686",
     "width": 10,
     "height": 10,
-    "task": "Bd1BbBa2dB2hBgBbBbBaB3a4b1BBBb3aB2aBb2b2gBhBBd2aBbBBdB",
+    "task": "1gBBf2dB0bB1d1Bh1BnBBhBBd02bB1d3fBBgB",
     "puzzleID": "7538686"
   },
   {
@@ -2718,7 +2718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #2125421",
     "width": 10,
     "height": 10,
-    "task": "1c2dBdBBbBeBa3d2bBbBbBBaBaBaBd2aBa3aB2bBbBbBd3a2e2bBBdBdBc0",
+    "task": "b0bBb0bB2b1gBa0Bl2BgBBB2gBBlBBa1g1b1Bb1b0b1b",
     "puzzleID": "2125421"
   },
   {
@@ -2728,7 +2728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #9504200",
     "width": 10,
     "height": 10,
-    "task": "d0dBc1gBaBd3bBdBc2aB3aBcB1c4aBBaBc2d1bBdBa3gBc1dBd",
+    "task": "1cB1dBdBdBBf2BBaBdBj1bBj2dBa1B3fBBd1dBd1Bc1",
     "puzzleID": "9504200"
   },
   {
@@ -2738,7 +2738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #9533910",
     "width": 10,
     "height": 10,
-    "task": "aBc1c2d3aBh3fBdBb3d2BaBb4aBBd1bBd0f2hBaBdBc3c1a",
+    "task": "b01bBBdBcBdB1b1c01BqBBq101cBb1BdBc0d20b0Bb",
     "puzzleID": "9533910"
   },
   {
@@ -2748,7 +2748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #6220897",
     "width": 10,
     "height": 10,
-    "task": "1f2fBaBcBeBc1b1dBaBBBb2b2bBb4bBBBa2dBbBcBe2cBa1fBfB",
+    "task": "eBBk4dBc4e0aBBa2hBaB3aBhBa30aBe4c1dBkBBe",
     "puzzleID": "6220897"
   },
   {
@@ -2758,7 +2758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #1911259",
     "width": 10,
     "height": 10,
-    "task": "eBh2aBa4a1dBcBb2dBaBaBa2bBaBbBaBb2a2aBa2d3bBc1dBa2a2a3h2e",
+    "task": "dBB0bBc3BdBg0BaBc1c0i0b1iBcBc0aBBg1dB2cBbBB0d",
     "puzzleID": "1911259"
   },
   {
@@ -2768,7 +2768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #9863980",
     "width": 10,
     "height": 10,
-    "task": "c2B1h1dBdBj2b11a1BBaBBaBbBaBBaBBBaB1bBj2d1dBh0B2c",
+    "task": "gBfB2g1bB0g0BaBbBf1b1fBbBa22gBBb2g3Bf1g",
     "puzzleID": "9863980"
   },
   {
@@ -2778,7 +2778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #8846973",
     "width": 10,
     "height": 10,
-    "task": "cBdBf1cBb2d3f3a3bBa1b1cBbBcBb1a2bBa1fBd1bBcBf3d1c",
+    "task": "g0c4jBb2BBBhBbBg3B1BgBbBhBB0Bb2jBc2g",
     "puzzleID": "8846973"
   },
   {
@@ -2788,7 +2788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #9722007",
     "width": 10,
     "height": 10,
-    "task": "c2c2bBd1cB2eBfBd2bBb2b2a21a2bBb2b2dBfBeB2c3d1bBcBc",
+    "task": "iBc3BBBdBBb0bB0c3bBj3d1jBbBc12bBbB1dBB21cBi",
     "puzzleID": "9722007"
   },
   {
@@ -2798,7 +2798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Normal #1283975",
     "width": 10,
     "height": 10,
-    "task": "b11cBaBe3hBi1c2a1aBBbBaBbBaBbB1a0a2cBi1h1eBa1c11b",
+    "task": "BbBcBBBBf0f2h20BaBh0f1h2aB0BhBf0f2BBBcBbB",
     "puzzleID": "1283975"
   },
   {
@@ -2808,7 +2808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #7986880",
     "width": 10,
     "height": 10,
-    "task": "eB2aBe2d1BeBe3a1aBBaBBBbBdBBdBbBB2aBBa3a3eBe1Bd1e1aBBe",
+    "task": "bBa3cBcBb3bBcBcBb3a1BnB0b10n01a0b0cBcBb1bBcBcBa1b",
     "puzzleID": "7986880"
   },
   {
@@ -2818,7 +2818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #5508740",
     "width": 10,
     "height": 10,
-    "task": "dBBaBc2bBd2Be3gBdBb2aBa2a2b3a2aBa2bBdBgBe12d3bBcBaBBd",
+    "task": "a1d0B1bBeBBfB1d2eBbBBcBb0bBb2cBBbBe2d10f20eBbBBBdBa",
     "puzzleID": "5508740"
   },
   {
@@ -2828,7 +2828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #7047425",
     "width": 10,
     "height": 10,
-    "task": "1d1hBdBe1g1Bb1bB1BBcB1B1BBc1B1Bb1b3Bg2eBd3h2dB",
+    "task": "c1BBl1a0aBB1cBBbBjBbBf2b2jBb1Bc2BBa2aBlBB1c",
     "puzzleID": "7047425"
   },
   {
@@ -2838,7 +2838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #4985388",
     "width": 10,
     "height": 10,
-    "task": "aBa2c1Ba2dBc2fBc1eBe1aB1BaBbBaBBBa3eBe1c1f1c2d1aB1cBaBa",
+    "task": "hBc1a0B0aBBgBBhB1c02l2BcBBhBBg2BaBBBa2c2h",
     "puzzleID": "4985388"
   },
   {
@@ -2848,7 +2848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #1362949",
     "width": 10,
     "height": 10,
-    "task": "d2aBBBcB1Bc1g2iBaBa1aBbBBBdBB2bBaBa2aBiBg3c1B2cBBBaBd",
+    "task": "gBa1B2Bb1fBb00d1BnBd3n1BdB0bBfBbB0BBa2g",
     "puzzleID": "1362949"
   },
   {
@@ -2858,7 +2858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #5659822",
     "width": 10,
     "height": 10,
-    "task": "BdB2aBeBdB1dBcBbBdB2d2aBh0a2d2Bd2bBc2d1Bd3e2aBBdB",
+    "task": "b0a2dBaBBbBf0c2bBb0c1eBdBd2dBe1cBbBbBcBf2bB3a1dBaBb",
     "puzzleID": "5659822"
   },
   {
@@ -2868,7 +2868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #8189288",
     "width": 10,
     "height": 10,
-    "task": "aBc1d2dB2gBBh3d1b2BaBb0bBbBaBBb2dBhB1gBBd2dBc1a",
+    "task": "f11dBa2BBBgBaBaBdBB1kBb3kBBBdBaBa2g1BB1aBdB1f",
     "puzzleID": "8189288"
   },
   {
@@ -2878,7 +2878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #6432019",
     "width": 10,
     "height": 10,
-    "task": "aBb2a1a2fBjBc2dBaBb1BBBa3aBdBa2aBBBBbBaBd2cBjBf2aBaBb1a",
+    "task": "aBb0d1cBiBB1aB2dBaBg0aBhBa2gBaBd22aBBBi2c0dBbBa",
     "puzzleID": "6432019"
   },
   {
@@ -2888,7 +2888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #5011211",
     "width": 10,
     "height": 10,
-    "task": "eBcB1f1Be4dBfBaB1b2aBaBf2a1a1bBBaBfBd1e2BfB2c1e",
+    "task": "BBc3bBcBa4dBfBB1hBBh1dBh2BhBBBf2d1a2cBb2cBB",
     "puzzleID": "5011211"
   },
   {
@@ -2898,7 +2898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #8483929",
     "width": 10,
     "height": 10,
-    "task": "Bd2BgBd2b4dBe3dBBaBbB1hBBb2aB2dBe2d1b1d2gB2dB",
+    "task": "bBbBc1aB0hB0c2kBcBc1a1b0a0cBcBk2c1BhB0a2c0bBb",
     "puzzleID": "8483929"
   },
   {
@@ -2908,7 +2908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #6864681",
     "width": 10,
     "height": 10,
-    "task": "b2fBdBb3bBdBb1e3dBaBa2BbBdBbBBa3a2dBe4bBdBb3b3dBfBb",
+    "task": "aB1eBBbBfBe2a1a1fBf1b2fBbBfBf2a3a2eBfBbBBe01a",
     "puzzleID": "6864681"
   },
   {
@@ -2918,7 +2918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Hard #8690993",
     "width": 10,
     "height": 10,
-    "task": "f2b1c2c1fBBBgBe2a2Bb1a2b3aBbB2aBeBgB11f2c3cBb2f",
+    "task": "f11c1cBbBBb1aBa0aBBa1eBcB1c1B0b1BBcBBcBeBaBBaBa1aBbB2b1cBcB1f",
     "puzzleID": "8690993"
   },
   {
@@ -2928,7 +2928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #1300180",
     "width": 14,
     "height": 14,
-    "task": "c2d1cBBaBc2cBBiBd2c2cBaBbBBa3cB3d1BcBa2b4aB1cBBdBdBh1dBdBBcBBa3bBa1cBBdB2c3aBBbBaBc3cBdBiB2c1c3aBBcBd1c",
+    "task": "g2aBcBB2dBgBBhBg1c1aBa3dB1bBmBbBBiBBaB0dB0aBBiBBbBm2bB1d2a2aBc0gBh01g1dB12c1aBg",
     "puzzleID": "1300180"
   },
   {
@@ -2938,7 +2938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #3758476",
     "width": 14,
     "height": 14,
-    "task": "a11d1b1iBdB1eBdBh1b2e1dBcB2dB1aBBBcBa1fBaBcBBdB1c2aBf1aBcBB0a01dB3cBdBe4bBhBd0eB3dBiBb1d1Ba",
+    "task": "dBBBdBc3h2cBgBd1cBdBb3eBfBaBd1b2bBfB1bB2b2f0b0BbBBf1b1b1dBaBf1e1bBd0cBdBg2c3h1c2d1B0d",
     "puzzleID": "3758476"
   },
   {
@@ -2948,7 +2948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #4546961",
     "width": 14,
     "height": 14,
-    "task": "a11dBd1dBd02c2c1d1bBbB1d2cBBfBBbBdBc3cBcB2BdBd1aBd1aBdBd1BBc3c4c2d3b0BfBBcBdB1b2bBdBcBc1Bd2dBdBdBBa",
+    "task": "aBf2B2l3k1BgBdBBaBBBb1hBBaBc0eB0BB01aB1bBBl11bBBa2BBBBBe1c2aBBh2bBBBaB1dBgB0k0l1BBf1a",
     "puzzleID": "4546961"
   },
   {
@@ -2958,7 +2958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2606406",
     "width": 14,
     "height": 14,
-    "task": "BcBdBcBc11bBa2h1e2aBg2d0bB1BBaBbBaBBBBa2bBdBc2dBaBa2jBaBaBd1c1dBbBaB0BBa2bBa1BBBbBdBg1a1e2hBa2bB3cBcBdBcB",
+    "task": "h2b2aBiBdBdBaBBfB1f1BbBaBBBBBa2BgB1dB1Bb1a2BhBBbB1hBBa0bBB2dBBg0Ba000B2a1bBBfB1fBBa1dBd1i1aBb2h",
     "puzzleID": "2606406"
   },
   {
@@ -2968,7 +2968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #7403860",
     "width": 14,
     "height": 14,
-    "task": "1c1d2c1a2bBbBdBeBBeBBeBb3aBaBBa2aBBaBdBa1eBa2b1h12b0cBBB1cBb1Bh2bBaBeBa1d2aBBa3aBBa1aBbBeB2eBBe3dBbBb0aBcBd1cB",
+    "task": "aBbBBBb1bBb1a0d0c1f2aBBBiBfBfBaBBa0jBj2dBa1aB2aBaBd1j1jBaB2a1f0f1iBBBaBfBc3d0a1b1bBbBBBbBa",
     "puzzleID": "7403860"
   },
   {
@@ -2978,7 +2978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #7193012",
     "width": 14,
     "height": 14,
-    "task": "aBfBd22d2d1gBb2c1BaB2d2aBdBbB2dBBc1aBe1dBf2d1bB2bBdBf3dBe3aBcBBd1BbBd2a3d2Ba1Bc3bBgBd1d32dBfBa",
+    "task": "h1d2d1BBBB1kBBe1b1cBa2bBaBa2BdB0k1bBBi3lBiB2bBkB3dB1aBaBbBaBc2b1eBBk2BBBB0d1dBh",
     "puzzleID": "7193012"
   },
   {
@@ -2988,7 +2988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2653398",
     "width": 14,
     "height": 14,
-    "task": "dBd1BcBb1b2BBbBaBdBdBb2a2e2dBa2a3aBa2c2bBaBaBbBd2e2d2dBbBdBdBeBdBb2a2a4bBcBaBaBaBaBd2eBa2bBd2dBaBb3BBb3b1cBBdBd",
+    "task": "aBbB0e0B0i1Bg2BbBbBb0cB0a0iBBBg1hBeB1BdBb3f4bBdBBBeBhBgBB2i0aBBcBb1bBbB2g01iB0BeBBbBa",
     "puzzleID": "2653398"
   },
   {
@@ -2998,7 +2998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #9024566",
     "width": 14,
     "height": 14,
-    "task": "a1a2bBa2dBd2eB2bBfB2c3gBBd1Bd12cBe1BaBBaBeBeBBc2BdB2cBBeBeBaBBa22eBcBBdB1d13g1c12fBb2BeBdBdBaBbBa2a",
+    "task": "aBdBdBBaBd4fB2aBjBa2Bb2aBi1d2m1BiBBc1B1d1B1cBBiB1m2d2i2aBb2BaBjBaBBf2d3aB0dBdBa",
     "puzzleID": "9024566"
   },
   {
@@ -3008,7 +3008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #4040044",
     "width": 14,
     "height": 14,
-    "task": "dBeBBb1e3e0b0dBcBhBc2BcBa21bBBBaBbBdBf31c1eBcBbBc3eBcB1fBd3bBaBB1bB2aBcBBcBhBc2d0bBe2e1b2BeBd",
+    "task": "fB1eB1eBBg1h1e2i1cBBf00b0BB1bBeBcBBaBcBh0cBaB0c1e2bBBB1bBBf1Bc4iBe1hBg1Be2Be1Bf",
     "puzzleID": "4040044"
   },
   {
@@ -3018,7 +3018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #7665265",
     "width": 14,
     "height": 14,
-    "task": "e2eBfBbBa0bBeBc1g3dBa2bB2a2BbBBdBBaBb2aBdBgBBa3c1dBc1aBBg2dBaBbBa2BdB2bB2aBBb2aBd1g3cBe1b1aBb2fBeBe",
+    "task": "g1f1BhBb3a0aBc10Bb3g1BnBf11BcBaB10fBb2BaB0dB1aBBbBfBB2aBc2BBfBnB0g0bB1Bc0aBa1b3hB1fBg",
     "puzzleID": "7665265"
   },
   {
@@ -3028,7 +3028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #6707573",
     "width": 14,
     "height": 14,
-    "task": "aBb1d2hBB2cBBBeBcBBb2Bb2bB3bBe2BBcBa2h2d1aBb1BbBBdBBdBBdBBbB1b1a1d3hBa2cBB2e1bBBbBbBBbB1c2eB2Bc1BBhBdBb1a",
+    "task": "aBe2cBBBBB1Bf0b1Bd0a1b0cB1bB0jBdBbBf0d1iBc1c1bBc1cBi0dBf2b1d2j1BbB1cBbBa2dB2bBf0BBBBB0c0eBa",
     "puzzleID": "6707573"
   },
   {
@@ -3038,7 +3038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #4697004",
     "width": 14,
     "height": 14,
-    "task": "fBd3fB2a2b3b1d1BbBBaBfBeBBbBa3BBd3bBaBBdBaBfBeBBdBBd2Be1f2a1dBBa3bBd1BBa2bBBeBfBaBBbB1dBb3bBa11f2dBf",
+    "task": "aBh0e2f1BfBi11g2b3bBgBhBcBaBbBbB10d3aBaBbBaBa1dBB2b1b3a3cBhBgBbBbBg02i2fBBf2eBh1a",
     "puzzleID": "4697004"
   },
   {
@@ -3048,7 +3048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #7113817",
     "width": 14,
     "height": 14,
-    "task": "a2aBaBaBbB2f1eBf2e4cBeBb4aBa1aBBBcBBdBeB1e2fBa2bBBBd2BBb2aBfBeB1e1dB2cBB1aBaBa3bBeBc3eBf2eBfB0bBaBaBa2a",
+    "task": "aBaBg2c1BBcBgBf201jBaBBa1iBb1d1b3b1dBBe3nBe21dBb0bBdBb2i1a0Ba3jBB3fBgBcBB1c2gBaBa",
     "puzzleID": "7113817"
   },
   {
@@ -3058,7 +3058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #7409764",
     "width": 14,
     "height": 14,
-    "task": "b2eB2aBaBaBdBeBe0cBaBa2BdBa3bBdBb2a2BBa1Be2a3d1d1BcBeBdBe3cB2dBdBaBe2Ba1BBa2bBdBbBa2dBBaBaBcBeBe2d2aBaBa21eBb",
+    "task": "d0eBa1BeBb0dBdBa3mBf2gBi1a0aBBiBBBBBbBBb12bBBBBBiB0aBa3iBg3fBm0aBdBd1b1eBBaBe1d",
     "puzzleID": "7409764"
   },
   {
@@ -3068,7 +3068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #4687832",
     "width": 14,
     "height": 14,
-    "task": "fBe2e3Bd1eBdB2bBBb21fBeBe3bBb2Ba1c3bBb2aBbBaBcBh1cBa2b1aBbBbBc2aBBb1b2eBeBfB2b2Bb2BdBeBdB2e3eBf",
+    "task": "eBbBeB2BbBc01eBb11cB1a0f11b1cBc1f2cBe3dBgBf13fBgBdBe2c2fBc1c1bB2fBa10cBBb1eB1c2bBB1e1bBe",
     "puzzleID": "4687832"
   },
   {
@@ -3078,7 +3078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #8146213",
     "width": 14,
     "height": 14,
-    "task": "Bf1BcBBdB1bBiBaBd3e3dBaBBB1b2aBd1e1b2bBb2cBdBbBjBbBdBc3bBb2b2e4dBa1bBBBBaBd0eBdBaBi2bB1d11cBBf1",
+    "task": "B0cBB1e1a2e1pBk2a0iBBb0aBaBbBbBh10b2BBa2h3aBBBb00h1bBbBaBaBb01iBaBk2pBe2aBe0BBcB0",
     "puzzleID": "8146213"
   },
   {
@@ -3088,7 +3088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #5973615",
     "width": 14,
     "height": 14,
-    "task": "fBdBc1d1a01c2bBdBBcBcBBaBf3e01dB2a23dBfBeBbBa1h2a1bBeBf2dB1aBBd1Be2fBaBBcBcBBd3bBc1BaBd3c1d2f",
+    "task": "fBe1f2BhBa0f0B1bBa2cBbB1dBBc12bBeBk01aBh2BhBaB1k1e1bBBcBBdB2b2cBaBb2B1f2aBhB1f0eBf",
     "puzzleID": "5973615"
   },
   {
@@ -3098,7 +3098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #4062109",
     "width": 14,
     "height": 14,
-    "task": "a1dBeBbBe2bBe3dBd2cBBBa2a1dBBc2d2a2gBBcBbBa1bBd2hBdBb1a2bBc2BgBa2d2cB2d1a1aBB1cBdBd2e2b1e2b1eBdBa",
+    "task": "aBb0e1d1aBb2b2aB2fBBoB0a2iBaBBBf2cBf1bBd0aBB00BBaBd2b1fBcBfB1Ba3i1aBBoB2f02a2b3b2a1dBeBb0a",
     "puzzleID": "4062109"
   },
   {
@@ -3108,7 +3108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #6404396",
     "width": 14,
     "height": 14,
-    "task": "e1c12c1dBa1eB1c11eBd1eBaBb3fBb2aBe1BBa1fBBBb1fBb1fBb1B1fBa1BBeBa2bBf2b3a2e2dBe1BcB1e3aBd1cBBc1e",
+    "task": "aBdBf2gBg3a0f1a0aBa21hBB1g01eBBgBdB0c10B0hBBB0cB1d1gB0e03gB0BhB1a2aBa1f1aBgBgBf1dBa",
     "puzzleID": "6404396"
   },
   {
@@ -3118,7 +3118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #4027984",
     "width": 14,
     "height": 14,
-    "task": "dBdBb2eBeBBBd3d1BhBbBaBdB1bB2cBf3aBaBbBa2bB3aBd3aBbBBbBa2d2a3Bb0aBbBaBaBfBcBBb2BdBa4bBh13d2dBBBeBe2bBdBd",
+    "task": "Bi1bBb1gB11b0gBBfBB1dBdBB1c1BaBb1g00aBb1d2d1hBd1dBb0aB0g0bBaB0cBB2dBdB0Bf10gBbBBBg4bBb1iB",
     "puzzleID": "4027984"
   },
   {
@@ -3128,7 +3128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #2392525",
     "width": 14,
     "height": 14,
-    "task": "cBaBcBaBd1d2c1aBd2BbBa2hBa1dB12dBaBe0aBa1aBBBa2iBcBaBa12a1aBc1i1aBBBaBa2aBeBaBd1BBd3aBh2aBbB3dBa2c2d1dBaBcBa1c",
+    "task": "d1bB1k2bB1d20Bf1Ba1e1g0d1BBl1i1Bg1BaBBa0Bg0Bi1lBB2dBgBeBa12fBB2d01bBkB2b0d",
     "puzzleID": "2392525"
   },
   {
@@ -3138,7 +3138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #9175827",
     "width": 14,
     "height": 14,
-    "task": "e1BdBbBb2bBb3aBfBaBBb2b32c2aBaBc2d2b2dBBaBd2aBeBaBB2e2aBdBa2eBBBa2eBaBd3aBBdBbBd1cBa2aBcB1bBbBBaBfBa3bBb2bBbBdB1e",
+    "task": "1f0aBcBa11c2f1b1dBe1g0c0iBbBBcBfB1BeBf2BBB1BBBBBfBeBB0f2c0BbBi2c0gBeBd1b1f0c0BaBcBaBfB",
     "puzzleID": "9175827"
   },
   {
@@ -3148,7 +3148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #6440385",
     "width": 14,
     "height": 14,
-    "task": "Bd2bBBb2aBc3a1a2aBaBbBdBBc1gBaBb1BaBb1B1dBd1Bd1bBeBf1cBb2cBf2eBbBdB2d1d2BBb1a11bBaBgBcBBd2bBa2a1aBa3c1a1bB1bBdB",
+    "task": "h1dBa3eBBeBaBeBa2bBcBa1cBiB0cBB3b2hBbBa10cBBB1hB0BBc3BaBbBh2b0BBcBBi2cBa0cBbBaBe1a1eB2eBa1d0h",
     "puzzleID": "6440385"
   },
   {
@@ -3158,7 +3158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Hard #1476347",
     "width": 14,
     "height": 14,
-    "task": "1bBeBdBd1a1b2gBcB11a1eBd2bBa0BBaBeBBaBaBbBa3fBc1B2aBe1Be3aBBBcBf2aBbBaBa3BeBa111aBbBdBe2aBBBc2g1b1a3dBdBe1bB",
+    "task": "bBBBf1BjBgBd2Bh1aBBe1a3a2hBc3aBd0gBBcBB1f0B3cBBg2dBaBc2hBa2a1e1BaBhBBdBg0j1Bf1B2b",
     "puzzleID": "1476347"
   },
   {
@@ -3168,7 +3168,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6594564",
     "width": 25,
     "height": 25,
-    "task": "a1BbBd1dBcBdBb12d2eBBBbBb1fBd1bBd2bBa2fBdBd2cBBc3BcBb22a2c2Ba3aBbBcB1eBbBcBfBBfBBbBbBe0cBaBBa2Bc3cBaBbBd2gBdBc2f2dB1fBBBa2aBdBc2fBdBbBa4aBBdBaBeB1c1bBcBcB1b1B2b1d2cBd3bBBBbBBcBc3bBcBBe1aBdBBaBa4bBdBf1c2d3aBaB1Bf11d1fBc3d1gBdBbBaBc2cB3aBBaBcBeBb2bBBf3BfBcBbBe2BcBbBa2aB2c1aBBb2cBBc3Bc3dBdBfBa2b1d1bBd2fBbBb1BBe2d1Bb2dBcBd1dBbB1a",
+    "task": "hB1g0bBBa2a0a2a21cBjBgBBd1Bb2g3cBi0a2b2d3e3d1gBBeB1aBg1BcBeBaBf0BdB0bBgBaBeBBf00c02BBfBbBBcBcBhBh1bBd0aBd0a1g11g1B2eBa100Bc1B1b0cBiBh2c1hBi0c1bBBBc02B1aBeBB1g0BgBa1dBa1dBbBh0hBcBc3Bb1f2B1Bc0BfBBeBaBgBb2Bd20fBaBe0cBBgBa0Be10g2d1e1dBb1aBi1c2g2bBBdB1gBj0cB1aBa1a1a0Bb0g1Bh",
     "puzzleID": "6594564"
   },
   {
@@ -3178,7 +3178,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2752295",
     "width": 25,
     "height": 25,
-    "task": "2eBa12cBaBaB1eBfBeBeBBBBbB1eBdBd3b1b12BdBd1eBa1bBeBbBbBaBd2BcBBaBaBc4a3a1Ba1b3fBbB1b4aBa3dBBcBa2aBBcBcBd1dBe0a1c2fBcB1cBd0bBeBfBBBcBj2aBb2cBBB0d2aBbBBBa3c2B0bBe2aBeBdBa2BBaBd1eBa3eBbBBBc1aBBBb2a2dB2BBcBb3aBjBc2BBf2e2bBdBcB1cBf2c1aBe2d2dBc3c1Ba1aBcB1dBa3aBbBBbBfBbBaBBa2a4cBaBaB3cB1dBaBbBbBeBbBaBe0d2dB21bBb4dBd1eBBbBBBBeBeBfBe1BaBa2c1BaBe2",
+    "task": "eBg2aBaBaBg12BBb1dBa0aB3aBd1cBBf0Be3h3iBfBBgBgBBbBb2Bc2g3dBB1bBb1cBe11b1fBaBaBeBc2b0dBa01e1Ba1fBbBdBBBf2dB1e0b1b2Bh0d0dBbBh0h0bBj0BB0bBe2aBa1aBe1bBBBBj1bBh0h3bBd3d0hBBb2b0e11d2fBB1d2bBfBaB1eBBaBdBbBc2e1a1aBfBbBBe0c0b3bBB1d3g1cBBbBb0Bg2gBBfBiBhBeB1f1Bc0d2a3Ba0aBdBbBBBBg3aBaBa0g1e",
     "puzzleID": "2752295"
   },
   {
@@ -3188,7 +3188,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7910025",
     "width": 25,
     "height": 25,
-    "task": "c1d2dBBaBaBbBaBe1f2Bb1b2cBBB1fB2c1a1d1b1fB2fBfBdBb1a2a2bB1fBf1bBBdBdBb3d3dB1eBf2d3bBa1cBaBBbBBbBBaBBBd2dBBd1B2c1eBf2a3bBBbBd2aBgBBBdBdBbBbBb1aBbBcBcB1cBaBaBbBBBBB2d2Bc2Bd2B2B11bBa2aBc2BcBcBbBaBb1bBbBdBd2BBgBaBd1bBBb3a1f1e2cBBBd2Bd2d1BBaB1b11bBBaBc1a2b2d1f1eB1dBd2b1dBdBBbBfBfBBb3aBa1bBd2fBf3Bf2bBd1aBc11f2B1BcBbBbBBfBeBaBb1a1aB2dBdBc",
+    "task": "gBaB0Bg2bBb1g3gBdBb0eBd11fBBe0e0Bg3aBBmBBgBaBp2eBa1dB1d2BBbBdBBd2e3bBaBa3aBaBBBBdBbBcBcBcBBi110d1b1c1BBgBBBBiBiB1aBb0gBcBe2cBB1hBa1e2aBhB21cBe1cBgBbBaBBiBiBBB0g00Bc1b1dBBBiB1cBc2c1b2d1BB0a1aBa1a1bBeBd1BdBb101dB0dBaBeBp1aBgBBmB1a2gBBe3e1Bf1Bd2e1b0d2gBg1b1bBgBBBaBg",
     "puzzleID": "7910025"
   },
   {
@@ -3198,7 +3198,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4067756",
     "width": 25,
     "height": 25,
-    "task": "Bb1d1eBd1Bb1aBdB1eBeBb1aBe3b1b2aBa2a2a2dB1eBdBa1BdBdBfBcBBc1b1d11cBBb2aBaBBaBaBaBa1f4b2bBdB1b1Bc2c2bBe3eBdBaBg1d3dBbBeBfBdB1e2aBdBaBbBBaBBb2aBdBc1bBb3bBbBeBd2aBeBb3cBaBcBbBe3a2d3e1bBb2b2b1cBdBa2b1BaB2bBaBdBaBe1Bd3fBeBbBdBdBgBaBd3e2eBb2cBcBBbBBdBbBb1f3aBa2aBaBBaBa2bBBc1BdBbBcBBc3fBdBd2Ba1dBe1BdBaBa1aBa0b2bBeBa1b1e2eB2d1a1bBBdBe1d1bB",
+    "task": "cBBb1aB1cBaBgBB3hBBd0aBB1f4i1cBhBbB1cBa1dBbBa1gBfBBg0aBcBb1dBg2d211aBjBg2Bd1f1a2g2eBc1hBh0aBBbBBBBBBBe2bB2BcBd0a1BcBbBaBg1h0c0d1f1BBgBBbBa3bB1g0BBf2dBcBhBg1a0b3cBBaBd2c100bBeBBBBBB3b1Ba0h1h2cBeBgBa1fBdB1gBjBa02Bd0gBd1b0c3a2gB1fBg2aBbBdBa1cBBbBh1cBiBf0B0aBd11h010g0aBc0Ba1b11c",
     "puzzleID": "4067756"
   },
   {
@@ -3208,7 +3208,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9225486",
     "width": 25,
     "height": 25,
-    "task": "BdBf2dBBdBfBeBfBcBd2d3eB1d2d1d3bBa1dBaBd1dBBBd1BBc1BbBa3b3aB2dB1d1BBb3aBa1b1BdBeBbBa2b1eBbBd1b2dBdB0b1cBBd2eBdBe2b1d1d2bBaB1Bc2bBBBdBBd3aBdBdBbBBB2dBdBBBBBd1c0bBa0bBcBdBBBBBdBdBBBBb2dBdBa4dB1d2BBbBc2B3aBbBdBdBb2eBdBe1dBBc1bBBdBdBbBdBb1eBb2aBb1e2dB2bBaBa2bBB2d21dB1aBb1aBbBBcBB2dBBBd2d1a2dBaBbBdBd2dB1e1d3d3cBf2eBfBdB1d1fBd1",
+    "task": "j1g1jBe0Bc2g2eB10fBB1b1d1c2B1BhBBaBaB0BfBg1h1BhBa2h0aBe1gBg0b0f2gB0e2b0gBf0cBcBB0f2c1gBaBcBfBcBaBeBBB0bBBb1Ba1a2aBBfBeBBBgBaB1BaBBcBBa20BaBgBBBe0fBBa4aBaBBb20b0BBBe2aBcBf1cBaBg1cBfBB1c2cBfBg0bBe00g2fBbBgBgBeBaBh1a1h1Bh1gBf1BBaBa11hBBB1c2d1b10Bf2B1e1g1cBBe1j1gBj",
     "puzzleID": "9225486"
   },
   {
@@ -3218,7 +3218,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5383217",
     "width": 25,
     "height": 25,
-    "task": "aBcBdBbBBd1c11b2d2d1b1aBbBa1d12d2aB0dBBbBhBe2e11d2fBd3dBdBBd1d1bBdBd2bBa1BaB1c1e1BdBaBaBaBc11bB1b2c0aBaBb1c1eBdBb1BBdBf2dBbBa1Bd1aBc1Be2BBdBdBBa3eBaBbBc2a3a2bBdBcB02c1c4c1B1cBdBb2aBaBcBbBaBe2aBBdBd2BBeBBcBaBdB2aBbBd2fBdBBBbBd2e2cBb3aBaBcBb1Bb2BcBa1aBa2dB2eBcB2aBBa1bBdBdBb2d1d10d2dBdBf2dBBeBe1hBbBBdBBa3dBBdBa1b1a0b4d3d2b1BcBdBBbBdBc2a",
+    "task": "gBBh2h1c1jBc0BBgBBb0BB11h10c1bBBgBBb1dBc1c1Bh0d1aBeBfBB2jBc2B0eBBb3aBcBcBBhBbBBa3bBBBa0f0b11jBhBaBb2bBBg3bBbBa1bBc1aBBdBaB2d1aBh1d2bBe2BgBaBgB0eBb0dBhBaBdB1aBd0Ba2c2bBaBb1bBgBBbBbBa2hBj11bBf1a0BBbBa10bBhB1cBc2aBbB1e1BBc1jB11fBeBaBdBhBBc2c0d3bBBgB2bBcB1h2BBB0bBBg0BBcBjBc0h2hB1g",
     "puzzleID": "5383217"
   },
   {
@@ -3228,7 +3228,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1540948",
     "width": 25,
     "height": 25,
-    "task": "2d2f2b1aBBa2gBeBd1cB1eBdBfBc2dBeBdB2cBd2aBaB3aBc3bBBb2aBBBdBa2aBeB1eB1bBBcBe1bBdBBBbB2bBa1h2f1fBd2dBbBa2b2dBBc1Ba2BaBBdBdBaB1bBBBfBcBBcBBe1g4b3cBd3dBb3cBbBa2eBeBaBbBcBbBdBdBc1bBgBeBBc11c3fB2Bb2BaBd1dB3aB2aBBcBBd1bBa2bBd1dBfBfBh1aBb2BbBBBdBb1eBcBBbB1eBBe3aBa3dB1BaBbB1b2cBa3BaBa2d1c2BdBe2dBcBfBdBeBBc4d1e1gBaBBaBbBf1d2",
+    "task": "Bg2hBaBb2bBBgBiBBb2d01g1BBB3aBcBaBb1a2jBb1e1aBcBj3c0eBb1BBd1aBBeBBmB1aBBeBg1B1B0b0Bb2hBhBdBbBBfBa0hBeBBBB2lBg0gBa2a1Bd0b2bBBg10g1bBc2bBgBBgB0b2b0dBBa1a1gBgBlB1BB0e1h0aBfBBbBdBh2h0b0BbB11BBgBeBBaBBmBBe01a0dB0BbBeBc0jBc2aBe2bBjBaBbBa2cBaBB1B1gB0d1b12iBgB0bBbBa1h1g1",
     "puzzleID": "1540948"
   },
   {
@@ -3238,7 +3238,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6698678",
     "width": 25,
     "height": 25,
-    "task": "BaBdBdBd1e1c2dBa1e2eBgBe1dBBe2fBb2eB2aBb3aBc3bBa2Ba2bBbB1b3aBBaB1aBeBdBd2dBg2bB2fBcBa2bBaBd4bBa3aBdBBcBcBd3bBaBc2d2aBcBBaBaBaBdBaBb3aBBBBa2dBd3cBa1b2aBe3dBB3dBf1b1bBBd2c1dBBb1bBf0dBBBd2eBa2b3aBcBdBd1aBBBBaBbBaBd2aBa1aB1cBaBd2cBaBb2d2cBcB2dBa3aBbBd1aBbBa3cBfBBbBg1d2dBd2e1aBBaBBaBbBBb3b2aB2a1bBc2a2bBaBBe2b1f2eBBdBeBg1e3eBaBd1cBe1d1d1dBa2",
+    "task": "h2cBBiBk2BbBdBnBa2a3a3cBBb2B1B0d1bBcBB1iBeBBfBb0d0c1b2BBB1gBmB1aBg2a3g2Bc1aBiBBBBfBd12a1cBb11fBa10hBbBbBBe1eBdB1cBe2iBcBBc1b20cBgBa2aBa0gBcBBb0c1BcBi1eBcBBdBe0e2Bb4b1hBBa2f0BbBcBa3BdBfBBBBiBa2cB2g2aBgBaBBm1gBBB12bBc2d0bBf1BeBiBBBcBbBd11BBBbBBc3a4aBaBnBd4b1Bk0iBBc2h",
     "puzzleID": "6698678"
   },
   {
@@ -3248,7 +3248,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8014139",
     "width": 25,
     "height": 25,
-    "task": "e2d2b2bBc1BiBdBd11cBBaB2bBd1aBBdBa2Bc0cBcBdBBa2dBc1b1cBaBaBBdBBbBa1cBc2dBBa1bBe2dBbBd2dBb2Ba3aBg2BaBdBfBcBaBd1f1d1BaBa3bBBBBBe2cBBcBd2cBa2bBb3aBe2hBaB2cBdBdBBbBd2b1aBBaB2a2bBdBbB1d1dBcBBa2hBe0aBbBb3aBcBdBcBBc1e2BBB1b1a2aBBd1fBdBa0c3fBd1a1Bg1aBa11bBd1d2bBdBe1b2aBBdBc3c2a1bBBdBBaBa1cBb0cBd2aB1d2cBc2cB2aBdBBa1d2bBBa10c2Bd2dBiBBc1bBb2dBe",
+    "task": "Bc2gBeBBBa11Bc2a2f2a1a10k1hBBBd1m3cBb21qBBfBcBhBc1BBf3c0b1aBgBiBdBaBBcBcBj2aBbBB1Ba1bBB1B0kBc2bBbBBb1gBb1dBaBBdBaBlBd00fBeB1Bb2gBg1bB02e1f1BdBlBaBdB2aBd1bBgBbB1b2b0cBk10BBBbBa1111bBa2jBcBcBBa1d1iBgBaBb2c1fBBBc1hBc1f1BqB1bBc2m1dBBBh3kBBaBaBf1aBc1BBa1BBe2gBc1",
     "puzzleID": "8014139"
   },
   {
@@ -3258,7 +3258,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4171870",
     "width": 25,
     "height": 25,
-    "task": "Ba2dBBe1BdBbBgBf3aBb3b2g1BdBa2aBd1b2fBf1dB2aBd1cB1d2dBfBc1BcBaBdBa1eBbBaBcBa0aBaBc1Bd2Be2a1eBBa1dBBbBgBBeBdBd0a2Ba2Bd3bBc2BeBg1aBa1bB2bBBbBbBBBaBdBd1dB3b1a1bBc2d1cBd2cBb1aBb3BdBdBd2aBB2bBbBBb2Bb2aBaBg2e1BcBb3dB2aB1aBdBdBeB2gBb1BdBaBBe2a1eBBd1Bc3aBa1aBcBa2b1eBa0dBaBc1BcBfBdBdBBcBdBa1BdBf1fBb3dBa2a1dBBgBb4bBa2f1g2bBdB1eBBd1a1",
+    "task": "BBgBg1c2bBa1B10iBeBBd2bB2e11c1cBgBBgB1BaBb1Bc0cBa1Bc1B1cBhBe1hBg2aBBeBiB1cBiBBa2h0c2d1cBaBeB2cBj1h3cBbBi0dBBBb0b0e2BgBfBBd1aBB00g2a4gBBB1aBd1BfBg1BeBbBbBBBdBi2bBc3h2j2c2BeBa0c0d0c3h1a1BiBcBBiBe1Ba1gBh0eBhBc2BBc10aBcBcB1b1aBBBgBBg0c1c01eB0b2d1BeBiB1BBaBb0cBg2gBB",
     "puzzleID": "4171870"
   },
   {
@@ -3268,7 +3268,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9329600",
     "width": 25,
     "height": 25,
-    "task": "d2c1dBd10dB0cBdB1a1cBcBa2fBfBBeBcBa1b1d2f3bBc2d2aBBB1a3fBBdBgBaBfB1d1cBBd1c1dBBa2bBB2c1dBBbBa2Bd2B2g1dBaBBaBdBcBBc0bBc1fBc3d2c2c2d4bBaBdBBc1eBdB2dBe2cBBBdBaBdBBBc3eBd3BdBeBcB2d1aBb2d3cBcBd2cBfBcBbBc2BcBdBaBBa3d3g2B1d1BaBbB1dBcBBBb2aBBdBcBdBBc0dB2fBa2g2dBBfBaBB1Ba1d2c1b1fBd2bBa1cBeB3fBf2a0cBc2aBBdBcBBdB2dBd2c1d",
+    "task": "gBjB1kB1bBb2d1b2aBc0aB1cBBaBdBbBfB0a0cBBBe0nB2j2aBaBiBa0c1gBBa1gBe2Bh1B01eBBBBdB1f1i3aBeBoBaBBaBd4g11a0aB1cBBgBeBhBbBBBcBa0c2BaBfBcBf0aBBcBa0cBB1bBhBe1gB1cB0aBa02g1d2a1Ba3o0eBaBiBf1Bd0BB2eBBBBh0BeBg2aB0gBc0aBi1aBa1jB1n0eBBBcBaBBf1b0d2a0Bc0Ba0cBa0bBd3bBbBBk2Bj1g",
     "puzzleID": "9329600"
   },
   {
@@ -3278,7 +3278,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5487331",
     "width": 25,
     "height": 25,
-    "task": "1fBBf1Ba2a3j11c1a1bBdBa3a0d1e1bBaBaBBBcBa1bBe11cBfBc1aBb2dBBdBa2dBaBb1fBd2BcBaBBbBbBc1bBBa3fBbBd2a2BBeBBa2bBeBa2BdB2cBfBdBBbBb2aBBaBd1BBa4b1bBdBb3bBcBaBBaBaBd3dBbB1aBeBe2bBBBeBBBb3e3eBaBBbBdBdBaBa3BaBc2bBb2d1b1b3aBBBd4aBBaBb2bBBdBf2cB1dB3aBeBbBa2BeBBBaBdBb3fBaB1b1c1b1bBBaBcB2d0fBbBaBd3aBdBBd1bBa2c0fBc11e4bBaBc01BaBa3bBeBdBa2a1dBb2aBcBBjBaBa1Bf0Bf2",
+    "task": "e0h3c1dBaB1Ba1BgBg0aBf0Be3BBi1BjBaBBa1eBa2b1hBb2BfBBc1a1bBBc1h10dBa1cBaBaBBh0e0a1cBBaBg3eBdB0iBa1fBbBbBf21bBbBBcBbBbBcBBeBaB1c1c1a2BBcBe1gBg3e1g0gBeBcBBBa3cBcB0aBeBBc2bBbBcBBb2b1BfBbBbBf4aBi0Bd1eBg1a1Bc0aBe1h1Ba2aBcBaBd12h0c1BbBaBcBBfBBbBh2b1aBe1aBBaBjBBi1BBe10f1a0g1g0Ba11BaBd1cBh0e",
     "puzzleID": "5487331"
   },
   {
@@ -3288,7 +3288,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1645062",
     "width": 25,
     "height": 25,
-    "task": "BBdBbB1dBb2a2bBBc3c3d2aBdBBBh1dBdBdBBB3g1eBdBa2d3bBaB2b2d2fBd11BBeBaBc3bBbBa2eBb1aBcBBa4dBh0d1dBdBBBaBbBa1aBbBBa1b1aBdBBgB1BcBcBb3aB1c1BdBc2BdB2BBeBa1Bf0b11cBBdBb1c1dBd1cBb2dB2c1BbBfBBaBeBBBBdB2cBd11cB1aBb2c1cBB1g2Bd2a2b1aBBbBaBa1b3aBB2dBd1d2hBdBa2Bc1aBb1eBa3b2b2cBa1eBBB1d2fBdBb00a1bBdBaBd3eBg1BBBdBd1dBhBBBd0aBdBc3cBBb2a2bBdB1bBdBB",
+    "task": "j1hB1d1d1hBBaB1hBb0BgBe1B3d20f1B1hBbBdBbBdB11eBBbBcBd2a00bBaB1Bc2BBg2fBb1BfBBiBaBdBgBb1dBb3B1c0d2kBd0gBBf1a1fB1f1d1Bi2aBbBa1Ba2g1a1BBaBBBa2g3aB1aBbBa2i1Bd2fBBfBaBfBBgBd1kBd2cBBBbBd0b1gBdBa0iB1fBBb0fBg1BBc1BBaBb11a1d0cBb1BeBBBdBbBdBbBhB2BfBBd3BBe2gB2b2h1BaBBh1dBd1Bh1j",
     "puzzleID": "1645062"
   },
   {
@@ -3298,7 +3298,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6802792",
     "width": 25,
     "height": 25,
-    "task": "a2dBeBf2dBB1fBaBa2d1eBe2d1a2dBBBBb2fB2fBcBeBdBdB3cBa2dBBBiBb2cBaBa2aBcBb2a3bBc2aBdB3c1gBaBBBd2bBdBB12c1aBaBBbBdBdBdBcBdBaBcBdB2g1cBa3c2Bb1B1c1a0Ba1BfB2cBeBdBaBdBdBaBdBeBc2BfBBa3BaBc1B1bBBc3aBcBg2BdBc4a3dBcBdBdBdBbBBaBaBc2BBBd2bBdBB2a3g2cBBd2a1cBbBaBb1c1aBa2aBc1bBiBBBdBaBc11d1dBeBc2f01fBb2B1BdBaBd1e3e2dBa3aBfB2BdBfBeBd1a",
+    "task": "g1eBeBB1aBBd1BBg2b0aBb3aBb1aBbB1dBa1gBBhBeBfBaBBbB1d1B11h0cB1aBiBaB1a1a1aBBBkBbBaBiBBd1cB11a1BBd1aB21bB1bBh0aBh0Bg0BbBBBB0jBa1h2aB1g1aBbB1fBbBm1i2mBb3fBBb1a1g2BaBhBaBjBBBBBb2BgB1h1aBh2b02bBB2aBdBBBaBBBcBdBBiBaBb1kBB1aBa0aBBa3i0aBBcBhBB1BdB0bB1aBf3eBhBBgBa2dBBb1aBbBa4bBaBbBg3B1dBBaBBBe1e3g",
     "puzzleID": "6802792"
   },
   {
@@ -3308,7 +3308,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2960523",
     "width": 25,
     "height": 25,
-    "task": "dBBbBd2BcB2dBc2a2bBf2aB2bBbB1aBdBBcB1fBbBfBBd3bBaBcBe1Bd2aB3c1a2dB2c1bBaBeBfBh1BBdBb1b1aB2a2BbBaBeBf1BdBa2c2d1b2fBdBaBe2dBcBeBeBbBBeB3a1BB3d2aBbB2aBbBBc3aBdBa2aBd1aBaBBeBBaBaBd1aBaBd1aBc1BbBaBBb2a2d1BBBaBBeBBb2eBe3cBd2e2aBd1fBbBd2c2aBdB1f1eBaBbBBaB1aBbBb2d2B1hBfBeBaBb1c21dBaBc21aBdBBe1c1a2bBd2BfBb2fB2cB3d0a1Bb2bB2aBfBb1aBcBdBBcBBd1bB1d",
+    "task": "a3aBc1gBe2cBb1d1aBBBBcBa110fBeBBBbB1b2g1g0dBBBiBb1h1B1Bf2fBb1BgBa1n1g1i1cBBf11bB1dBbBd2bBBB0f3d1d1c1gBj2a0bBj1aB2gBfBgBBaBfBBB1gB1B1f2a12g1fBgB0aBjBb0a0j2g2cBdBdBf01B1b0d1b1dBBb1BfB1cBiBg0n1a3gB1b0f1fBBB1hBbBi1B1d0g2gBbBBbBBBe1f2B2aBcBBB0a1d1bBcBe0g0c1a1a",
     "puzzleID": "2960523"
   },
   {
@@ -3318,7 +3318,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8118253",
     "width": 25,
     "height": 25,
-    "task": "d12d1e2dBaBBBeBdBBdBd4aBaBbBdBd2aB1b1b3g2c2b2a0cBBe2BB2b2BaBaBbBc2aBeBb1bBfBbBcBb1BBfBaBBaBBc2dBdBa0eBf1d2Ba1a1d2cBBa3BdBBdBBb3aBbBdBd1eBdBBBa1aBbBbBc1a2a1fBBcBaBBbBdBc2BBbBcBbBB1c1d0b2Ba1c2BfBa2aBcBb2bBaBaBB1dBe2dBdBb2a2bBBdBBdB2aB2cBd1aBaBBdBf2eBaBd1dBcBBa2BaBf2BBbBc2bBfBbBbBeBaBcBb2aBaBBbBBB2e2Bc1a2bBc2g3b1bBBa2d3d1b1aBaBd1dBBd1e1BBaBd2eBdB0d",
+    "task": "g1gBgBiB1f0Ba001a3jBd2a0BdBd3jBBc3hBcBa2h2aBa1bBbBb2BaB1eBlBg0e1Bf2cBgBdBB2f2bBbB0a1dBa0fBdBb0BgBBa1BBaBcBeBd1b1a1c1bBbB1d2iBaBcBc02d1c1dB1c0cBaBiBdB2bBb1cBa1bBd1eBc0aBB0aBBgB0b0d0fBa3dBaB0bBb2fBBBdBgBc3f2Be2g0lBe2BaBBbBb1bBaBaBh0a1cBhBcB2j1d2dB0aBd1jBaB2BaBBfB0i1g2g1g",
     "puzzleID": "8118253"
   },
   {
@@ -3328,7 +3328,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4275984",
     "width": 25,
     "height": 25,
-    "task": "Ba1cBdBbBa0e1bBf11cB2d1B1cBd2bBd2cBBBBhBdBcBf2b2c2BdBBa2bBcBf2cBa1BaB2aBb4cBBa0aBa1cBeBdBdBaBB2d1f3aBc1dBBcBBf3a3b2aBb21aBb1c2aBb1eBaBb1e1b1BeBfBaBc1cBcBBdBa2dBa1cBeBaBBaB2aBe1c2aBd3aBdBBcBc1cBaBfBe11bBe1bBaBe1bBa0c2bBa2BbBa2b2aBfBBcBBdBcBa3f2dBBBa1d2dBeBc2a2a1aBBc2bBaBBa21a1cBf2c2bBaB2dBBcBbBfBc2dBhBBBBc1dBbBd1cB1BdBBcBBfBb2e1a1bBd2c2aB",
+    "task": "bBBc1gBcBBbBb1aBbB1aBeBc1a0aBcBB0h2eBeBbBi0eBB1cB1gBe00BdBBbBeBb2cBBg1e3cBh1e1B1cBBBBa1Bg2cBBbBg1aBb2h0Ba11b1gBdBc1h1a1b0Bd2oBgBaBB1BBbBgBgBgBb1B1BBa1g1oBd01bBa2h0c2d2g2b0Ba1BhBbBaBg2bB2cBg00aB10BcBBBeBhBc0eBgBBcBbBe2b1Bd21Be0g1BcBBBe1i0bBe0eBhBBBc1a1aBc3e1a11bBaBbBbBBcBg0cB1b",
     "puzzleID": "4275984"
   },
   {
@@ -3338,7 +3338,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9433714",
     "width": 25,
     "height": 25,
-    "task": "eB1bBdBBeBb2d4aBd3b2a1aBcB3bBdBdBaBcBa2b2aBa2dBc2aBdBBBc2Bb21bBBBcBdB1aBb2aBdBc1b2bBdBjBdBd3aBaBBdBb1a1e2bBdBaBhBBb3aBBBa3bBdBdBdBe3aBBa2bBB1b2BBb1BBaBdBBdBBbBbBe1BaBcB1a1d2eBd2d2eBd1a22cBaB3eBbBbBBdB2dBa3BBb11Bb3BBb2aBBaBe2d1d1dBb2aBBBa2bBBhBa2dBb2eBa1bBdBBaBaBd2d1jBd3b2b1c3d1a1bBaBBdBc1BBbB1bBBcBBBdBaBcBdBaBa2bBaBcBaBdBdBbB2c1aBaBb3dBa1dBbBeBBdBb10e",
+    "task": "g1BBaBbBB1f0bBg2BdBb2cBBb2c0Bg1iBaBd1iBc11jBb1e1B1e0b1g00dBfBd1hBe0Bi2eBB02e1bBfBBb2eBdBBa1b1b2BBf2b1gBgBgBhBhBaBg2bBBBBaBBf1gBf21aBBB1b2g2aBh1hBgBgBgBbBfBBBb1bBa10d0eBbBBf2b0eB0BBe0i01e2hBdBf1dBBgBbBeBB1eBb2jB0c1iBd2aBiBg11cBb12cBb2dBBgBb2fBBBbBaB11g",
     "puzzleID": "9433714"
   },
   {
@@ -3348,7 +3348,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5591445",
     "width": 25,
     "height": 25,
-    "task": "eBdBd11b1bBd3f3bBdBbBc3a2Be3d1cBBdBeBdBb3a2cBd2Bc1BaBbBaBd1d1bBBbBBBdBaBaBdBaBbBeBaBaBa1BBaBd2fBaBa2aBdBfBaBaB2d2d2fB1eBa2dBd3d1b1c2a2aB1dBa2cB0d1aBB2e1dBaBbBBdBgBb2BbBa3bBBbBg2dB2bBaBdBeB1BaBdB3cBa2d3BaBaBcBb2dBdBd3aBeBBf3dBdBBa2aBfBd3aBaBaBf2d1aBBBaBa3a2eBbBaBd2aBa3dBBBbBBb1dBdBaBbBaB2cB1d2c3aBbBd2eBdBBc2d3eB0aBcBbBd2bBfBd2b3bBBdBd2e",
+    "task": "cBg2fBbBbB0B0BBj2aB1c3c1hBhBhBaBb3e1Bl00aBbBd11B0c1i1Bb0eBBf2a11BgBeBBg1f1aBBB1cB1aBgB0b1aBb1e0b0aBdBb1cBdB1bBa21b1aBdBiBBBbBi1iB0kBcB1cB1cBkBBi3i2bBBBiBdBaBbBBa2bB1dBcBbBdBa0bBe0b1aBb21g2aB2cB1BBaBfBgBBeBgBB2aBfBBeBb0BiBcBB01dBbBa0BlB0e0bBa1h1h0hBc1cB0a3jBBB1B2bBbBfBgBc",
     "puzzleID": "5591445"
   },
   {
@@ -3358,7 +3358,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1749176",
     "width": 25,
     "height": 25,
-    "task": "1BeBa2c1cBe1bBBa13d2b1d4dBgBdBdBBaBbBcBbBdBdBBBaBeBBcBc2b3BaBdB11fBa2dBeB3bBbBb2bBcBcBBbBaBe2fBBc2b2eBaB2c1aBBBfBa1b2e2BaBa2dBc2e1aBcBa1aBe2cBb0BbBfBBcBBb2aBcBBaBd3bBBdBBa3BdBBb2dBa22cBaBb2BcBBfBbBBb3cBe1aBaBcBaBeBc2dBaBa2BeBbBa2fB2BaBcBBaBeBbBcBBf3e2a2bBBc1cBb1b2b2bBBeBd3aBfBBBdBaB2b1cBc1Be3aBBBdBdBbBc1b3aB2d2d1g2d1d1bBdB2aB1b1eBcBc2aBe1B",
+    "task": "jBg1aBa10a2aBb1f1bBd1b0f0BeBbBgBcBd2cB2bBgBfBc0aBcB1Bf1cBa1a1gBg2j1b1B2aBB2gBbBaBa1gBdBB2aBB2d3aBbBBa0BbBBaBbBb2dBc1cBgBjBf3BbBbBe0BdBBc3d1bBgBc1BBcBg2bBd2c01d21eBbBb0BfBj0gBcBc1d1bBbBaBBbB0a1Bb2aBdB10a0B1d1gBa3aBb2g0BBaBBBb0jBgBgBaBa0cBf21Bc1a2c0f0gBbBBcBd1c0g2bBe10f1b1d1bBf0b0aBa0BaBa0gBj",
     "puzzleID": "1749176"
   },
   {
@@ -3368,7 +3368,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6906906",
     "width": 25,
     "height": 25,
-    "task": "fBeBbBa2b1BbB1a2dB1eBBbBcBcBa1dBd3bBd1h1c3BdBBdBcBBbBeBbBa2c1c11a3bBbBdBfB1a2d3cBd22dBBaBhBdBdBdBBBdBBBa2bBaBdB1c0BBbBeBdBa2d1d3e3bB2e2eB0b2e3BdBBBBBaBc2a3c1c3dBaBdBc3c1aBcBaBBBBBd1BeBbBBe3e2BbBe1dBd3aBd1eBb2B1cBBd2aBb1aBBBdBB2dBdBdBhBaB1dBBdBcBdBa2Bf3dBbBb2a1Bc2cBa3bBe1bB2cBd1BdB2cBhBdBbBd3d0aBc3cBb1BeBBdBaB1bB1bBaBb1e3f",
+    "task": "c1BBBg1h2j2cBc001o2c0Bd2g3fBcB00cBd1Bb3g0gBBBbB1Bc1dBc2e0b2hBdBeBlBc12fBB2bBe0a1h0bBd1c1gBc2BB1dBdBBdBbBd1BBh1b1B0cBiBB1fBcBa1aBcBf2B1iBcB1Bb2h0BBd0bBd2BdBdBB0BcBgBcBdBb1hBaBeBb0BBfBBcBl0e1dBhBbBeBc2d0cB1Bb20BgBgBbB0d1cB01c2f2g2dBBc1oBB1c3c0j2hBgBB11c",
     "puzzleID": "6906906"
   },
   {
@@ -3378,7 +3378,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3064637",
     "width": 25,
     "height": 25,
-    "task": "d1BBbBc1aBfBbBdB1d1Bd2d1e3dBBbBe10aBbBBa4d2fBBBcBb1fBdBa3e1dBfBb1dB1cBb3a2bBbBBcBBf1d2eBBa2BaBaBaBcBbBa11B1a1aBc2d1aBc3kBBdBBcBe1eBfBBcBBB2aBa1aB12aBBcBd1aBbBiBe1c2eBi0b2aBdBc3BaBB1a1a1aBBBBcBBfBe2e2c22dBBk0cBaBd2cBa1aBBBBa2bBcBaBaBaBBaB2eBdBfBBcBBb2b2a1bBc11d1b2fBd1e2a3d1fBbBc1BBfBdBa22b1a12eBbBBd1eBdBdBBd1Bd2b1fBa2cBbBBBd",
+    "task": "fB1hBB0aB0h2B1g1g0BBeBc2h2a1a0aB12eB1fBf0gB0BBc1a0bBf2eBaBgBBhBaBe1cBBg1cBaBd0a1aBBd1Bb1cBBbBeBb3d10b1fBhBc2aB1b1000aBBeBbBBBo1a1eB0aBd0h1BBe11BhBdBaBBe1a1oBBBb1eB1aBB1BbBBa3c1hBfBbBBdBbBeBbB2c3bB0dBBaBaBdBa1cBgB0c0e1aBhB1gBa1e0f2b1aBcBB00gBfBfBBeBBBa2a1a2h3c1e2B0g1gBBBhBBaBBBhB0f",
     "puzzleID": "3064637"
   },
   {
@@ -3388,7 +3388,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8222367",
     "width": 25,
     "height": 25,
-    "task": "b0b2eBeBdBBa1eBb3d12aBb4aBaBfBe2bBe3c2cBd1BbBf1hBb3aBfBa3BBBaBaBBcBdBa0BbBf2c3BdBBaBdBdB2f2d1d1BBBb2BbBa2dBBfBaBdBgBaBd2dBaBdBa1eBc1BBcB2aBd1bBBB3d1d2d3h2a4a2bBa2bBaBaBhBdBdBdBBBBbBdBaB1cBBBc3e1a1dBaBd3dBaBgBdBaBf1Bd2a1bB3bBBBBdBd2f1BdBdBaBBdBBcBf1b1BaBdBcBBaBa1BB2aBf2aBb1hBf2b1Bd0c2cBe2b2e1fBa1aBb1a1BdBb3e1a2BdBeBe2b1b",
+    "task": "jB1fB0a1B1i1BBcBaBfBaBa1e1cBBc0e2cB0g3aBcBf2a2Bb1e0eBaBm2e1a0n0dBBB1eBh1aBBBBb11cBBk2aBBBBa2cB1h1b1bBa2cBB1fBBaB1d0hBd1BkBdBfB1hB1b1e2bBBhB2fBdBk1BdBhBd1Ba0Bf0B2cBaBb2bBh1BcBaBBBBa0kBBcBBb01BBaBh2eB0BBdBn2aBe2m2a1e2e0bBBaBf0c0a0g1Bc0eBcBBc2e2a2aBfBa0cB2Bi0BBaB1f1Bj",
     "puzzleID": "8222367"
   },
   {
@@ -3398,7 +3398,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4380098",
     "width": 25,
     "height": 25,
-    "task": "B1eB2aBc1dBaBBbBe1bBb2Bd1eB1cBdBBb0c1c3i1Be2aBb2d1b1B1BBcBaBbBdBBaBBc2cBaBbBdBBc2hBd2aBcBfBg4fB2dBBbBa1d3aBbBd2bBbBb2aBaBbBdBa2b2dBB2cBaBcBa3dBdBBb2dBBcBbBaB2aBb3d2dBd2cBdBd1dBb3aBBaBbBc1BdBb21dBdBaBcBaBcBBBdBb2a3d3bBa2aBb3bBbBd2b3aBdBaBbBBdBBf2g0f2cBa1d2h2cBBd1b2aBcBcBBaB1d3bBaBcBB1B1bBd3b2a3eBBi2c2cBbBBd1cBBeBdB1bBbBeBb02aBd2cBaBBe2B",
+    "task": "1b1cBBh1cBB1hB0BhBa1bBe0g01f2h1BgBBg2h3bBeBhBd0e1e3bBBdBaBaBfBe3aBeB1BBbB0b0Bj3bBBc3bBa0j4a2fBb0aBb1fBaBa1e0fBcBBdBaBfBcBbB0BaBBe1fBb1BBa2BBb1f1eBBaB00b1cBfBa1d11cBf1eBa3aBf2bBaBb1f3aBj1aBbBc11bBjBBb11bBB1Be0a2e1fBaBa1d0BbBeBe1dBh1eBb3h0gBBgBBhBf1Bg2e1bBa3h1BBh00Bc3hBBc0bB",
     "puzzleID": "4380098"
   },
   {
@@ -3408,7 +3408,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9537828",
     "width": 25,
     "height": 25,
-    "task": "e1c2eBdBBf2b2a2dBcBa3bBa2aBaBdBBf3c2i0dBdBBBBd1aB2Bb3aB2b12cB2bBa3fBdBaBaB1f3iBeBdBdBaB2b2bBbBbBd1aBfBdB3b2cBBaBc1bBBa1bBBa4bBd1b1BbBeBBaBeBd2bBaBa2aBc1e1dBe1f1c12cBBc3fBe2dBeBc2aBa2aBbBdBe4aBBeBbBBbBd2bBaBBbBaBBb2cBaBBcBbBBdBfBa1dBb1bBb2b33aBd2d2e2iBfBBaBaBdBfBaBbB1cBBb1BaBb1BBa2dBBBBd3dBiBcBfB1d1aBa1aBb4aBc2d1a2bBfBBd1eBc2e",
+    "task": "BaBBhBbBe1e3bB1BcBgBf4g2g2d3BcBBBi1cBaBc0cBcBdBBBfBbBBf1iBb0aBbBh1gBb1dBh21aB2cBa1lBgBa0bBi1BBBBBBBc2bBB0kBaBfBaBBbBb12dBjBb1aB1aBBg1c2g0BaBBaBb1j0d11bBb10aBfBaBkBB2b3cBBB1BBB2iBbBa3g0l3aBcB2aBBhBdBbBg1h1bBa1bBi1fB1bBfBBBd0c1cBc0aBc0iBBBc30dBgBgBfBg3cBB1bBe2eBbBhBBa2",
     "puzzleID": "9537828"
   },
   {
@@ -3418,7 +3418,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5695559",
     "width": 25,
     "height": 25,
-    "task": "Ba0dBeBBdBBf1c3d1BBaBa1d3aBa3aBbBBbBfBe2gB1f2b1c2fBB1b1BfBaBcBBfBdBeBcBdBa1aBBaBc2BaBBc3a2bBd3fBB2d3d1bBdBBdBd2BBdBc1BaBaB2bBaBdBbBgBb3a2bBeB2fBb1aBdBaB2dBBaBa3a3d1BbBaBb1BdBaBa3a2BdBBa2d1a1b2f1BeBb2aBbBgBbBd1a1b1Ba1a31cBdBBBdBdBBd1b2d2dBBBfBdBbBaBcBBaB1cBa1Ba3aBd3c2e2dBf2BcBaBfB1bB1BfBcBb1fBBg1eBf3bBBbBaBaBa1dBa3aBB3d1cBfBBdBBeBd2a2",
+    "task": "d0BBhBe1aBh1gBBc11BeBBf2jBeBhBBBBh2cBeBBbBBBeBj2a1b1dBa01aBiBf0a1aBa1a1Bb1dBgBa0i3a4aBg2bBeB01bBcBb01fBb1dBcBBBa2cBc1hBc0f1cBa1b1cBBbBeB0BBB11e0b10c1b0aBc0fBcBh1cBcBa1BBcBdBbBfB3b0cBb0B1eBb0gBaBa2iBaBg1d1b10a2a2a1a1fBiBa11a1dBbBa1j3e10Bb1BeBcBhBBB1h1e1j3fB1eBB1cBBgBh2a2e1hBBBd",
     "puzzleID": "5695559"
   },
   {
@@ -3428,7 +3428,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1853290",
     "width": 25,
     "height": 25,
-    "task": "d3dBb2dBc2d1eBcBa2b3dBe0dBbBbBaBdBcBdBbBa3eBBb2bBfBa3aBe1BaBaBb22cBBaBaBd3eBBeBeBd4aBaBb1aBc2d2dBBdBdBe2d2d2cBeBg3bBBcBc2BcBBeBdBe1Bc2aBc1a2aBBcB1BeBdBBd2Ba2dBa2d2aB2d1BdBeBB2cBBa2a1c2a2c3Be2dBe1Bc2BcBcBBb1gBeBc4dBd2eBdBd21dBd1c2aBb2aBa2dBe1eBBeBdBa2aB1cBBbBa2aBBe2a4aBf2bBbBBeBaBbBdBcBdBa2b2bBdBeBd2bBa2cBe1d2cBd2b1d0d",
+    "task": "BgBgBj3h1g2gB2i2g1gBaBB2Bg2nBg1d1b0aBBaB2c1f0a1g1Ba0BiBa1gBaBbBaBe2a1bBi0bBBBb1Ba2dBdBg2B1c3e01bB11b0dB1Bg1cBg2BBbBfBBBmBi1mBB1f1bB1Bg0c1g1BBd1bBBBbBBeBcBB2g2dBdBaB1b0BBbBi0b1a2eBa0b1a1gBaBiBBaBBg1a0fBcB2aBBa2b2d1gBn0gB1B0aBgBgBi11g2g2h0jBg2g1",
     "puzzleID": "1853290"
   },
   {
@@ -3438,7 +3438,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7011020",
     "width": 25,
     "height": 25,
-    "task": "dBdBdBaBdBBaBdBaB1d2bBa2a4bBBb1a2b1Ba2aBBBd3bBd0dBdBBa2dBBa2b11b1Bb2BBdBBbBB1eBc1d2eBdBa2b1eBd0dBbBa2eBBd0fBd2c2aBBeBbBBcBdBaBcBaBBcBbB3b2a2dBfBa2bBaBaBbBdBd1bBBb2bBBeB2bBBeBdBd2eB2bBBe2BbBbBBb0dBd3b2aBaBb2aBfBdBaBbB1b1c1BaBc2a2d1cB1bBeBBa2c4d1fBd2BeBaBb2dBdBeBb2aBdBe1dBc0eBBBb2BdBBBb20bBBbBa2Bd3aBBd2dBd3bBdBB1a1a2Bb2a1b2BbBa0aBbBd01a1dBaBBdBaBdBdBd",
+    "task": "j0e2BBdBb00b2hBe10dBaBBa2jBa2aB1h1h1aBlBB1gBB1aBb0h1BaBf2i0aBi2BBhBbBaBBBbBb3c1BcBeBgBBaBdBb1BBb3e20cBBBdBBa0bBd1aBh1pBBc2h1fBb0a1aBa2aBaBb1fBh0c0BpBhBa0d3bBa11d1BBcB1e3b2B1b2d2aBBgBeBcB1c4b1bBB0aBbBhB1Bi2a2iBf1aBBh1b2a10BgBB1lBa1h2h00aBa0j0aBBaBdBBeBhBb2Bb2dBBBe0j",
     "puzzleID": "7011020"
   },
   {
@@ -3448,7 +3448,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3168751",
     "width": 25,
     "height": 25,
-    "task": "1cBb1dBc1eBa2d1bBa2aBbBa1d2BBa1cBdBa1cBcBBa0cBd1dB1dBBa0cBc1bBaBBBBa2bB1dBaBcBaBa3aBa1dBdBBbBa3a2dBd3cBd2gBbBbBdBBBfBbBd2eBd3aBaBf3a2a4bBa1bBd2bBeBc3bBcBBBd1bBa2cBf1dBdB2d2dBd2dBBdBd1fBcBa3bBdBB1c2b2c4eBb2dBb1aBbBa4aBfBaBa3dBeBdBb2fBBBd1bBb1g4dBc2dBdBa0a1bBBd2dBa1a1a1aBcBaBd1BbBaBBBBaBbBcBc3a1Bd2BdBd2cBaB2c2c2a2d0c1a2BBd2a1bBa1a1b1dBa2eBc1dBb1cB",
+    "task": "cBf1B1cBBBe1d2fBg3j01e1g3f2cBgB1cBBfB1bBBgBg1Bf011g0dBbBi0Ba01h2aBa2fBBaBjBBBg3aBg1c1aBa2cBcBhBBaBn3aBhBfBgBbBBc3gBBBBbBBBcBBBbB2BBg0cBBbBgBfBh3aBnBa0Bh3cBc3aBa3cBg3aBgB0Bj1aBBf1aBa1hBBaBBiBbBd2g011f1Bg1gBBbBBfBBcBBgBc3f1g3eB1j1gBfBd1eBB2cBB1fBc",
     "puzzleID": "3168751"
   },
   {
@@ -3458,7 +3458,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8326481",
     "width": 25,
     "height": 25,
-    "task": "2dBf1bBBaBdBeBe11aBeB12aBBdB1eBa1c2BBb3BeBd3a2e2cBe0aBbB3a3dBdBBcBc2BdBaBa1BBBdBcBa3aBBc1dBBBa1d2dBaBdBfBb1a1eBdBa1d3aBaBBbBa21c1BBbBaBe1dB2BbBbBBcBBbBb1bBeBB2dBd3aBd1bBdBdBc3dBd3b3dBa4dBdBBBeBbBb3bBBcBBbBbB2Bd2eBaBbBB2cBBaBbB3a2a2d1aBdBe3a2bBfBdBa2dBdBaBBBd2c1Ba4aBc1dBBBBaBaBdB2cBcBBd1d2a22bBa1eBc1eBa2dBeB2b2B2cBaBeBBd2BaBB1eBa2BeBeBdBaBBbBf1d2",
+    "task": "1fBgBBg1aBe01BhBgBa0BgBd20b20dB1gBB1BaBBdBh1a0f1BaB0BbBcBc1d1BBbBg2bBBbBBgBd0e2b2bBBc1aBBcBBhB02b2eBBa3aB1a2kBdBi2iBc2BaBcBBBbBdBdBBaBc03bBBbBgBe1gBbB1bBBcBa0Bd1dBbBBBcBa2Bc0iBiBd3kBa12a1a1Be4bBBBhBBcBBaBcBBbBb3eBdBg11bBBb1gBb1BBdBc2cBbB1Ba0Bf1a0h1d11a0B1BgB3d20bBBd1g1BaBgBhBBBeBaBg1Bg2fB",
     "puzzleID": "8326481"
   },
   {
@@ -3468,7 +3468,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4484212",
     "width": 25,
     "height": 25,
-    "task": "d2dBaBdBaBaBa2aBf2d1b1fBgBd3cBBBc4aBbBBfBcBb2a1cBi2bBBBaBc1d3b112d1cBBdBBBc3dBBaBd1aBa0f3aBeB2c2BcB1c2BfBcBBBdBb1cBhBfBe1d2aBB2bBdBc3dBjBBc1bBbBBaBa1BBBb1e3bB1aBBb1e3b0BB1aBa1Bb3bBcBBj2d1cBd0bB1BaBd2eBfBhBcBbBd2BBc1fBBc2Bc22c1Be2aBf3aBaBdBaB1dBc1BBdBBc2dBB2bBdBcBaBBBb2i1cBaBb3cBf0Bb2a1cBBBcBd1gBfBb2d1fBaBa3aBa1dBa2dBd",
+    "task": "1f1BBg2h1j1c1fBc2cBcBB2c0dB1BfBgB1Be1b1g2cBB1dBaBjBB1i0c3aBc1cBbBgBBaBe1B1c1g2Bi0gBg1b0b0a00e0gB10cBeBdBBa3i0a2a1bBBBcBBaBBBh0i0gBi1hB1BaBBc1BBbBa1aBi4aBBd3e1cBBBg0eBBa1b2b0gBgBiB2gBcBB2e2a1BgBb2cBcBaBc1iBBBj0a1d1B1cBgBbBeBBBg3f102d2c11Bc2cBc1fBc1jBhBg1BBf2",
     "puzzleID": "4484212"
   },
   {
@@ -3478,7 +3478,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9641942",
     "width": 25,
     "height": 25,
-    "task": "Bc1BdBaBb2e2g1d2BeBeBa2a2aBdBcB1aBaBBaBBBaBBBfBb3dBaBbBdBBe3aBcBaBb3b21eBaBBbBeBa3cBBeB2aBa1BeBdBdBa2dBbB0cBcBa2b2cBBe0BBa2aBdBaBdBdBd2Bc2b2fBa1b1d1Bb2bBb2b1cBBd2eBBb3Be3cBB1BBBB1BcBe2Bb3Be1dB2cBb2bBb2bBBdBb2aBfBb2cB1dBdBd1aBdBa1aBB1eBBcBb2a2cBcBBb1d2a3dBdBeB1aBaBBe1BcBaBeBbB1a1eBBbBb1a1cBa1eBBd3bBaBd2b2fB11aBBBaBBa1aBBcBd2aBa1aBeBe2Bd1g2eBbBaBd11c1",
+    "task": "f2B0h0nBb1Bg0b1c1BBg1a2eBb12aBg0g0c0BdBf1eBfBbBbBeBe02k2g1eBeBjB0B0BeB1aB1fBB1gBa3Bd1eBBgBg1fBB1bBdBhBc2g11c2Bg2b1BfBBBcBBBfB1b1gBBc1BgBc2hBd3bBB1fBgBgBBe1d02aBgBB2fB0aBBe0BBB2j1e0eBg0kB1eBeBbBb1fBeBfBdB1c2gBg2a02bBe2a3gB1BcBb2gB2bBnBh1B2f",
     "puzzleID": "9641942"
   },
   {
@@ -3488,7 +3488,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #5799673",
     "width": 25,
     "height": 25,
-    "task": "d2eBa3aBa1b1aBcBdBa1b2cBb1d2eBBf1aBcBf1dBdBcBdBd1c3c2cBd3aBBa01aBBfBeBc2bBcBb2bBbBB1dBf3BbBBB1B2aBfBeBb2gBd1a1BB1d2BhBfBdB2BcBd2b1bBa3a3bBf11eBaB3cBd2bBdBBBaBb3aBc2aBb1a1BBdBb2dBcBBaBe11fBbBaBaBb2b2dBc1BBd2fBh2Bd0BB2aBdBg3bBeBfBaBBB1BBbBBfBdBB1bBb3bBc2b3cBeBf2Ba22a2BaBd2c2c2cBdBdBc2dBdBf2c2aBfBBe2dBb2cBbBaBdBc1aBb2aBaBaBe3d",
+    "task": "aB1hBBi1c0hBa0hB1eBa3BaBBg1hBbBdB0cBb12a2bBc4gBBcBBBaBBb2bBa3gBd0b01b0b1g1BBa2a1bBfBeBBaBBj1eBgBd1gB1cB11bBBbBi1e1BBb1b2g3iBBh0bBmBbBe1bBmBb2hBBi4gBbBb0BBeBi1bB0b10Bc1Bg0dBgBe1j00aBBe1f2bBaBa1BBgBb2b1BbBdBg2aBbBbBBaB12cB2g1c1b2aBBbBcBBdBbBh1g1BaBBa1eBBh0a2hBc0i1BhBBa",
     "puzzleID": "5799673"
   },
   {
@@ -3498,7 +3498,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1957404",
     "width": 25,
     "height": 25,
-    "task": "1bB2aBd2cBd1a1h1dBaBd3j1eBeB3d1fBBe1a2dB1cBaBa2dBBcBaBbBBdBbBaBb22a2BcB1dB2b2e3cBe1Bf1a1bBdB1bBcBd11dBd1dBBe1dBa2f1cBeBBi1aBbBB2BaBa2eBg1d2cBBa2b2b01a0BBBdBBcBBdBBB1aB2b1b2a0Bc2dBgBeBaBaBBB3bBa1iBBeBcBfBa2dBeBBd2dBd1Bd1c3bB2d1b1aBfBBeBcBeBb21dBBcBBaB0b3aBbBd11bBaBc2BdBa3a2c12dBa3eBBf2dBBeBe3jBd2aBd1hBaBd1c1dBaBBbB",
+    "task": "bBg3aBBe0eBb0g3c21cBBgBhBaBpBfBg2f3B0e1aBa2BmBa1BBe0BBd21cBb1cBgBBeB2a0bB0gBhBbBd1BBBBBjBjB2aB2hBaBb2eBbBbBgBaBh1f1c20a1d0BBf0aBfB1BdBaB1cBfBh1aBgBb4bBeBbBaBhBBaBBjBj01BBB1dBbBh1g00b1aB2eBBg0cBbBcB1d2B1eBBBa0mBBa2aBeBBBf2g1fBp0aBh3g21cBBc3gBbBeBeBBa3g2b",
     "puzzleID": "1957404"
   },
   {
@@ -3508,7 +3508,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #7115134",
     "width": 25,
     "height": 25,
-    "task": "2bBdBeBBBb2Bh1d3aBBBd3cB2BdBdB2dBa3bB1bBcBd2BBb1aBbBBdBB01aBBa2bBdBdBb2eBaBdBc1Bc1BbBdBa1dBBcBd0c1cBBc1c22b2dBgBeBdBaBBd2c3Ba2aBa3a2dBdBBBb3cBBdBaBe2e3bBa2cBd2eBc2dBbBbBaBbBb1d2c0e2dBc2aBb2eBeBaBdBBc1bBBBd2d3aBa2a2aBBc2d1Ba1d3e2g1dBbBBcBcB1c2c1dBc21d1a1dBb11cBBc1d1aBeBb1d1dBbBaBBaB1BBdB2bBaBbB1BdBcBb11bBaBdBBd2d1BBc1d3BBa1d1hBBbBBBe1dBb1",
+    "task": "hBBaBgBa1b0g2bBcBb20g1gBa3bBBB1fBaB1jBBgB1d1Bg1aBhBa1BBaBfB1g2i0BB3h1g1fBiBBc0c1bBaBi1aBB1BbBb011aBBBg1g1gBBBi1eBBd1BBBbB1e0a1dBf2aBcBa0fBdBa1e10bBBB2dB0e2iBBBg1gBg1B0aBB1bBbBBB0a2iBaBbBc3cBBi0f1gBh0BBBi2g1BfBa2B1a1hBa2g1Bd10gB1j0BaBf20BBbBaBgBg2BbBc2b3g0bBaBgBa2Bh",
     "puzzleID": "7115134"
   },
   {
@@ -3518,7 +3518,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #3272865",
     "width": 25,
     "height": 25,
-    "task": "BdBaBdBdBcBBd2Bb3BeBb0b3eBdBd1aBb1aBbBaBgBd20fBe3eBb1bBa2BdBc3b2bBBcBaBf1dBBc2aBdBaBBBa1Bc2c2aBaBBa1dBB2bBb2a2aBdBaBbB1fB2b4a2b1c2dBdBcBb2BfBdB3c1eBg2aB2BaBa4bBeBBBaBcBeBcBe2cBaBB1eBbBaBaBBBaBgBe2cBBdBfB3bBcBd2d2c2b2a4b1BfBBb2aBdBa2aBbBbBB1dBa2Ba0aBc2c1Ba0BBaBdBaBcBBd2f2a3cB3b1bBcBdBBaBbBbBe2eBfB1dBgBa3b1a3b1a2dBd1eBb2bBeBBb12dBBcBdBd1aBdB",
+    "task": "bBh1cBaBBd0c2a4hBf0aB0cBBaBhBeBa1fBa4bBBBBBgB1eBBb3aB01g1f2bBbBa1aBi0fB1bBdBd2dBb0gBe3aBgBb1iBd0b1bBfBd1dBg1B1aB1aB2h1Bg10cBBgBcBB1iBBe1a1e00i0B2cBgBBc1BgBBh0Ba0BaBB0gBd1dBf2b0b2dBiBbBgBa3e1gBb1d0dBd1bBBfBiBaBaBb1b1fBgBBBa0b1BeBBgBBBBBbBaBfBa2eBh3a2BcBBa2f2hBa2c1dBBa1c1hBb",
     "puzzleID": "3272865"
   },
   {
@@ -3528,7 +3528,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8430595",
     "width": 25,
     "height": 25,
-    "task": "1c0dBcBaBdBcBaBaBBeBa2d3bBcBaB2d1f2aBbB1b201BeBeBeBbBf1cB2d2cBeB2BaBb1c1BcBaBcBb1dBBc3b4a1dB1i0eBdBfBcBd1BdBaBb3b2aB1e1cB3fBcBBbBbBBaB3aBdBaBc1a1c1dBbBbBBdBcBBf3dBc2d2f11c1dBBb2bBdBcBa1cBa2dBaBBaBBb1bBBc2f2Bc2eB2a2bBb1aBd2BdBcBfBdBeBiBBd2a2bBcBBdBbBcBaBcB2c1bBa210e3cBdBBc2fBb3eBe2eBBB1b2Bb2a3f2dBBaBc1b1d1aBeBBa1aBcBdBa1cBd2cB",
+    "task": "j1d1Bf1BaBhBb1e2BaBc3a3cBfBbBbBB2dBa3aBBg3eBjBaBjBfBe0BhBhBc1bBhBBaBe1bBBd1Ba3e0c1BdBfBBaBb1a1bB1eBcB2d1Bc2gBBB2BcBdBBgBB1f00BdBhBaBbBeBa0eBbBa0h1dBBBfBBBgB0dBc21B11g1c1Bd10cBeB2b1aBb1aBBfBd1BcBeBa2Bd0BbBe1a1BhBb0cBh1h10eBf1jBaBj0eBgB3aBa2dBBBb1b0f2c1aBcBaB1eBb1h2aB1fB1dBj",
     "puzzleID": "8430595"
   },
   {
@@ -3538,7 +3538,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #4588326",
     "width": 25,
     "height": 25,
-    "task": "d2Bd1b2BbBeBBBd2fBeB2dBcBBdBBa1dBBaBBBfBe1d2a2cBa2a1a2BbBaBbBdBBaBdBdB3a1c1b1B2c2aBcBbBcB1BBa2dBdBeBfBBcBe2e3BBdBeBdBaBc3cBB1d2b1B1BbBa3Bd2dBd1a1cBaBeBaBeBaBcBb2dBbBdBB3aBBBd1bBd2bBc1aBe1a2e2aBc1aBd3dBdBBaBb1BB1bBd1B2cBcBa3d1eBdBBBe3eBc2BfBeBdBdBaB1BBcBb3cBaBcBB2bBcBa3BdBd1aBBdBb0a3b2BaBa2aBcBaBd2eBfBB2a2Bd1aBBd12c1dBBeBfBd1BBe3bBBb2dBBd",
+    "task": "0f1j0kBaB2d1h2aB1a1a1bBeBc0BBd0b0aBb2aBaBd2BaB1b1BhBa3cBe0bBb1B1Bg1bBd0BgBBb02gBgBc2bBbBi3e2fB2B0eBBgBd1dBeBB0a0dBgBcBj1aBBBB1aBBc1d01BfBBg3cBgB1fBBBd1c2Ba0BBBBaBjBcBgBd1a011e1dBd2gBBeBB1BfBe2i1bBb1c2gBgBBb0BgB2dBbBgBBBBb2bBe0c2aBhBBbBBaBBd3aBaBb2aBbBdB1Bc2eBb1a1a0Ba3h2dBBaBkBjBf1",
     "puzzleID": "4588326"
   },
   {
@@ -3548,7 +3548,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9746056",
     "width": 25,
     "height": 25,
-    "task": "fBBaBf1dBa2d111dBfBa2b2hBBe2a2b2bBb2c1Bc2aBbBcBaBc2a11BBa4dB1BcBa1aBbBaBcBdB2eBcBhBbBdBaBa1d2Bf1bBdBaB2e2bBaBb1BeBa1cB1a3eB1bB2aB1BbBeBaBaBBa2BBe2b2b1d3dBeBdBdBe1bBdBaBbBc2b3aBdBbBeBdBdBeBdBdBb2b1eB11aBBa3a4eBbBBBaB1bBBe4aBBcBa2eBBb2aBbBe1BaBd1bBf2BdBaBa1d1bBhBcBeB2d2cBa2bBa3a3cB2BdBa2BB1aBcBaBcBbBaBcBBcBb2b2bBa2e3Bh3bBaBfBdB21dBaBdBf1aBBf",
+    "task": "gBfBBm1g2BaBg2e1aBa1d2gBBBcBaBjBc1e1a0h1gBeBeB1fBe1e2eBeB1a2a2b0dBaBfBdBBb3d2c2a3dBBeBc0aB0fBBBBaB2fBlBBgBe0aBdBbBbB1BBhBaBd1b0b0c2b0bBd0a1hBBBBb0b1dBa2e0gBBl0fBBaBBBBfBBaBcBeB0d0a1c1d2b1BdBf1a2dBbBa0aB0e1e1eBe1fBBe0eBg2hBaBe1cBjBa2cBB2g3dBa3aBe1gBaB2g2m1BfBg",
     "puzzleID": "9746056"
   },
   {
@@ -3558,7 +3558,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #5903787",
     "width": 25,
     "height": 25,
-    "task": "fBd2dBcBa1f11d2cB1bB2b1d0d1b1eBd2e1dBd2eBdBaBc2aBbBc3cBBe2cBBeBdBcB2bBb2aBa2bBaBBb1dBdBaBB2b3aBdBb3bBaBB2eBd2aBBBdBf1a0dBdBd3bBhBdBeBd1c1dB2c2b2B2eBeBBBbBB2aBcBaBB2bBB1eBeBB3bBcBBd2cBdBeBdBhBb2d2d1dBaBfBdBBBaBd2eB1BaBbBbBdBaBbBBBaBdBd3bB2aBb4aBa1bBb2Bc3dBeB1c3eB2cBcBb2aBcBa3dBe1dBdBe1dBe1b2d1dBb2BbB1c1dB2f1aBc2dBd1f",
+    "task": "h1Bb0dBB1d1i0hBf0b11a1g1bBBa01g1bBd211bBg1gBcBbBB2fBgBeBi0j3dBgBdB1dBBBi2fB0B1cBBBa2e1mBa0gBd3Ba2c0a1bBbBBg3hBcBc0aBa1BdBa3BBBBB3a3b3bBaBBBBBBBaBdBBa4aBcBcBhBgBBbBbBa2c1aB0d2gBa2mBe0aBBBc1B1Bf0i2BBd02d1gBdBjBiBeBg0fBBBb0c4gBgBbBB0d2bBg11aBBb0g2aBBb0fBhBiBd2BBdBbBBh",
     "puzzleID": "5903787"
   },
   {
@@ -3568,7 +3568,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2061518",
     "width": 25,
     "height": 25,
-    "task": "aBb1dBeBBa2d1eBb2d3dBeBf1d2aBaBf2gBd2c2d2B1aBb1cBa1cBBc1c2dBBa2Ba1aBdBcBBe2aB2eB2dBBbB2dB2cBc1d1aBdBbBd2dBaBdBcBBBBh2bBa1Bc1eBc1dBe1bBaBd1a3BaBb4aBb2fBbBdBbB2c2c1BBc2cBBbBdBbBf1bBa2b1aBBaBdBa2bBe1d2cBeBcB2a3bBhBB1BcBdBaBd1d4bBdBaBd2cBcBBd2BbB3dBBeBBa2eB2c3dBaBa01aBBdBcBcBBcBaBc2bBaBBBd1cBdBg3f1aBaBd3f1eBd3d1b3eBdBaBBe1dBbBa",
+    "task": "gBBgBa1e10Bb1c11BbBbBg1bBaBBBB1aBa0g1BcBBd1gBf0cBd1BgBgBd1cBj1eBd2aBd11gBdBd3gBfBB0b1Bg1d1eBBcBcB2c2BbBeBkBaBg2a2Bg2gBgB00b2j0aBc1aBj1b0BBg2gBgB0aBg0a1k0eBb3BcBBcBcBBe2dBg11bBBBf0g1dBdBgBBdBa1dBe2j2c1dBg1gB1d2c3f1g0dB0c1Bg2a1aBBBB1aBb1g1b1bBBBcBbBB1eBaBg02g",
     "puzzleID": "2061518"
   },
   {
@@ -3578,7 +3578,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #7219248",
     "width": 25,
     "height": 25,
-    "task": "fBfBcBBc2f1a12dBBcBaBcBc2d1f3a2b2aBf2d1BbBdBbBaB3eBBc13c2BBd2cBdBeBBbBb3aBc1a1bBBBc3BBd2dBc2Bc2BcBdBBBc1eBBBbBa3bBdBdBe1c2BcBbBb2aBbBBdBc1bBbB2cBhBaBBdBBB2e2d11a2bBdBdBbBa31dBeBBBBdB2aBh2cB2bBbBc2dB0b2a2bBbBcBBcBeBd2dBb3a2bBBBeBcBBBdBcBBcBBcBdBd2BBc1B2bBa2c1aBbBbBBe2d1cBd3BBc2BcBBe1BaBbBdBbBBd3f4a3bBa1f1d1cBcBaBcB1dBBa3fBcBBc1fBf",
+    "task": "h2gBg22cBjBBB1dBiBeBBgBa2cBg2a2e2BBbBg2Bf1gBcBaBc1a1dB0dBkBf1BBd0c2Bb01c1aBiBBaBaBaBBc0BhBBBBh1BBB0cBdBc2g0d1c3bBd1dBeBBeBBf2cBb0bBBaBBb0b1cBfBBeBBeBdBd3b0c0dBgBc2d2cBB2B1hBBB0hBBcBBaBa2aBBiBaBcB0bB2c2dB0BfBk2d1BdBa1c0aBcBg1f10gBbB11eBa3gBc2a2gBBe1i2dBBB1j0c2BgBgBh",
     "puzzleID": "7219248"
   },
   {
@@ -3588,7 +3588,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #3376979",
     "width": 25,
     "height": 25,
-    "task": "dBdBdBd1bBaBBb1Bc3cBa1b2c21a1Bd02b2cBaBBaBBbBb11bBdBd1dBkB1bBBaBeB2bBc2aBe11b2b2aBdBbBBaBBeBe2aBBbBfBa1bBbBaBb2aBb1BBBa3eBb2bBd1gBbBdBbBBeB1c2d2aBbB0d2cBd1aBf4d1BfBcBaBBc3cBc3Ba1c1fBBdBf2a1d1cBdBBb2aBdBcB1eB2b2dBb2gBdBbBbBe2a2BBBbBa4bBaBbBb1a1f0bB3aBe0eBBaBBbBd2a3bBbBBeBa0cBb2Be3aBBbB1kBdBd1dBbB1bBbB2aB2aBc1bB2d12aB1c1b2aBcBcB2bBBaBbBdBd2dBd",
+    "task": "c21cBBiBdBBcBcBaBb2g1cBBc3bBdB0bBBBBBB0h0Be0aBaBBbBaBaBh2d2f0bBBcBBBi0jBBBg1aBf0d2aBc2bBBcBb2c2cBaBd3g0h1eBBBaB0dBk0d0aBb1a2Bb03kBb0b0aBaBc3aBgBiBg1a2cBaBaBb1bBk12bBBa0bBa0dBk1dBBaBB1e0hBgBd1aBc2c1b0c2Bb3cBaBdBfBaBgBBBjBi11BcB2bBf3dBhBaBaBb2Ba2a3eBBh3BBBBBBb0BdBb3c1Bc0g1b2aBc3c1Bd0i0BcBBc",
     "puzzleID": "3376979"
   },
   {
@@ -3598,7 +3598,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8534709",
     "width": 25,
     "height": 25,
-    "task": "BaBdBa0dBfB1c2d3d2a1cB1b2BhBfBdBd1gBeBB3cBaBg3BBc2BdBBf2BdBaBBBBfBaBcBBaBd2d1f3B2bBdBBaBeBd3dBa3b2a2c2BcB1f1B1gBd1aBbBa2cBb1BcBaBBa0d1eB1c1fBbBb2b1bBcBc1Bb3dBBBdBb1BcBc2bBbBbBb1f1cBBe1dBaB1aBcBBbBcBaBb2a1dBg2B1f2Bc12cBa1b2aBd1dBeBaB1d3bBB2f2d2d2a2BcBaBfBB1BaBdBBf1BdB1c2B1g1a2cBB1eBg3dBdBf2h1BbB1c2a2d1d2cBBfBd0aBdBaB",
+    "task": "1bBb0d3aBBg2d2gBbBg3aBd1bBg2dBBaBBj3hBBkBcBBc1a1BB0cB1c1aB2cBfBBm1BaBBhBcB1aBBc01b2b0a3c1aBdBcBaBBcBfBaBBdB2c1fBaBBBBaBBc1a0gBa3hBb0BbBhBi0d2cBe1c3dBiBhBb0BbBh2a1g2a1cBBa1BB0aBfBc1BdBBaBf2c2BaBcBdBa1cBa3bBbB0c21a10cBh0BaBBm0BfBcBBa1cB1c2BB1a0c11cBkBBhBjBBaB1dBg2bBdBaBgBb2gBd1g21aBd1b0b2",
     "puzzleID": "8534709"
   },
   {
@@ -3608,7 +3608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #4692440",
     "width": 25,
     "height": 25,
-    "task": "1cBdBBbBdBaBaBfBdBd3a2d1d2b2a2bBcBBdBd1eBdBB2fBc1BbBBaBBa3aBdBa112eBdBbBc2bBfBf3bBBcBdB1c2cBaB1dBcB2aBbBBcBeBd2BcB2d2cBB1d2cBeBaBdBeBBBaBdBbBeBBf1bBb4a2aBBBc2e1BbBc3a2cBb1BeBcBBBaBaBbBb3f1Be2bBdBa2B2eBd2aBe2cBdBB1cBdBBcB2dBe2cBBbBaB2c2dB1aBcBcBBd2cBBb3f1f1bBcBb3dBeB2Ba1dBa3aBBa1BbBBcBfBBBdBeBdBdB2cBbBaBb3d4d2aBdBd1f3aBaBdBbBBdBcB",
+    "task": "gBh11g1dB10aBb1aBeBBBg1BfBBg1iBd2aBkBg1g1BgBg1cBdBBd3a1cB2h0a1bBdBb3b1BBaBBcBbBbBBbB0b2gBb1g1aBgBg11iBa00aBaBB1a0d2fB1BaBdBB0bBd3m11eB0m2dBbBBBd2aBBBfBd1aBBBaBaBBaBiBBg4g1a3gBb1gBbBBbBBb0bBcBBaB0Bb3bBd2bBaBh1BcBa1dBBd1cBg0gB1g2g1kBa3dBi2gBBfB0g101e2a2b0aB0Bd0g0BhBg",
     "puzzleID": "4692440"
   },
   {
@@ -3618,7 +3618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9850170",
     "width": 25,
     "height": 25,
-    "task": "Ba1c11eBdBc3fBeBd2d1Ba2BBdBa2d2dBdBc20d1dBa4bBf1cB1dBe3BcB0hBe3aBbBa2b2d2a1aBBa1aBaBcBbBaBaBe1BfBdBdB0a1cBb1a2dBdBb2BBbB1f2d1a2bBBhBdBBfBeBaB2eBcBb2aB2a2aB2BBd2e4a2e2dBBB2a2aBBa2bBc2eBBaBe1fBBd1hBBbBa2dBfBBb1B1b1dBdBa1b2c1aBBdBd1fBBeBaBa0b1cBaBa2aBBa0aBd1bBaBb2a3eBhB1cBBe1dBBcBfBb0aBd1dB2c3dBd1dBa4dBB2a21d2d2e3fBcBdBeBBc2aB",
+    "task": "0aBa1b1e1gBbBd1gBj2aBfBBhB10cBb3g1BgBB2f3fBBh2f2gB1a1BhBc0gBc0BBhBBBBBc2Bg2aBc2gBa0c00BgBdB2b1BBbBaBbB0cBhBBbBe1BaBcBBb1Bb0d2gBdB1h0a0eBa0hBBdBg1d2b0BbB1cBa12eBbBBh1cBBbBaBb111b0Bd1gBB2c0a1g2cBa0g0BcBBB1Bh1B2cBgBc0h1Ba0BgBf1hBBf3fBBBgB1gBb2cB11hB1f0aBjBgBdBb1g1eBb0a1aB",
     "puzzleID": "9850170"
   },
   {
@@ -3628,7 +3628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6007901",
     "width": 25,
     "height": 25,
-    "task": "dBfBc1dBbBb2e1a1eBb2aBbBe11d1b2fB2a3eBeB1c2cB2aBaBbBBb2BfBaB2dBa1Bd2fBaBdBaBd10aBa4aBBbBBcBdBc1fBa1dBa2dBgBd1Bd2a2aBa1BfBBe1eBBaBcBb4a2fBc3aBdB1b2aBb1a2cBa3d1BgBeBc1eBg1Bd2a3cBaBbBa1bBBdBaBcBf2a1b1cBa3BeBe1BfBBa2aBa3d3BdBg0dBaBd2aBf1cBdBcBBbBBa3aBa2BdBa1dBa0fBd11aBd1BaBfB3bB3bBa3aBBc2c1BeBeBa2Bf2b1dB2e1bBaBbBe2aBe2bBbBd2cBfBd",
+    "task": "BcB1d1c2gBaBBcBBcBcBBfBBBd0BBBgBBBa1dBBg3eBaBbB3dBe1d11hBlBBb0fB00lBg1h30dBf11a0b1b2a3gBfB1gBg0bBa1i1cBaB2dBbBg10cB0aBbBeBcBc1i1cBaBaBaBcBiBc0c2e2bBaBBc21gBbBd12aBcBi0a1b1g1gB2fBgBaBb2bBa0Bf1dBBh1g2l10BfBb12lBh1Bd2eBd1Bb2a1e1gB0d0a1BBgBBB1dBB1fB2c1cBBcBBaBg2c0dBBc1",
     "puzzleID": "6007901"
   },
   {
@@ -3638,7 +3638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #2165632",
     "width": 25,
     "height": 25,
-    "task": "d1aBaBaBd1d21g1b2eBBdBbBaBeBdB1d3dBd1bBeBdBBbBaBc11d1b3Ba3dBBe2bBdBBdBf3b3dBBd3bBBeBbBaBdBdBaBb3c2eBb2b2dBdBBcB1cBbBc1eBa2aBBb2cBdBBaBdBeBcBb2bBBaBd4dBaBbBa3aBaBa1cBB2aBBBcBaBaBa3a2bBaBdBd2aB2bBb3cBeBd2aBBdBcBbB2a2aBe2c2b1cB1cBBd4dBbBbBe4cBb3a3dBdBaBb2eBBbBdBBdBbBf2dB1d4b3eBBd3aB2bBdBBcBa1b21dBeBb2dBd1d1BdBeBa2b3dB1e2bBgBBdBdBaBaBaBd",
+    "task": "j2cBBd2cBaB1gBe1f1jBaBBBaBc1m2c1bBeBh0Bg0a1d1BgBd1BgBa2b1i1Ba2eBBe2iBa1bBeBcB2aB2dBeBaBB1Bb1cB2cBa1f0BBaBbBgBiBc1b1c1b0bBd1a2gBcBcBaBa3cBaBaBcBcBg3aBdBbBb2c0bBcBi0g0bBa2B1f1aBc1Bc0bBBB0aBe1d1Ba1BcBeBb2a2i1eBBeBaBBi2bBa1gB1d1g11d0aBgB2hBeBbBcBmBcBa3BBa1jBf1e1g11a1c2dBBc1j",
     "puzzleID": "2165632"
   },
   {
@@ -3648,7 +3648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #7323362",
     "width": 25,
     "height": 25,
-    "task": "aBf2eBaBcBBaBc1f2bBb4a1a2dBfBeBc2aBj1d3cBBBbBbB1c1b1bBBaBBc1fBaB2b2Bb2bB1eBb2eB3bB3eBd1aBcB1Bc1d1bBa2eBd1fBdB2bBb2a2eBcBb1d3e2Bf1b2aBb1BBaBbBBBaBaBa1cBdBbBc2aBdBdBe1cBeBdBd2aBcBb1d2c1aBaBa2BBb2aBBBbBaBb3fB2eBd1bBc2eBa3b2bB2d2fBd2eBaBb2dBcB1Bc3a1d1eB2b2Be2b0eB1bBbBBb1BaBfBc1BaBBbBbBc12bBbBB2c2d2jBa2cBeBfBdBa2aBbBbBf1c2aBBcBaBe2fBa",
+    "task": "iBb2eBaBb0bBa3a2hBgBfBBBb1dB0g1b22bBdBbBB1gBbBg1jBi2h1B1g0f3cBBiBfBB1aBbBcBa1Ba1bBBBcBdBaBa2d1a2eBa11eBhBBBhBc1BfBaBe1e2g1i1b1eBa1e1a0e2bBiBg1e1eBa2fB2cBhBBBhBeB1a1eBaBdBa0a3dBcB01bBa00a2cBbBa011fBiB1cBfBgB00hBi2jBgBb2gBB0bBdBb2BbBg1Bd1b2BBf1g0h0aBa1bBb0a1eBbBi",
     "puzzleID": "7323362"
   },
   {
@@ -3658,7 +3658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3481093",
     "width": 25,
     "height": 25,
-    "task": "Bd2aB1fBb1bB1b1b1Bc1aBb2fBaBaBdBBcBB1dB1cBgBBdBd1eBaBb1aBBa2bBBBBBBeB2c1BdBBa1fBbBcBaBaBa2fBf4aBbB1d1BBdBaBBBaBd1aBbBeBdBbBd2d3d2c1a2c2e1bBa21cBBBeBeBfBBd2e1aB1d1aBbBBBd2Ba1BdBBBbBa2d2BaBeBdBBfBeBeB2BcB2aBb2eBc2aBc2d2d1d2bBdBeBbBaBdBa2B1a2dBBBdBBbBa1f1f2a1aBa1cBb1fBaBBd11c1BeB1BBB2bBaBBaBb3a2eBdBdBBgBc02d1BBcBBdBa1aBf1bBaBcB2bBbBBb2bBfBBa2d1",
+    "task": "bBaBb1j2mBhBl1b0c1BBi3f1a1hBe3eBaBBgBBBeB2c1b1BgBBfB0BeBe2h2e3B0BBBBBa2dB2BcBcBa2bB0aBbBBa2eBBb1i1b1gB1b0e0gBa10B000aBcBb1g0gBaB0i1g2i11aBgBg2b1cBaBBBB0Ba1g2e1bB1gBb2iBbBBeBaBBb1aB0b1aBc1c111dBaB0BBB001e2h2eBe2BBfBBgB1bBcBBeBBBgBBa1e3eBh3a2f3i1BBcBb1lBhBm1jBb1aBb",
     "puzzleID": "3481093"
   },
   {
@@ -3668,7 +3668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #8638823",
     "width": 25,
     "height": 25,
-    "task": "dBb2d1dBBdBa3eB1dB1bBb2aBbBdBdBdBBfBfB1d3bBcBBb2a3aBaBaBcBBBBd2b3aBdBbBc1cBbBBBcBa2Bc3Bb1b2dBBcBe1bBaBBaBbBa3bBbBaBfBBcBdBb2Bd2aBaB2d1bBc0bB1b2d3eBdBBcBeBd1dBdBe2BcBBBcB1BBBa2aBBB1Bc1BBc2Be1dBd2dBeBcBBd1eBd1b11bBc2bBdBBaBaBdBBb1dBc2BfBaBbBbBa0b1aB3aBb2eBc0BdBbBbB2cB3aBcBB1bBc3cBbBdBaBb2dBB1Bc0a1aBaBa1b1Bc1bBdB0fBfBBdBdBd2b1a2b3bB1dBBe2aBdBBdBdBb2d",
+    "task": "j1g1bBg12h1g2c1bBgBa0bB0Bm1eBgB1h2a1e10Bb0Bf21Bh0g1iBaB1hBjBd2BfBbB1aBBaBcBdB02a10aB1BBfBcBd3aBe00d2b4bBgBBB1gBaBb0Bg2cBi3eBc1e3iBc1g00bBa1g01B1gBbBbBdBBeBaBdBc1fBBBBaB0aBBBd2cBa01aBBb0fBBd0jBh2BaBi1gBh11Bf10bBB0eBaBhB0gBe3m111bBaBg0b0c2g2h1BgBb1gBj",
     "puzzleID": "8638823"
   },
   {
@@ -3678,7 +3678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4796554",
     "width": 25,
     "height": 25,
-    "task": "cBeBBaBdBd3aBa22d1e3bBd2eBbBc2d3d1dBBaBfBaBcB1BcBgBa2bBaBBe3a2b2eBaBc2bBbBeBc1cBa2Be2dBcBdBa2eBdBa3bBc1aBdB2Ba2d1bBdBcBcBcBBaBe2hBaBbBBa2aBBaBbBBd4cBb1dBb2e1BBdBaBdBa2dBaBd1BBe2bBdBb2c3d1BbBaBBa1aBBb2aBh2e2aBBc2c1cBd4bBdBa0BBdBa1cBbBa3d1eBa2d2cBdBeBBaBc1c1eBb3bBcBa2e1b3aBeBBaBb2aBgBcBBBc2aBfBaB2dBd2dBc2bBeBdBbBe2dB3a1aBd2d2aBBeBc",
+    "task": "g1gBc2dBb3g1e1aBbBf1eB0cBc1bB0a2bBgBiBBdBBBcB1BdBgBg2BBBBc3cBe1hBcB2BcBeBa2c11aBeB0g0BbBbBbBgBcB2dBfB0g1b1l1BcBc11BBkB1b3cBfBa2a00BfBB3aBBBf2BBa1a0f2cBbBBkBB00cBcB1lBbBg1BfBd11cBgBb1bBb0BgBBeBa0Bc1a0e0cB01cBh2e1cBc1BBB0g3g0d1BBc111d1BiBg1bBaBBb0c1cB0e2fBbBa3eBg1b1d1c3g1g",
     "puzzleID": "4796554"
   },
   {
@@ -3688,7 +3688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #9954284",
     "width": 25,
     "height": 25,
-    "task": "2cBeB1eBeBBfBa3aBe1d22dBa3bBdB2a3dBBbBc3bBd3fBBcBaBdBb1dBBaBd2dBBaBBBd2cBBd1cBb3b2bBBBBd3dBfBbBaBdBa3cBc2bBdBc2dBaBb2dBf2eBdBBBa1a2b2fB1dBeBBe1BBc3aB2cBa3b1bBdBbBBaBaBaBBbBdBbBb2aBcBBa2cBBBe2BeBd2Bf1b2aBaBB2d2e1f2d1b2aBd3c2dBb1cBcBaBdBaBbBfBdBdBBB1bBbBb2c2dBBc1dB1Ba1BdBdBa1BdBb0dBa1cBBf2dBb2c1bBBd2aBBdBb2a2dB1d2e0a2a2f1BeBe1BeBcB",
+    "task": "1eBBBBgBBmBBe1a2aBd3b0e1h1BBbBBc11e1h0aB3a2eBd11bBBe3aBc0c0gB1dBb1cBb0BaBa1eBcBbBcBc1d1BB2aBBhBcBhBa1e2c1eBbBcBbBgBd2cBg1Bi0BBh3cB00hBBgBaBgBBhB2Bc3hBB1iB1g1c1d2g1bBc1bBeBc0e0aBh1c1hBBaBBBBdBc1c1bBcBe1a1aBBbBcBb0dB0g2cBc2aBe1Bb1BdBeBa3BaBh1e21cBBbBB1hBeBb2dBaBa1eBBmBBg1BB2eB",
     "puzzleID": "9954284"
   },
   {
@@ -3698,7 +3698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6112015",
     "width": 25,
     "height": 25,
-    "task": "d2b1BdBBa3cBaBc1cBd2dBcBc1bBcBc2d0Be2iBe0eBaBa2bBb21fB0d1a3a3bBaBdBeBBbBaBb1b1BaBb2BaBa1BBb3bBdBdBcBB1d2dBdBa11cBa2b3eBdBfBBcBbBe4aBhBd2bBBaBBBd11eBBa2aBBdBBaBb2c1cBdBBc2BdBc1c1bBaB1dBBa4aBBe1BdBBBaBBbBdBh4aBeBbBcBBfBd2e1bBa1cBBa3dBdBdBB1cBd3dBb1b2B2aBaBBbBa3BbBbBa3bBBeBd2aBbBaBaBdBBf1BbBbBaBaBe3e3i3eBBdBc3cBb3c2cBdBdBc1cBaBcBaBBd1Bb2d",
+    "task": "c0c0gB2iBi2aBcBiBe2c2gBBaBb3a2b2eBa2fBBcBBBbB1gBBB0bB1jBc11e1b1jBh1f1Bd2aBa0BeBaBeBBc11hBa1B0nBb0dBa1aBdBfBBBg30a1bBaBBaBgBBfBBaBBb2aBf2c1f1a1bB2a0BfBBg1aBBa1bBaB3gBBBfBd1aBaBdBbBnBBBa3hB1c1Be2a1eB0aBa1d10fBhBjBb2eB0c3j01bBBB1gBBb1BBc0Bf1a1e2bBa1b1a1BgBc1eBi0c3aBiBiBBgBc1c",
     "puzzleID": "6112015"
   },
   {
@@ -3708,7 +3708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #2269746",
     "width": 25,
     "height": 25,
-    "task": "e2f1BcBa1d12cBfBb1aBdBfBaBBc1d2c3d0fBd3dBcBBBBe2Bb2B2d1eBgB1dBaBdBBaBd1BBdBBe2BcBd3c1BBBcBaBBdBdBeBf2aBb1bBa3bBBdBa2aBd1b1bBa3eBfBBeBe4a1BaBa4bBcBbBeBdB1cBBb3cBb3BcBBd2e2bBc2b3aBa1Ba1eBe1BfBeBaBbBb2dBaBaBdBBbBa2bBb2a2f2e2d3dB2a1cBBBBc2d4cBBeBBd1B1dBaB1dBaBd2Bg2e1dBBBbB2eBB1BcBd2dBfBdBc3dBc1Ba2fBd2a3bBf3cB2dBaBcB2fBe",
+    "task": "g2hBBc11eBBbBaB1d1f1f0dBdBaB1Bd1bBa1a0cBhBg1Bi2h0dB2gB1b2c2c0iBbBBcBBcBdBaBBa1BaBc0BaBc1B0fBB0cBa2bBaBjBaBBfBBBiBcBb1hB1c2cBb0BcBg0g3aBg2g1gBa2gBgBcB0bBc0cBBh1bBc1iBB2fB2aBj2aBb4aBcBBBf0BBc3a1Bc1a00a0BaBdBcBBcBBbBi3c1c2bBBgBBd3h2iB1gBh1c1a1aBb1d1BBa1d0dBf0f2d1Ba1b21eB0cBBhBg",
     "puzzleID": "2269746"
   },
   {
@@ -3718,7 +3718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #7427476",
     "width": 25,
     "height": 25,
-    "task": "1c1e2BaBaBaBb2a2f1cBbBbBcBBBj2dBbBa2d1a1a1bBfBa4f2dBbBbBaBa1eBBd2d1Bd2bBbBaBfBdBaBBdBBd1a2BaBf2bBaBbBd12bBbB1e3aBdBa1dBBcBBdBd3BcB2d2bBb1eBBbB2aBf2f3cBc2dBBd1bBaBaBBcBcBcB3aBa2b2dB1dBc2cBf3fBaBBbB1e2bBb1d2BcB2dBdBBcB1d2aBdBa1e1BbBb21dBbBaBb1fBaB2a1dBBdBBa1d1fBaBb1b3dBBd1dBBe1aBaBbBbBdBfBa1fBb2a2a3d2aBbBd1jBBBcBbBb2cBf1a2bBa2a3aBBe1c1",
+    "task": "bB1g1g1dBBgBaB2b1c1l2Bb3cBbBaB1c2gB1BaB0B1d0o2g1aBbBf0gBBa1Bg1eBhBdBaB1aB1BaBaBf0gBh2f1BdB1aBfBd2bBBBc1Bb2cBa2g1aBBiB0aBa1c1dB0iBeBd1bBb0d0e2iBBd2cBa2aB1iBBa1g3aBc0b02cBBBb0d2f0aBBd12fBhBgBfBa2aBBBaB2a2dBhBe1gBBaB1g2fBb1aBgBo0d1B0Ba2BBg2cB2a1bBcBbB0lBc3bBBa3gBBdBgBgB2b",
     "puzzleID": "7427476"
   },
   {
@@ -3728,7 +3728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3585207",
     "width": 25,
     "height": 25,
-    "task": "c2e1e2cBBb2gBdBa1cBeB2a1c2Bd2aBbBd2aBdB2d1e2a4bBaBBcBb2aBdBe2dBc1d1Bc3eBb1aB0BaB1eBBcBaBbBa2d1Bc2a1bBaBa2dBhBbBd1BbBBd2gBaBcBd2dBfBBdBBd2BbBb1fBb3bBa1aBdBaBaBBdBa2bBeBb3aBd21aBaBd2aBa3b1bBfBb2bBBdB2d12fBdBd1cBaBg1dBBbBBdBb1hBd3aBaBb1a1cB2d1a2bBaBcB1eBBaBBBaBb2e1c11d1cBdBe2dBa1bBcB2a3bBa3eBdB2d2a3d2b1aBd1Bc2aBBeBc1aBdBgBbBBcBe1e2c",
+    "task": "iBaBaBb1d2aBg2bBBBa0hB1aB10bBc1cBBBgBjBeBa01BBdBBa0Bi1iBBbBaB3eBh3j3b0bBgB3jBbBg2e2bBaBcBc2bBdBb1i1c13g1lBfBBhBiBdBaBBeBBd1aBe2aBd1Be2BaBd2iBhBBf1l2g1BcBiBbBd0b0cBc1aBb1e4gBbBjBBgBb1b3j1h0eB2aBbB0iBi2BaBBdBBB0aBe0j0g10BcBc2bB00aBBhBaB11b3g1a3dBb0aBaBi",
     "puzzleID": "3585207"
   },
   {
@@ -3738,7 +3738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #8742937",
     "width": 25,
     "height": 25,
-    "task": "aBd1eBdBc0aBc1B1fBa2c1cBbBbBb0d1BdBB1c3dBe2aBe2cBaBaB1c1aBBaBBdBc2BcBBBa2bBBd2a1eBh2d2c2aBdB1cBd2eBd3BBbBaBbBBdB1cBaBfBBcBeBdBf2d1e11cB2Bc1bBb2eBBa1bBc3aBdBcBa2Bd2bBc3bBdBBaBcBdBaBcBb2aB3e2b1b0c2B0cBBeBd0fBd1eBcB1f1aBcB1dBBb1aBbBB1d1e2d2c11d2a2cBdBhBeBa3dBBbBaBB1cB1cBdBBaB1aBcBBaBa2cBe1a3e2dBcBBBd1BdBbBbBbBcBc2aBfBBBc1a1cBdBe3d2a",
+    "task": "j2hBcBaBaBa1aBbBg1d00bBe1BbBa21dBbBbBBe1BaBBh0e11cB0g0a1BBaBkBhB00aBa0cBa1bBBcBbBBbBaBB1eBBa21cBi0BBc1eBb1b2d1lBhBb1fBjBc1a0b2cBhB2fBf2eBa2g1a1eBfBf1BhBcBb3a0cBj2f3b0hBlBd3bBbBeBcBB0iBc12a10e1BBaBbBBb2cBBb1aBcBaBa0BBhBkBaBB0a0g01c01e0hBBaBBeBBb2bBd21aBbBBeBbBBdBg1b0a1a1a2a0c1h1j",
     "puzzleID": "8742937"
   },
   {
@@ -3748,7 +3748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4900668",
     "width": 25,
     "height": 25,
-    "task": "dBd0Bc2aBaBb0fBBa1dBc2fBaBfBdBdBeB0c2B1d2b2c3dBd21aB2aBBBaBaBaBaBb1Ba2aBc1eBBBbBb2aBa2bBbBeBd2dBbBf0aBb3f1bBbBBb1cBd3b1dBb1b2aBa1cBBBBeBaBbBBBa1aBcBdBBaBaBBb3bBgB2cBf2dBaBd1c1eBc3dBa3dBf2cBBgBb2bBBa1a1BdBcBaBa1BBbBa1e11BBcBa1aBbBbBdBbBd1c0bBBbBb1f1bBaBfBbBd0dBeBbBb2a2aBb1b2B2e2cBaBaB1bBaBaBaBaBBBa1BaB1d2dBc2b1dBBBcB2eBdBdBf3aBf4cBdBa22fBbBa3aBcB1dBd",
+    "task": "hBgBbBB1f12g1B2aB0bBc1gBcBBdBBBBd1f13bBfBfBBgBBBgBcBbBgB1d1b1fBcBgBbBb1Bc0eBa1e2aBf1BBcBaBhBg2a1d4dBfBd3cBbBbBgB3b1b1BaBc1g0B1BaBBd1d1BeBaBcBaBeB2dBdBBaBB11g0cBa0Bb2bB1g1bBb0c2dBfBdBdBaBg1hBa0c1BBf2aBe1aBe1c10bBbBg2cBf2bBd2BgBb1c2gBB0g2BfBfBbBBfBd1BBBdB1c0gBcBbBBaB20g1BfBB0bBgBh",
     "puzzleID": "4900668"
   },
   {
@@ -3758,7 +3758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #1058399",
     "width": 25,
     "height": 25,
-    "task": "BaBdBb2eBd2BfB2eBd0c2a2e1BeBeBBaBbBbB2aBbBd3a3cBBdB1d1dBaBBaBBaBdBg2a2bBb4b3b3c3c2cBB1cBaBbBb3BBb1eBd2eBeBbBa1BdBdBa2c1b1Ba1c2dBcBBb2d1f1Bd3aBBdBcBgBB2cB0aBdBBcBa2aBaBBdBdBBa2aBa1cB2dBaB1cBBBg1cBd2Ba2dBBfBd2bB1c2dBc1aBBb2cBaBdBd11aBbBeBeBd1eBbBB2bBbBaBcBBBc3c2cBb2b1b2bBaBgBdBaBBaBBaBdBd2Bd2BcBaBd2b1a10bBbBaBBe4eBBeBa0cBd4eB1f1BdBeBbBdBa1",
+    "task": "gBBeBbBBcBc1e0b0d3b1b1Ba1gBaBBa3aBh1i2cBa1d10h3gBiBc1c2aBe2g1BcB1cBh0BBBd0a1BBhBg1hBd2g0aB1mBiBb3d11Bc3aBB1BB0cBa2cBhBB0aBcBBg0c1cBBbBbBBcBcBgB0cBa1BBhBcBaBcBBBBBBa3cBBBd2b1iBmB0a2gBdBh1g1h1BBa3d0111h1c1BcBBgBe1aBc2cBiBg3h00d1a1cBi1hBa1a0BaBgBaB1bBb3dBb2e0c1c0BbBe2Bg",
     "puzzleID": "1058399"
   },
   {
@@ -3768,7 +3768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1619829",
     "width": 30,
     "height": 30,
-    "task": "fBd2bBd1c2Bb2aBBd2dBBe1a1Bc2k2c2d1fBaBaBbBd1BcBfBd2BBBBb11b1BBBbBa4dBBaBdBaBBc3b0cBBdBBaBdBBBcBc3e2cBBd3a0d2dBeBBdBb1e1e2BaBdBa2bBBaBcBBdBe3a1aB1BeBd2c2a2bBaBaBBcBBdBcBfBbBa2bBBaBbBe4dBaBBaBBfBa0d2aBBBaBb1Be2eBfBfBBcBe2dB3aBa2aBaBBb1eBb0dBB2fBB2dBb2eBbBBaBaBaBa1BdBeBc11fBfBe1eBBbBaBB1a1dBa0fB2aBBa2dBeBb3aBBb3aBbBfBcBdBBcBBaBaBb3aBcBd1eBB1aBa1eBdBBcBaB1bBa2dBaB2eBe2b3dB2e0d2d2a1dBBcBeBcBcBBBd2a2Bd2BcBb3c0Ba1dBaBBd2aBbBB1BbBBbBBBB1dBfBc2BdBbBaBaBf2dBc2kBcBBa2eB1d2d12a1bB2cBdBb1d1f",
+    "task": "gBcBg1BfB0cBa2c1BaBgBeB2g1aBaBb0Ba1a1a1a3eBe1aB0g3h2d02gBgBcBaBcBd2eBaBBBgBBeB0B1BfBBeBjBaBgBb0aBd1a1e1a1g11g1g1BhBaBBBBiBdBc2bBfBB1c0bBb2aBe1bBd1fBcBe1a3eB0aBBB2b1b0d0eBBBgBhBaBcBcBBb1BB0bB2d1Bg2a3fBBdBdBdB1fBaBg01d1Bb1B0BbBBcBc1aBhBg001eBd1bBb0BBBa1Be0aBe2c1f0d1bBeBaBbBb1c01BfBb3cBdBiBBBBa0hBBg1gB2gBa0e2a0d2a1b2gBaBjBeB0fBB11BeB1gB1Ba3e2dBc1aBcBgBgBBd1h2gBBaBeBe2a2a2aBaBBb3aBa0g1Be1gBaBBc0aBc1Bf1Bg1c0g",
     "puzzleID": "1619829"
   },
   {
@@ -3778,7 +3778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1338159",
     "width": 30,
     "height": 30,
-    "task": "bBd2cBcBd3a3aBcBe1cBdBbBdBd2a2g2dB2b2BBcBBaB2aBaBc1c4cBcBa1dBdBgBBbB1BaBd1Bc3d2B3a2cBaBbBBeBc2d2aBa3Bd2e2Be1eBa2BdBdBb3d1eBBBdBe1cBBcBBcBb2dBd11c1dBbBbBa1d1g1BbBBd1a2a3cBBd1Ba1Ba1b2aBbBd3d2dBfBbBdBc3cB1c2jBd2e3cB1aBBaBBBeBd1b1a1BBaBeB0b1Bb11e1aBBBa2b0dBeBBBaBBa3BcBeBd1j1cBBcBc1dBb1f1dBdBdBb2aBb1a1BaBBdBBcBa0a1dBBbBBgBd2aBbBbBd3cB1d2d2b2c21c2BcBe2d2BBeBd2bBd1dB1aBeBeBBeBdBBaBa2d2c2eB1bBa2cBa2BBdBcBBdBaBBBbBBgBdBdBa1cBc3c1c2a2a1BaBBc1BBb22d2gBaBd3d2bBdBcBeBc2aBaBdBc2c3d1b",
+    "task": "g1gBa0e0Bc1bBcBbBB2hB1aB0h2eB0b0hBpBbBaBBaBc3cBbBa1a1hBeBaBcBBc0j11b3b1Bf2b1iBBBB1BgBg1b1BBcBi1b0e0e1bBbBd1hBg1aBaBa0b2cBiBBc1Bb1gBaBaBbB1b12d1j1e3bBcBh1gBbBgBgBBa2b1B1d2BcBBgBgBBa0fBaBc4f0bBdBb1f1c4aBfBaBBgBgBBcB0d0BBb0a11gBgBbBgBhBc3bBe0jBd11bBBb2aBa3g1b00cBBiBcBb1aBa1aBgBh1d0b1bBe1eBb2i1cB00b1gBgB0BB1Bi0b1f2BbBbBBjBc11cBaBeBh0aBa1bBc1c1a0Ba1b1pBhBbBBeBh11a1BhBB0b1c1b2cBBe0aBg1g",
     "puzzleID": "1338159"
   },
   {
@@ -3788,7 +3788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1056489",
     "width": 30,
     "height": 30,
-    "task": "Bb12bBeBBaBc1BcBb2dBcBb1fBa1fBfB2bBd1b2aBBeBBd1dBa2d1dBBd2cBaBBBBaBcBBaBaBc1d1b2a2aBdBa3a2eBBBc2bBdBeBdBBBd2d2aBb3a2d3Ba2dBaBbBb3aBBaBb3f2BaBc2f3dBd2b1BbBdBBBBc3eBBBbBBBdBd3d12cBBb2dBeBBb3bBBdBd2Bd1b2e2BdBB1e2cBBeBBaBB2fBaBBbBBa1bBc2dBbBdBdBe2aBB2B1Ba3eBdBd1bBd2cBbBaBBbB2a2fBBBaBBeBBc3e2BBdB2e1bBdB3dBdB2bBbBBeBdBbBBc3BdBdBdBBBbBBBe4c1BB2dBb13bBdBd4fBcBaBBf3bBaBBa3b1bBaBd1aB2dBaBb3aBdBdBBBdBe3dBbBcBB1e2a3aBdBaBaBb2dBc2a2aBBcBaBBBBaBc1dBBd2dBa2dBdBBeBBa3bBdBbBBf3f4aBf1b2cBdBbBcBBcBaB1eBbB1b1",
+    "task": "hB1eBgBa21f11iBa3aBBdBaBa1i2f3BBaBd2eB1BBg0aBbBB2fBk1BdBBbBb1e1b1gBBaBbBcBb1BeBaBe1a1a1c2Bg1eBBBa2hBcBgBd0BBaBBa1BBbBaBaBf2b2cBh1g3fBd00iBeBgBBe11b1c1BBc1b2aBfBBd0b0BBaBiB0c1aBaBgBbBhBBaBgBk1cBaBh1bBb1bBh1a2c1kBg3a2Bh0b0g0a0aBcBBiBaBBBbBdBBfBa1b2c0B1c3bBBeB1g1eBi02dBfBg3hBc0bBfBaBa2bBBBaB1aBBBd0gBcBh2aBBBeBgBBcBa0aBeBaBeBBb3cBb3aBBgBb4e1bBbB1dBBk3fBBBb2a1gBBB2eBd2aBBBfBi0aBa3dBBa1a2iB2fBBaBgBeB1h",
     "puzzleID": "1056489"
   },
   {
@@ -3798,7 +3798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9774818",
     "width": 30,
     "height": 30,
-    "task": "dBb2eBe2cBaBb1aB1BcBd1e1BBc1bBg2eBd2cBBaBa3bBa2dBf1aBBBBaBbBf2d2BBcBe1d2BdBg2bB1d2cBd3cBcB2BbB1e2d1eBaBjBbBBcBe2BaBBBc2dBdBBBbBaBbBaBa2c1Bd2Bd3eBb3dBdBb1e1BdBBBBdBBc3g2BcBaBe1Ba2bBbB2BBaBcBB3bBaBa3cBeBBbBaBaBa2f2dBb2aBdBc2bBcBb2dBBdBc2BfB2cBdBBdBbBcBb1c2d1aBbBd4f1aBaBaBbBBeBc2aBaBb2B1c3aBBBBbBb1aBBeBaBcBBg3c1BdBB1Bd2Be2bBdBd2b1eBdBBdBBcBa2aBbBaBb3BBd2d3cB2BaB3eBc2Bb1jBaBeBdBeBBb2BBcBc3d1c2dBBb0g2dBBdBe2cBBBdBfBbBaBBB2aBf1d2aBb1a2aBBc2dBeBgBbBcBB1eBdBc1B0aBb2aBc2eBe2b2d",
+    "task": "g1g2aBbBb3dBh1jB1BBcB0bBc21b01cBaBB1b0BcBbBBBcBgBfBBh1e2b1b2BgBaBqBj1gBBe1B0c1c0eBh1fBiBbBBBi1f2aB1b0dBBBBa1dBBi0dBcBa2bB1b111bBaBa0d2b0a1e1BBa0d2eBBe1a2eBmBeBdBa0e1BBBcBB0c1B2i1gBj2g2hBBBBh3gBjBg1iBBBc0BBc0B1BeBa3dBeBmBeBaBe2BeBdBaBB1e0aBb0d2a1aBb2B0b2BbBaBc1d1iBBd2aBBBBdBbBBaBfBiBBBb0i2f0hBe0c1cBB1e0Bg3j4qBaBgBBb0bBeBhBBf3g2cBBBb3cB1bBBBa3cBBb2BcBb11c0B0BjBhBd1bBb1a1gBg",
     "puzzleID": "9774818"
   },
   {
@@ -3808,7 +3808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9493148",
     "width": 30,
     "height": 30,
-    "task": "Bb3f2dBc1aBBB1dBdBBf1eBeBcBeBeBe2b3dBBcBcBb2a2d2a2d2eB3bB2BaBbBa3a2bBb2aB1cBeBdBfBeBbB2dBaBa3Bc2aBdBdBd2dBBdBaBcBBdBd1BaBcBc1f2e2a2cBBBdBBdBbBbBbBB2bBB1cBB3cBb1BbBeB2bBdBb1bBbBcB3e2Bd21dBBaBa2eBcBBeB1aBc2BdBbB1B1bBb1dBeBfB1BaBd1dBaBdBaBc1f1cBaBd1a2dBd1aB20f1eBdBbBbB1BBbBdBBcBaBBe2BcBeBa2aBBdBBd1Be1BcBb2bBb3d2bBBeBbB2b1c1BBcB1BbB1Bb1b2bBdBBdBBBc2aBeBf3cBc2aBBd1dB2cBaBdB1d2dBd2dBa3cBBaBaBd21b2eBfBdBe1cBBaBbBb2aBaBbBa2BBb11eBd3aBdBa1b1c1cBBd2b3eBeBe2cBeBe2fBBd1dBBBBa1cBd1f2b1",
+    "task": "gBbBBf1c2cB1aBa1i1Bf0d1Be2e10cBb2BcBbBaB1b1d0bBd2eBd0aBBf0dBBcBa2b0hBjBBBaBaBh1f1g0b3eBBiBc01B0bBBbB1gBf1c1dBaBcBeBBa10b3iBb2g0c3c3e2b0aBg1BhBkBbBe0BbBaBaBp1c11dBBBB2d1iBd0eBBBBbBeBiBeBaBBa1aBa10b1Ba1a1aB0a1e1i1eBbBBB0eBdBi1dBBBB0dBBc3pBaBa1bBBe3bBk2hBBgBa1b2e3cBc1gBbBiBbB3aBBe2cBa3dBcBfBgBBbBBb1BBBc1i11e1bBg1f1hBa0aBBBjBhBb0aBcBBd1f10aBdBe1dBbBdBb00aBbBcBBbBcBBe1eBBd3fBBi1a2aBBc2cBf12b1g",
     "puzzleID": "9493148"
   },
   {
@@ -3818,7 +3818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9211478",
     "width": 30,
     "height": 30,
-    "task": "dBb1b2d2bBeBc3a2d2dBeBe12aBhBdBeBc2BcBaBcBB1cBdBd2d2eBeB2c1a1aBBcB2dBeBBdBbBBBcBBeBaBBb3dBd2e2b2bBe1b3eBdBcBBb1bBaBfBcBb1aBb3aBfBdBe3a3a1BeB2bBaBa2c1aBcBc3d1BdBbBBa2aBcBbBaBb1d1aBBBfBfBcBdBeBa1f2dBc3eBc3cBB1c2c2b1BcBaBbBaBe1cBa2BbBfBbB2a2cBe2a1b2aBcB1bBcBcB1BcBcBe2cBdBf2aBeBd2c1f1fBB3aBdBbBaBb2c1aBaBBb2dBBdBc1c1aBcBa2aBbBBe11a3aBe1dBf2a3bBaBbBc1f2aBb1bBBcBd2eBb1eBbBbBeBdBdBbBBa1eBBcB1Bb2dB1eBdB2cBBaBa1c20e3e2dBd2dBcBB1cBa3c21c2eBd1h3aB1eBe1dBd2aBcBeBb3dBb2bBd",
+    "task": "iBaB0a0eBc11d11e2aBgBhBkB2e1a3g2Bb1hBaBBc1bBaBBBcBB1BBBBc3aBc1b0d2aBaBaBaBaBaBB1BBeBf1c2BBb1BfBi0c1cB2bBa1bBaBg1BBeBgBc2bBa1eBBgBd2iBBf2iBBi0a0g1bB1aBb1e0gB0c2b1aBsBe1aBgBa1b2BBB1a1BaBB0g10e11BgBBb1BhBbBdBBd2b1hBBb0BgBBBeBBgBBBa01a1100Bb1aBg1a0eBs0aBbBc0Bg1e0bBaBBb3gBaBiBBi2f2Bi2d1g0BeBaBbBcBg2e000g2a1b0aBb1BcBcBi1fB1bBBBcBf1eBBB11aBaBaBaBaBa3dBb1c1a1c2BBB1BBc2BBaBbBc0BaBhBbB1gBa0eBBk2hBgBa3e1Bd1BcBe1aB2aBi",
     "puzzleID": "9211478"
   },
   {
@@ -3828,7 +3828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #8929808",
     "width": 30,
     "height": 30,
-    "task": "d2bBaBeBeBeBa2dBdBd2d21d2bBb0bBc3Bb2d1d2bB2gBaB3aBd3eBdBd2cBaBcBBaBbBaBbBBdBdBcBf2aBc13bBBdBcBa2cBb2d2aBaBf3dBdB1bBcBeBc1d3aBcBBdB2aBd1dBaBa1b1dBc2eBaBBbBb11cBdBBdBB0dBdBaBBbBbBBBcBBdBBaBb22bBe0d3a2dBaBcBdBcBaBdBBd1aBfBdBb1Bc3dBb1dB2eBaBbB1bBa2eBBdBbBd0cBBb2dBf2a2dB2d1aBc2d3cBaBd2a2dBeBb11b4aB1dBBcB11bBbBBaBdBdBB2dBBdBcB2bBbBBaBe2c0dBbBa1aBd2dBaB2dB2cBa2d2cBe1cBb1BdBdBf1aBa2dBbBcBa1c1dB1bBBcBa1fBcBdBdB3b1a0bBaBBcBa1c2dBd3eBd3a1BaBgB1bBd2d2bB2cBb2b3bBdB1dBdBdBd2aBe1e1eBa1bBd",
+    "task": "d2e1BgBeB1BBd21fB2aBBd0a2dBiBi2b1q3gBiBBeBBeBh1gBb1cBhBd1BBBaBBd2B0c0B1g1e1aBd2e1Bc2fBgBBk1bBdBBBg3fBBa1e1b2cBBgBdBg0aBe12g1dBd0iBf1bBf1cBb31e0c1c0gB0fBBBdBaBaBe2a3bBBBbBg0b1gBbBgBb0gBb2BBbBa1e0aBa0dBBBfB0g2c0cBeBBbBcBf2b1f3i1d1dBgBBe2aBgBd1g1BcBb3e0aBBfBgB1Bd3b2kBBgBf1cB0eBd2a0e2g2BBc3B1dB0aBBB1dBhBc1bBgBhBeB1eBBi1g2q1bBiBi3d1a0d10aBBf1BdBBBBeBg11e2d",
     "puzzleID": "8929808"
   },
   {
@@ -3838,7 +3838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #8648138",
     "width": 30,
     "height": 30,
-    "task": "d1dBdBdBBcBBbBBb3fBa1c2a3d1bBBa0gBa4dBcB2Bb2dBeBe3bBdBc2a2cBbBBbBBc1fBBe1dBaBf2fBdB1cBd2b2aBeBBc1eBBc1g1eBb3aBBf3aBB2a2c1BaBBaBb1bBBBe1aBc1cBBBb1BfBaBeBfBd1aBeB2Bc1BaBdBeBdBaBa1eBe3bBB2a2a2eBdBcBaBBc11gBfB0d2dBd2dB2d3bBbBa1c3BBBc1bBcBBBBcBa2bBbBd1Bd3dBd2dBBfBg3BcB2aBcBd4eBa0aBBBbBeBeBa3aBd3e1d2aBBcB11eBa2d1f2e1a2fBBb1BBcBcBa1eBBBb2b1aBBaB1cBa2B1a1fBBaBbBeBg2cBBe2cB1eBaBb1d2c2Bd3f1fBaBdBeB1f1cB1b1Bb1cBaBcBd2bBeBe2dBb2BBcBdBa1gBa2BbBdBa2cBaBf2bBBbB1cBBd2d1d2d",
+    "task": "BBiBBh3bBe1BBe3eBg4e0c1c2b3aBbB2dBdBb3fB0dBB1Bb2dBl1d1BBc2dBBd1Bf0Bg0gBbBBBc1B1cBb1cBbB1jBiBBBgBg13j0eBg1fBaBaBc1aB00h2eBdB1g1h2sBb1bBgBa1k1BeBf3Ba1Bh01BbBg0f1bBBa2h1BBb1f2n1fBb0BBh2a11b1f0g0bBBBh0Ba1Bf3eB0k2aBg2bBb1s2h1gBBdBeBhB01a2cBa1aBf2gBeBj1Bg1g1BBi0jBBbBc0bBcB01cBB2bBgBgB2f20dBBd0cBB1dBlBd1b0BBBdBBf0bBd2dB1bBaBb1c2c1e0g1e1eBBBeBbBhB2iBB",
     "puzzleID": "8648138"
   },
   {
@@ -3848,7 +3848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #8366468",
     "width": 30,
     "height": 30,
-    "task": "Bc3aBa1dB1eBc1Bi3dBd1cBBBcB1gBe1cBb3d1dB2aBa2d2bBd1e0d2fBdBBa2B1d2cBdBdBBb3aBcBdBeBdBa1B1b4b1fBBBBfB1Ba2dBaBdBBbBcBa2bBaBgBaBbBBc3a4cBdBi1cBcBaBdBa3b2g1bBBd1Ba2bBdBb3aBb2BaBfBaBc2cBc2a2a1aBbBb1aB1b2BdBBcBaBcBc2c1aBeBB1b2f2b2Bb3aBfBfBB2cBd1cBBBfBf2a3bB1b1fBb2BBeBa2cBcBcBa2cB2d0BbBBa2bBb3a1a3a1c2cBc1aBf2a3Bb2aBbBdBb2aBBdBBb3gBbBa1dBaBcBcBiBd2c3a3c3BbBaBg2a2b3aBcBbBBdBaBdBaBBBfBBBBfBb4bB1Ba2dBeBd2cBaBbBBd3d2c2dBBBa2BdBfBd3eBd1b3d3aBa1Bd3d1bBcBeBg0Bc3B2cBdBdBiBBcBeB2dBaBa2cB",
+    "task": "jBg1gBdBBBa2b2c1g01f1b1c1aBa1bBBb1dBeBk00fBa2Bd2b2Ba0e0fBeBc2aBj0BBc3BgBcBgB1B1Ba0e2a2g1cBa1cBd0bBgBBfBa1cBeB1h1iBdBb1d1b1h1c3a0dBBBBBd0BBa2BBcBgBgBdBBBBBBb2b2c1a1h2gBeBf1dBbBh22jBBb2c0cBfBB0h1B1fBc2cBbBBjB1hBb1dBfBe1gBh0aBc1bBbBBBB0Bd3gBgBc1BBaBB1dBBBB0d0a2c1hBbBd0b1dBi1hBBeBc1aBf0Bg1bBdBcBa1cBg3a2eBaB1B1Bg2cBgBBcBB1jBaBcBe1f1e1aBBbBdB0aBfBBk2e3d1b11b1aBaBcBb2fB2g1c0bBa10BdBg0gBj",
     "puzzleID": "8366468"
   },
   {
@@ -3858,7 +3858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #8084798",
     "width": 30,
     "height": 30,
-    "task": "1cBd3cBBaBd2BdBBeBBfBaBdBd1d3d1c02d12bBBBbBBbBc3bBf1Bd1fB3gBbBBBBBbBbBeBcBbBd2aBb2dBaBdBb1b3aBBaBaBd1d11a2cBBeBfBd1b3cBB2cBBdBaB1b2aBdBc1BaBBdBbBd1d1BdBcBdBbBgBaBBcBBdBBc2a3d21d1d1dBBa1bBBdBf2B1eB1dBfBeB1f2eBcBBb2aBcBa1eBBeBBb3aBc0a1bBBbBa3cBa1bBBe1Be2a0cBaBbBBc2e1f21e1fBdBBe2BBfBdB2bBaBBdBdBd22dBa2cBBd2BcBBaBgBbBdBcBd2BdBdBb2d1Ba1BcBd3aBb2Ba2dBBcB2Bc2bBd1f3eBBcBa2BdBdBa1a1BaBb1b1dBaBdBb1aBd2b2cBeBbBb21BBBbBgBBf2dBBfBb3cBbBBb1BBb2Bd21cBdBd1d1dBa1fBBeBBd2BdBaB1c1d2cB",
+    "task": "g2gBaBBg1aBe1b1h22gBb2jBhBiBb0fBb0a1f100a1fBgBcBhBb2e0fBd2b0d0bBaBBBBaBBBdBBeBbBa2BBh3a1a1Bb2BBBBgB0gBaBcBcBaBBBcBBcBd3b1c0aBdBc2BBjBdBbBc0d0BBf3BaBaBhBi0gBcBgBgBBcBe3f22e2cBB0c1c1Bj1b0BbBfBnBf2b2BbBjBBc1c1BBc1e1Bf3e1cB0gBg1c1gBi0h0a1aBBf1BBd0cBbBdBj0B0cBdBa3c3b2dBcBBc2BBa1c2c3a3gB1g2BBBBbB1aBaBhBBBa1bBeB0d1BBa10BBa3b1d1bBdBfBe3bBh0cBgBfBa11Bf0aBb1f2bBiBh1j2b1g1BhBbBeBa0gBBaBg2g",
     "puzzleID": "8084798"
   },
   {
@@ -3868,7 +3868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #7803128",
     "width": 30,
     "height": 30,
-    "task": "1dBBa2d2Bb1e1BBBf1eBbBdBbB1cBa2fBbBBBdBBc2dBa2gBa1Bc3fBa3eBd3bBdBBaBaBa2bBaBBdBaBBa3b2d1cBd2cBcB3dBBdBc1f2cB2a1a3a1bBb3a2dBBaBBbBdBi1a3aBBcBc3aBd2dBdBd2d2bBbB2c2Ba1aBBa2dBa3bBdBBdBc2dBd2bBaBcBeBBb1cBBb1aBd2aBe2a1dBd0bB2aBf1BdB2c1dBe2d2fBaBc1dBcBaBfBdBeBd2cBBdBBf2aBBbBdBd2a3e1a0dBaBbBBc1bBBeBcBaBb3dBd1c1dBBdBb2aBdBa1BaBaBBc11bBb2dBd3d1dBdBaBcBcB1aBaBiBd2b22aBBdBaBb2bBaBa3a2Bc2fBc2dBBd3BcBcBdBcBd2bBaB2aBdBBaBbBa2a2aBBdBb4dBe2aBf2cBBaBgBa1d2cB2dBBBbBf3aBc1BbBd3bBe1fBBB1eBb1Bd2aBBdB",
+    "task": "a2d2cBiBd2cBeBdBe3cBa1cBBBb31cB0bBh2gBBBj0hBdBaBBBBh2hBBg0aBBb1bBBg1cBb1BBeBe1gBdBb0gBBcBbBc2bBBa2b1g2hBaBbBaBeBaBcBaBa0B0Bf3bBb1bBbBdBa2gBc30h1c1aBkBbBBd0bBcBdB0bBbBBBBbB2gBa1eB1B0B1BaBfBi0hBaBgB1f3n3fB0gBaBh0i1fBaBBB001BeBa2gBBbBBBBbBbBBdBc0bBdBBbBkBa1cBh13cBg2aBd1b0b2bBb3f0BBBaBaBc1aBe1aBbBaBhBgBbBaB0b1c0bBc21gBb1d2g1eBe11BbBc2g10b0bBBaBgBBhBhBB11aBd0hBjBBBgBh0bBBc11bB00c1a2c3eBd3eBc1dBiBc2d1a",
     "puzzleID": "7803128"
   },
   {
@@ -3878,7 +3878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #7521458",
     "width": 30,
     "height": 30,
-    "task": "a1d3dBBBaB1dBbBb0fBdBc2aBb1d4dBe1cBbBBd1bBBBcBBfBd2bBf2bBfBBdB1Bc2b2a3dBc1b21a4a2BdBBbBdBdBBcBc3bBBd3cBBd3eB0fBfB2d2aBeBeBd3BeBb3aBbBaBk4dBf2dBB0fBBBBcBa1d1aBBcBa21bBBaBbBeBcBbBdBdBbBb4d1BaBbBd12aBcBc1e1BdB1bBd2dBgBBd1BaBd1eB1Ba2Ba2BBe0d1aB2dB2gBd2d2bBBdBBeBcBcBaB1d2bBaBBdBb2b1dBdBbBc2eBbBaBBb3BaBcB1a3dBaBcB1BBfB1BdBfBd3kBaBbBaBb2eB2d2eBe2a1dB0fBf2Be1dB1cBd1Bb3cBc11dBd2bBBd3BaBaB2bBcBdBaBbBc1BBd2Bf1bBfBbBdBfBBcBB1bBdB3bBc2e0d4d2b2aBcBdBfBb3bBdBBa1BBd2dBa",
+    "task": "Bj1cB1f1fBg2gBf1b0gBdBgBfBbBb00bBe1gB1a0bBBbBaBg2e1BBgBb0B1a1cB1f00a1cBkBcBgBbBcBBBc0dBc0h1bBa3gBhBb1Bf1g1f1dBc1a0g0h3BBc0B2eBaBcBg1cBgBcBaBcBB2aBm3f11fBaBc1f2bBj1BbBa3cBbB2dBeBBaBf3a3b0aBf0aB2eBd1BbBcBaBbB1jBb2fBcBaBf1Bf3mBa2BBcBaBcBgBc1gBc0aBeBBBcBB3h1g2aBc3dBfBgBf1BbBh3g0a1b3h2cBdBcBBBcBb3gBcBk1c0aB1f11cBaBB3bBg01BeBgBa3bBBbBaBBg0eBb2Bb2b1fBg0dBgBbBf2g2gBf1fBBc1jB",
     "puzzleID": "7521458"
   },
   {
@@ -3888,7 +3888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #7239788",
     "width": 30,
     "height": 30,
-    "task": "f1eBbBfBdBg1fBfBa2eBaBa2b2dBc3bBBd2a2c2BdBBdBd1bB2aBa2aBe2aBc21bBaBBeBBd0gBaBb1d0BdBd2aBa1Ba2fBbBb12c1f1eBBdBdBdBa2bBb12b4bBeB1aBdBBc1aBBf2a3aBBaBBa3cBBcBaBfB1dBd3eBaBf2gBaBBBBBdBa2dBBcBBcBbB2eBB1dBfBb1bB1e1b3dBBBBbBa2eBdBdBcBe2bB1B2bBBBBb2eBcBdBdBeBaBbBBB1d2b2eBBb1b3fBdBBBe2Bb3cB3cBBdBa2d2BBBBa2gBf2aBe2dBdBBf1aBcBBcBaBBaBBaBaBf21aBcBBdBa11eBb3bBBbBb3aBd2dBdB2eBf2c3BbBbBf2aB2a2a1dBdBBdBb1aBg1dB1eB2aBb11cBaBeBa2a2aBBbBd2dBBdBBc2a2dB1b3c2d3b2a2aBe3aBfBf2gBdBfBb2eBf",
+    "task": "1iBc0d3g1bBiBdBb3hBBBa2fB2B2gBa1e1aBb2gBb0aBdBg2aBb2hBaBiB1dBf0dBg2bBfBBa11d1aBbBbBeBBb22eBaBgB0BBh3fBa1hBaBb2bBaBl11aB1fBBb1a0eBb0B2dBg2Bh2BBhBBbB1b2c1dBe2aBB0b1b0g0dBaB2cBfBb0hBeB0b2a3eBa1BBBBgBa3h2aBg2B1BBaBe3aBbBBeBh1bBfBcBBa1d1gBb1b00Ba1e0dBcBbB2b0BhBB2hBBg1d0B1bBeBaBbBBf0BaBBlBaBb2bBa1hBa2fBhBBBBgBa2eB1b20eBb3b0aBd2BaBBfBbBgBd1fBdBBiBaBh1bBa2g2d2a3b1g1b2a2eBa1gBBB1f2a1BBhBb0d1iBbBg2dBc1iB",
     "puzzleID": "7239788"
   },
   {
@@ -3898,7 +3898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #6958118",
     "width": 30,
     "height": 30,
-    "task": "cBBd1aBfBdBd2aBb3bBe2BBbB1B1dBf2eBb1c2BbBeBa2aBdBBeB1c2dB2aBaBBaB1aBbBaBb4aBBBcBb2a1d2c1bBc3cBd3cBBdBb2a2a2cBdBbBaBe3bBfBBa1cBbBdBb2dBe1BBdBa4dBeBBd1aBaBbBbBdBeBdBcBdBfBbBBa2aBdBaB1BcBdB11cB2aBb2a2b2dBd2a2Be1dBfBaBb3bBaBaB0aBBc1bBa2aBBa2eBa2cBfBBb1d2jBdBb1BfBcBaBe2a22aBaBbBcBBa0BaBa1b3bBaBfBd1eBBa1d2dBbBaBb1aBBc21BdBcBBBaBd3a2aBBb1fBdBc3dBeBdBb2b2aBaBdBBe1d2aBdBBBeBd0bBdBbBcBa2Bf1b2eBa2bBd1cBa2a3bBdB2cBd1cBcBbBcBdBa2b1cBBBa3bBaBbBaB1aBBa1a21dBc1BeBBd2aBa1eBbBBc2bBe2fBd1BB3bBBBe2bBbBaBd1dBfBaBdB1c",
+    "task": "gBgBb2BBhBBc2bBb1Bc1dB1gBb0BBbB2eB1g2b1a3e2b1g1aBBBdBcBb1bBg2iBB1i1bBhBBf1eBg01b2d12dBaBb1B1dBcBgBBd1c0BaBeBc1d2c3cBc0j12bBcBc3BBBgBBBf2aBBiB1a2lBa1eBcBBd2h2Bf1b0dB1Bk1e2gBBBBd3eBe2BiBgB2gBi01e1e2dBBBBg1eBkB10dBb1f11hBd1Bc0e1aBl0aBBi1Ba3fB11g1B0BcBcBbBBj1cBcBcBdBcBeBaBBc1d1Bg0c2dB2Bb0aBd2Bd2bB2gBeBf21hBb0iB1BiBgBb0b2cBdB02aBg0bBeBa2bBgBBeBBbB0BbBg0BdBc03bBbBc01hB1Bb0g1g",
     "puzzleID": "6958118"
   },
   {
@@ -3908,7 +3908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #6676448",
     "width": 30,
     "height": 30,
-    "task": "e1Bd2d2aBaBaBe1d2dBeBBa2b3dBhBeBBfBc1bBaBbBd3aBbBaBdBfBa1BdBbBaBa4aBaBB3b2BaBBBBd3a2cB1eBaBaBcBcBcBa2BcBbBaBb2d1aB2eBdB1Bc1BdBeBfBfBeBf2dBc3bBdBeBdBc2BdBa2aBcBc2BBb3bBBdBaB3cBaB1Bb2bBBa4a2BcBbBaBaBg2bBaBd2b2bBb3Ba1c1d3bBdBdBcBdBdBBbBdBdBd4d1BfBBd2d1dBdBbB3dBdBc2dBdBbBd2c2aBBb3b3bBdBaBb2gBaBa1b1cBBa4aBBb3b2BBa3cBBaBdBBbBbBBBcBcBaBa3dB0c1d1eBdBb4cBdBfBeBfBfBe2dB0cB11dBeBBaBd3bBaBbBcB1a1c1cBc1a1aBeBBcBa2dBBBBa2BbBB2aBa1aBa1bBdBBaBfBdBa1bBa2d2bBaBbBcBfBBeBh3d1b3aB1e3d3dBeBaBaBaBd1dBBe",
+    "task": "fB1fBBBBBiBf2g11bBb3BBfBa1b2h3eBb1Bd3BbBg0gBBg3d0Bb2dBg1BBBj1bB1bBiBaBoBBcBBdBBbBa0d1b1dBa3g3BBa3eBBB0a1d1BaBe4bBBbBb1jBfBBf1bBjBc1Bc2d1bBa1b0e1b2cBdBhBb1a2B1hBBeB1gBeBa2bBaBBa1BBbB2gBhBiBg0hBgBiBh0g0BbBB2a0BaBb3a1eBgBBeBBh1B2aBbBh0d1c0bBeBb2aBb3dBc0Bc2jBbBfBBf2jBb2bBBb3eBaBBdBaBBB2eBaBBBg3aBdBb2d0aBbB0d1BcBBo0aBi3bB1b0jBBBBgBdBbBBd1gBBg3gBb1Bd22bBeBh3bBaBfBBBb2b1Bg2fBi2BBB1f1Bf",
     "puzzleID": "6676448"
   },
   {
@@ -3918,7 +3918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #6394778",
     "width": 30,
     "height": 30,
-    "task": "dBa3eBBcBa2c1Bd1e3dBd3d2cB2cBa2dB1bB2d3dBdBBaBBeBfBcBdBd1d2B1aBBBBdBdBd2aBd2d1aBa3dBaBBdBd2aBdBbBbB3dBaB2a2bBf2dBe3bBBdBf1Bf0BaBdBeBcBaBfBd11cBBb1bBbBb2Ba0Bd2eBe1d2aBd1b2aBd1Bb2a2bBBaBcBeBBfBdBe0e1gBa2BaBb2aBbBdB2a2bBcBBcB2b2d1bBeBaBb1a1eBbBdBb1Bc1Bc0bBa2BdBbBa3bBaBBa2g1e2eBd1fBBe1cBaBBb1a1bB2d3aBb2dBa2dBeBeBd2Ba12bBbBbBb1BcB0dBf1aBcBeBd1aBBfBBfBdB1b3eBd2fBb1aB3aBd2BbBb3dBa1dBdBBa2d2aBaBd1d2a2d2dBdBBBBaBBBdBd1d1cBfBeB1a11dBdBd22bBBd1aBc11c2d2d2d3eBdBBc2aBcBBeBaBd",
+    "task": "gBgBj2c1d1aB2dBa010d0aB2dB0hBfBBc1aBeBBgBaBg0B0gB1cBb3BBB11a0gBb1gBBeBbBhBa1a0dB2gBf2aBa0a1cBdBfBe2j1Bg3B1aBjBpBgB2cBd0b2fB0f01BbBa2mBaBhBbBgBb1cBBBb0b1B1BBb2a3BgBa2aBh1aBfBe1aBBBeBg1cBaBB11cBbBcB0B2aBcBgBeB2Ba4eBfBaBhBaBaBgBBa0bBBBB1bBbBB2cBbBg2bBhBaBmBa0bBB0f21fBb3dBcBBgBpBj2a2BBg1Bj2eBf1dBc3aBa2aBfBgB1dBaBaBh1bBe0Bg0bBgBaB1BBB1b1cB2g1BBg1aBg0BeBaBc1Bf3hBBd0Ba2dB2BaBdBBa0dBcBj2g1g",
     "puzzleID": "6394778"
   },
   {
@@ -3928,7 +3928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #6113108",
     "width": 30,
     "height": 30,
-    "task": "dBcBdBdBBc2dBeBdBa2cB21cBBc3d2BaBa2dBe1d2BB2aBf1f2d3c1eBfBBb2aBBa2dBdBb1bB2cBaBb4aBdBaBBbBaBd2aB2a2bBbBbBa1bBBBc1eBaBa1dBBcBBb1fBb2aBa2c2d3d10BeBb2eBcBBcBa2f0cBBhBeBe1dBBe1eBd1b1a2dBBaBbBbBaBcBc21BBeB1d2dBbBaBaBaBeBaBdBbBaBa4eBd1d1f2dBBb11bBBdBf2d1dBe2aBa2b1dBa1e2a3aBaBbBdBdBBe1BBBc1c1a2bBb2a3BdBaBbBdBeBeBBd2eBe0h3BcBfBaBc1Bc1eBbBe1BBd2dBcBa1aBbBfBb2Bc22dBa1aBeBcB1BbBa2bBbBbBaB2aBdBa2bBBa1dBaBb3aBcBBbBb2dBdBa1BaBbB1f3e2c3dBf1f4aBBB2dBeBd1aBaB1d3c13cB2Bc1a1dBeBdBcBBdBd2cBd",
+    "task": "aBa1hB2f1aBf0BBbBbBhBc1c2cBg2BdBBhBo2dBBa3eBaBb1BBhBBd2b1dBdBBb2e0B1c2dBBcB00a1d2dBBeBcBb0nBgBBb2bBd2bBbB1c1b2cBf1gB12bB2b0e0gB1BdBeBe2b0b3bBd2bBaBgBcBc3c1iBhBe3BeBj1b1dBgBa0BcBB2b1a1bBfB0g2nBgBBfBbBaBb0B1c1Ba1gBdBb1j0e1Be0h0iBcBc0cBgBa2b1dBb2b0b2eBe0dBB2gBe0bB2bBB0g2fBcBb2cB2b0b0dBbBbBBgBnBbBcBeBBdBdBa21Bc1Bd2cBB1e1bBBdBd3bBd2BhBBBb1a0eBa1Bd3oBh2BdBBg1cBcBc2h0bBb02Bf0aBfBBh1aBa",
     "puzzleID": "6113108"
   },
   {
@@ -3938,7 +3938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #5831438",
     "width": 30,
     "height": 30,
-    "task": "aBbBbBbBd2d2bBBdBe3dBe2d1a2a2BhBa2d1a1BcBa1BcBBa31cBdBfBBd2bBa2BaBa3cB2Bc2BdBaBb2f0bBBdBdBd3b2a2f2aBdBBB1d2aBd2Bi2bBa1d1BeBdBb2dBeBeBa2bBBaBBaBc1Ba2B2cBaBBaBBBdBBc2BfBbBb2e2bBBd3fBd3eBeBd3a3b2aBdBaBd2dBBaBa3dBb2aBBdBdBb2bBcBBgBaBBbBaBcBBeB3c1bBc3BeB2cBaBb1BaBgB2c2b2b3d2dBBaBbBd2aBaB1dBd3aBd1a1bBaBdBe1eBd1fBdBBbBeBbBb2f2BcB2dBB1aBBaBcBBBa22cBaBBaBBbBa1eBe1d1bBdBeB2dBaBbBiB3d1a1dBBB3dBaBf2aBb1dBdBdB2bBf3bBa2d11cBBBc2aBaBBa1b2dBBf1dBc12aBBc12aBcBBa1d3aBhBBaBaBd2eBd2e2dBBb1d1dBb0bBb1a",
+    "task": "BbBd2fBcBBBe2d1c0Bh2BB1fBk0bBa2hBcBa2jB0BbBgB0B0Ba1a1BBg1eBb2b2BBl1Bh0e2e1b1eBiBcBb10Bd2a2a0c2aBe2dBcBe2aBaBBb01gBbBbBBdBjBa0f1oBb1B1g0bBa0kBdB2bB1g1BcBa2iBdBBh0d0aBa0f1a1b21bBgBBBeBhBdBa2BBBB1BBBBa0d3hBe1B1g0b02bBa0f1a1aBd2hBBdBi1a0cBBgB1bBBdBkBa0b0g1B1bBoBfBaBjBd13b0b0gBBbB2a0aBeBcBd0e2a1cBaBaBdBB2bBc1iBe2bBeBe1h01lBBBb1b2e1g0B1aBa0BBBBg0bBBBjBa2cBhBaBbBkBf0BBBh01c1d0e2BBc2f1d1b1",
     "puzzleID": "5831438"
   },
   {
@@ -3948,7 +3948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #5549768",
     "width": 30,
     "height": 30,
-    "task": "d2bBfBBd2c01c0aBcBBc2d1aBaBBBaBd1d1fBb1aBeBe1b2d1c2eBa2Bd3dBbBBd1BBaBBBb4aBbB2b01gBBeBb1BaBcBd1gBBBaBaBd2c2dBdBa11dBfBdBcB1bBaBd2d2dBcBa2bBbBa3d1BbBbBBB1aBBe2bBaBbBdBd2aBb2eBBeBb2d3aBBaBd3bBc3dBcBBdBb3a2cB2dBBb3a3c3aBd2eBcBBdBa3gB1cBcBbBe2Bc2BcBBeBb3cBcBBg3a1dB1cBeBd2aBcBaBbBBd21c2aBb2d01cBd3c2bBdBaBBa0d2bBeBBeBbBa3dBdBb2aBb1eBBaBB2Bb1bBBdBa3bBbBaBcBdBdBdBa3bBBcBd2f2dBBaBd2dBcBdBa4aBB2g1dBc3aB2bBeBBgBBb12b2a3bBBBaBB1dB2b2dBdBBa2eBcBdBbBe2eBa1b2f1dBd1aBBBa3aBd1cBBc1aBc1Bc2dBBf2b1d",
+    "task": "i1e2dBB1Bb2b01gBgBgBeBB1e10b2a2a0cBcBf20f0bBg1a0aBcBeBgBf2hBe0d1g0dBb2b2eBaBbBhBgBfBc0b1bBBcBa1fB2dB01e1cBb2b2eBeBBh0c3hBb1BfBg2BBBdBe1hB1cBBdBbBBBB0BbBa2bB0fBBdBdBBBBc2BbBBd0fBBc2jBbBc0b0bBBBd1j0dBBBb2bBc1b1j1cBBfBdBBb2BcBBBBdBd1Bf2BbBaBbBBBB0Bb2dBBc1BhBeBdBB0Bg1f1Bb4hBcBh11eBeBb1bBcBeBBBd0BfBaBc20bBbBcBf0gBh1b3aBe1b1b1dBg0dBeBh2fBg2e1c0a1aBg1bBfB1fBcBcBaBaBbBBeB0BeBg1gBgBBb1bBB11dBe2i",
     "puzzleID": "5549768"
   },
   {
@@ -3958,7 +3958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #5268098",
     "width": 30,
     "height": 30,
-    "task": "e2cBfBBBc2eBa1Ba2BeBa1cBdBe2hBa2f2d2cBe01c2aBdBdBfBd1cBaBaBc1b4bBd2Ba4aBaBdBBcBa1a2a3aBBBa3aBBfBBaBdBBbBfBdB2c2d2b1a1eBa2cBBcBBBd2c2aBBdBcBa1d1dBaBBBBbBeBbBbBbBeBa3bBBc21aBbBa2bBb2eBd2bBa1cBb3bBdB2b2aBBdBdBe4cBBaBb2dBc1eBbBb3cBb1BeBbBdBBb2bBdBjBdBb1bB2d3bBeB2b1cBbBbBeBcBdBb2aBBcBeBdBd3Ba1b1Bd2b3b2cBa3bBdBe2bBbBa3bBaBBcBBbBa2eBbBbBbBeBbBBBBa2d1d2a1cBdBBaBcBd1B1cBBcBaBeBaBb2d1cBBdBf2bB1d3aB1fBBaBaBBBaBaBaBaBcBBdBa3aBaB2dBb1b3cBa2a2cBdBfBd3dBa1cBBeBc2d3fBa2hBeBdBcBa1eBBaB1a2e3cBBBf2cBe",
+    "task": "Ba1hBh1gBaBc1a1a1BeBh2B2a1Bd1cBa3d1dBBcBBBjBaBBc2g2Ba1kBi01aBBaBcBb1c02aBg1gBd0a1aBeBB2bBBc0b0cBe1bBBB2bBbBa3Bg3Bf1b0B1Bb0dBhB1bBc1bBe2dBdB0BkBjBa1e2Bb1g1g0dBe2bBa2bB0b1cBcBBbBd2BdBb1BBdBBd1b2fB2e1B0b0dBgBlBg2dBbBBBeB0fBb1dBBd2BBbBdBBd1b1BcBcBbBBbBa1b0eBd0g0gBb0BeBa0jBkBBBd0d2e1bBc0b20h1dBbBBBBbBfBBg0BaBb1bBBB3b1e1c2bBcB1bBB2eBaBaBdBgBgBaB2cBbBc0aBBa20iBkBaBBg0cB0aBj0BBc1Bd1d1a0cBd1BaBB2hBe01a0aBc1aBgBh1h2aB",
     "puzzleID": "5268098"
   },
   {
@@ -3968,7 +3968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #4986428",
     "width": 30,
     "height": 30,
-    "task": "a1Ba1e1a2a3aBbBd1dBfBb2eBa3a2c0BkBa2eBdBBdBb2Ba2Bc2BcBBfBb2c2BbBaBa1BdBaBaBf2eBb1cBc2eBbBBeB1aBBdBbBb2bBBb2aBBBa3Bj2bBd2bBb2bBf2b1cBdBdBaBcBdBgBdBe2d2dBaBa1Ba1c3d2aBBfBaB2c2d1a2aBb2a4c1b1a0dBgBc1aBbBdBfBgBBeBBaBaBaB1cBa2BaBc1c2Bb1c2dBfBc22c2fBdBcBbB1cBcBaB3aBc1BaBa2aBBeB3g2fBdBb2aBc1g2dBaBb2cBaBb1aBaBd1cBBa1fBBa2dBcBa1BaBa1dBd1eBd3gBdBc2aBdBd3cBb1f3b2b1bBdBb2jBBaB1BaBb1Bb4bBbBd1Ba3BeBBbBeBcBc1bBeBfBaBaBd2Ba2a2b1BcBbBfB3cBBc1BaBBb3d2BdBeBaBkB1cBa2a3eBb2f1dBdBb2a3aBaBe1aB1a",
+    "task": "j3aBdB0g0b0iBb0g1a0hBb1a1aBBBB0a1cBbBa1b3d1d2b1g1aBdBb2hBh2bBaBdBbBi1BfBb4eBh1bB1BjBiBb1BBBg1Bf1jBcBe1c1eBbBb2g1b2gBd0B1aBdBa0eBBdBa0B0cBBBaBa010Bg0d0cBd2aBBb1gBbBe1BbB1BhBeB1cBc2b1kBa2hBf1aBBaBf2a1BaBfBhBaBk0bBcBcB0eBhB10bBBeBbBg3b11aBdBc1dBgBB1BaBaBBBcB0Ba3dBBe4aBd4aBB1d0g0bBgBb3b0eBc2e2cBjBfBBgBBBBbBi3jBB1b1hBe3bBf1Bi1b1d3aBb2hBh1bBd4aBg1b1dBd2b2aBb4c0aB1BB3aBaBb2hBa0gBb3iBb2gBBdBaBj",
     "puzzleID": "4986428"
   },
   {
@@ -3978,7 +3978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #4704758",
     "width": 30,
     "height": 30,
-    "task": "c1BaBBdBa2eB1eBc1b2fBbBB0dBf2aBdBd2BdBeBb3jBdBeBaBa2b2dBbBb3a1aBa2aBc2d1bBaBfBBd2d1BaBaBb2bB1cBa2dBbBB2bBa1dBcBfBa1dBb3cBa2aBa1bB1b2aBaBb1dBe1aBeBBBBdBaBa3bBdBBe2B3eBbBd3aBbBa1BaBBcBi3aBdBdBBcBBbBaBe4aBbBa2b1a2fBdBaBBaBaBbBBcBBbBb3aBa1b2a1dBdBd1dBdBdB2dBdBdBdBdBd1aBbBa2aBb2bB2cBBb4aBaB0aBdBf3aBbBa2b3aBeBa2bB1cBBdBdBaBi2cB2aBBa1bBa3dBb2e1BBeBBdBbBaBaBdB1B1eBaBeBd2b1aBaBbBBb0aBa2aBc1b1dBa1fBcBdBa2bBBBbBdBa3c13bBbBaBaB1dBdBBf2a3b3d1cBa3a3aBa2b2bBdBb2aBa2eBd2j1b2eBdBBdBd0a1fBdB21bBf1bBcBe1BeBaBd2BaBBc",
+    "task": "c1bBhBhB1gBb1c1hBaBBe1BhBaBg2a2f0BBi212gBcBi1cBcBBf1Ba20h1d1dBh3a2b1aBkBbBc1d3bBBB1c1Ba1a0bBe3a3gBa1dBaBBBb3cBbBaBfBaBb3dBBBb3cBBBBgBcBcBd0aBBBaBbBa0c01Bf2hBaBB0a1g1bBd3bBgB1g0aB0cBcBd0gBa1BaBnBg1cBcBb2Bb00b0c0cBg2nBaB0a1g0dBc1cBBa1g01g3bBd2bBgBa0BBa1h0fBB0c1a1bBaBBBaBdBc2cBg1BB1c3b2BBdBbBaBfBaBbBcBbBBBa0dBa2g3aBe1bBa1aB1cB1B1bBd3c0bBkBaBbBa3hBd2dBhB3aBBf2Bc1c1iBcBgB1Bi1B1fBa2gBaBh10eB2a3h2cBbBg0BhBh1bBc",
     "puzzleID": "4704758"
   },
   {
@@ -3988,7 +3988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #4423088",
     "width": 30,
     "height": 30,
-    "task": "1cBc3fBb1Bb2cBeB1cBbBd1B2e2b2a3d11Bd2dBd1bB2bBBe1BcBdBfBBBeB1d2d2BB2cBBfBcBdBa3a2bBe1a2Ba2bBb2b1BaBBBeBeBaBBcB1h1fBb1aB2dBd2a2b1bBBaBaBb1aBfBaB2BhBcBBa1cBfBdBdBbB1dBc1aBbBB1cBc2b2fBBdBfB0aBeBe3bBb3b1BfBBbBaBb2BdBd2c2BBcB2aBd3cBBcBBbBaBdBh3dBaBb1BcB1cBdBaBBc1B1cBd1dB2b3a3bBBfB2b2bBbBeBeBaBBfBdBBf1bBc3cB1Bb2a1cBdB2b3dBdBfBcBaBBcBhBBBaBfBa2bBaBa1Bb1bBa1dBd22aBb2fBh3Bc1BaBeBeBBBaB1bBb2bBaBBaBeBb1aBa3dBcBf2Bc1BB3dBdBBeB1BfBdBcBBe1BbBBb1d1d2d2BBd3a2bBe2B1d1b2cB3eBc2bBBbBfBcBcB",
+    "task": "f1BbBf1BgBf3bBb0BgBc3dBfB1g2gBBb2a1l1cBc1BbBf1jB2eBbBaBB0eBgBe1Bg2fB0c0a0Ba0BaBb2gBa3cBBc1BBBe1g1dB2bBbBhBiBg1BBBb4bB1hBbBBbBd0eBBa1Bh20nBaBhBhBaB0Bg3gBe01BBb1a1d0BBj0cBgBfBfB1fBB0h11Bf01f1f1g2c0j1BBdBaBbBBB1e0gBgBB2aBh1hBa2nB0h0BaBBeBdBbBBbBhB2bBbBBBBg1iBhBbBbBBdBg1eB1BBcB1c0a2g2bBa2BaBBa2cBBfBg12e0g0eB1Ba0b0e00jBf1bBBc2cBl1a0bBBg1g1BfBd1cBg1BbBb4f1gBBf2bBBf",
     "puzzleID": "4423088"
   },
   {
@@ -3998,7 +3998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #4141418",
     "width": 30,
     "height": 30,
-    "task": "d3c0dBdBaBdBa2b1dBfBd2Bb3bBbBaBaB1e2dB11dBd3BhBb1e1c1BcBdBdBb2Bc2dBeBB1Bb2b2e1aBb2dBdBdBb1cBBdB1eBa2bBBcB2fBBfB1BdB2d2BBcBb2dBc2a3BbBa2dBa21bBaBbBeBd2dBBa1c2dBf1dBcBcBiBc2B2eBBa1dBgBbBBBeBaBdBBdBeBBdBeBB3a2c2cBBc1B2fBa1BBBbBd2aBaB1aBa2d1bBBBBaBfBB3cBBc2cBaBBBeBdBBeBdB2dBa1eBB3bBgBd3a2Be2B1cBiBc1cBd2fBd3c2a11d2dBeBb1aBbB3aBd1aBb1Ba2cBdBbBcBBBdB1dBBBfBBfBBcBBb1aBeB3dB2cBbBdBdBd3b3aBeBbBb21BBeBd1cB2bBd1dBcB2cBeBbBhB2dBdBB1d0e2BaBaBbBb2b21dBf1d3bBa3dBaBdBd2cBd",
+    "task": "fBh1BB1eBa1e0b1a1gBjBb2BaBg1BiB1g0a1b1d0a2fBa0a1bBBcBh0gBaBbBb1BBBb2b0fBc2dBaBc0i2a1eBfBd01eBBb3a3bBBf4eBcBB1aBcBdBbBdBaBBaBcBa2bBbBe0d1a1cBc2BgBf1cBBBBkB0bBaBbBBfBlBf0e0h2aBd11i1cBB1f2hBBBf1aBBBBpBBB0aBf00Bh1f11Bc0i02d1aBhBe2f0lBfB1b3aBb1BkBBB1c1f0gB2c2cBa0d2eBb0b1aBcBaBBa1d0bBd1cBaBBBc2eBf1Bb3aBbB1eBBd0fBeBaBiBcBaBdBc0f1b3bBBBBb2bBa2gBhBc01bBa0aBf1a1d0bBaBgBBiBBgBa00b0j2g3aBb1eBaBeBBB1h1f",
     "puzzleID": "4141418"
   },
   {
@@ -4008,7 +4008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #3859748",
     "width": 30,
     "height": 30,
-    "task": "BcBb2d1b1b2eBdBdBd0c2dB2Ba2dB2c2a2fBBdBe2bBaBa1Bc3dBBBBd12cBB1b2c1BaBBe2c1dBeBbBbBfBdBa2a3aBBd2aBBcBb1B0dBBd1d1cBe1c3fBd1cBBBc1b1eBaBeBb1aBdBcBcBBBb1a2a2a1dBd3BeBcBeBBBc2c1aBa3d2BbBe3bBdBa1eB1c1BaBdBfBBdBf1bBbBBBd0dBa3c2B1fBfBe1dBdBbBd1dBe1fBf11BcBa3dBd11Bb0b1f2dBBf2dBaBBcBBeBaBd2bBe2bB1d1a2aBc2cBBBe2c1eB2dBd1aBa2aBb12BcBc1dBa1b2e1aBeBb1cBBBc2dBfBc1e0c1d1dB3dBBBbBc1Ba2dBBaBa3aBd1fBbBb1eBdBcBeBBaB3c2bBB1c1BdBBBBd2cB1aBa1b1e2dBBf1aBcBBd2aBB2d2cBdBd1dBe1b1b3d1bBc1",
+    "task": "hBbBf1hBc1a1h1cBbBB01gBf02e0aBBhBa2Be1aBi2j1g0b0Bg1d02Ba0c2a0eBBg0b1Bb1lB1hBb0Bf1aB0Bg1a1g0a1eBaBBBBgBBBBaB10fBaBbBjBgBg0h1d00b2gBb2Bd2c1dBdBj1aBbBaBBBf0cBBgBbBbBh1a0eBd1bBjB2g3b1g23gBb2gBBjBb2dBeBa1h2bBb3gB0cBfBBBaBbBaBj1dBd2cBdBBbBg2b11dBhBg2gBjBbBa1f2BBaBBBBg11B1a1e2aBgBaBg0BBa1fBBb1h1BlBbB0bBg1BeBa2cBaB1BdBgBBbBgBj1i1a1e10aBhB0a1e11fBg2BBBb1c2hBa0cBh1f0bBh",
     "puzzleID": "3859748"
   },
   {
@@ -4018,7 +4018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #3578078",
     "width": 30,
     "height": 30,
-    "task": "d1b3bBd2c1bBd1bBaBeBBBe4eBaBbBfBBe2c2dBBdBB2eBBBdBd21e1d2aB2bBd0BBB1dBaBbBeBf2aBBBb0d11c1aBBbBbB1c2eBBcBcBBBdBcB2dBBcBfBb2bBBa2dBd2dBBB1b2e2g1cBd1eBbBd2bBb1dBbBaBdBeBB2bBa2dB1bB1bB21dB2cBaBcBBa1cBBbBBcBdBc3fBdBBa1d3bB2aBb2fBBeBBaBbBa3BcBaBf3aBcBBa3bBaBBeBBfBbBaB1b4dBaBBd2f3c3dBcBBbB2cBaB3cBaBcBBd1BBb2BbBBd3aBbBBBeBdBa1b0dBb2bBd1b4eBdBc1g2eBbBBBBd2dBdBa31bBbBf1c1Bd3BcBdBB3cBcBBeBcB1bBb0BaBcBBd1bBBBaBfBeBbBaBd1BBBBdBbB2aBd2e21d1dBBBe2BBd1BdBcBeBBfBbBaBe2eBB2e1a1b1dBbBc2d2b2bBd",
+    "task": "a3a2d1aBeBBBaBcBa3eB1gBa0i2a2hBa1BbBBB1hBBm1b1bBB1bBd11lBaBBgBBgBh1aBf1BBg0dB0b2aBb0c10fB1d01a1b1aB1h1c1c2cBBhBg1gBeBf1Ba1eBd2kBBdBg2eBbBBd1e1Ba0Ba0BbB1a0aB0aBa3j1c0BBjBk1h0hBb0B0Bb3Bg1g2bBaBf3a3bBg2gB1bB0BBbBh0hBkBjB0BcBj2aBaB1aBa1BbB1aBBaB2eBdBBbBe0g0d1Bk0d1e1aBBf1e1gBg1hB1c1c1c2hB0aBb2aBBdBBfB1cBbBaBb2Bd1gBBBf3aBh2g11gBBaBlB2dBb0BBbBbBmBBhB0BBbBBa3hBa0iBaBgBBe2aBc2a2BBe2aBd2a3a",
     "puzzleID": "3578078"
   },
   {
@@ -4028,7 +4028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #3296408",
     "width": 30,
     "height": 30,
-    "task": "e2dBa1b1eBb1cBbBd2bBcBd3dBaB1c0d2cBfBd2aBe2d2dBB1dBBdBd1bBa1b11B1d1Bb1b2aBdBBdBaBb1c12a4cBd2i3fBb3dBdB2Bb2eBdBB1eBbBa3BbBc3d2bBdBfBdBcBa2aBb1a1fBBb1f2cBa2dBdBcBdBBcBBfBc2bB2a2bBB2a3bBcBdBe1Bb2dBaBbBdBd1bBb2cBeBBdBa4a2BB1bBcBa1BeBaBb2jBbBaBeB1aBc2bB1BBaBa0dBBeBcBbBbBdBd2b3a2d1b2BeBdBcBbBaBBBb2aBBb4cBf1BcB1dBc1dBd2aBcBfBb1BfBaBbBaBa2c2dBfBd1bBdBc3bB1aBb2e2BBd4eBbB11dBdBbBfBiBdBc2aB3cBbBa3dBBdBa3b2b21dBB1BbBa3bBdBdBBd1BBdBd1eBaBd0f1c1d1c3Ba2d2dBc1b2dBbBc2b0eBbBaBdBe",
+    "task": "1B1iBbBhBgBBBBb2Bd0cBc3bBb3e0hBBa1aB1c3b01jBBBbBaBbB1d3hBaBdB2hBf0aBc2fBh1g0g0e3jBdBhB1b1f1b0Bc1dB1bBg2a2cBf1BBeBBhBe2b3aBaBB2c2dBeBBhBBaB2a2gB2eB0g1k2aBB3aBd1jB0c2aBa0Bb2BBfBsBaB2eBd0b0BBbBBBb1dBeBBa3sBf1B3bBBa3a1c11j2dBaBBBa3kBgBBeBBg2aBBa22h01e0dBcBBBaBa3bBeBhBBe100f0cBa0g2bB2dBc00bBf1b1Bh1d1j0e0g0gBhBf0c1a1fBhBBd1a0h0dBBbBa2b10BjB0bBc2Ba0aBBhBeBbBbBc2cBd1Bb0B0Bg2hBb2iB1B",
     "puzzleID": "3296408"
   },
   {
@@ -4038,7 +4038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #3014738",
     "width": 30,
     "height": 30,
-    "task": "bBb1f2cBb2aBb1aBaBb3c1d2fBdBdBaBaBdBb2aBBb1c3cBBa3i1cBaBeBd2bBiBBBbBa1b2bBBdBfB0B1b12dBfBd2cBcBeBe2Bd1d2a2a3dBcBeBdBd3BBgB11b3cBaB1dBaBc2d2eBaB2aBd3cBeB1BbB1bBaBb3aBb2cBbB2c2aBbBd2d1dBb1Bf2eBa2fBbBa2eBfB2eBd2cBd0aB1d1aB1c1aBaBBc2b2cBd2cBb2cBBaBaBcBBaBdB2a3d2c2d2eBBf2eBa2bBf1aBe4f1BbBd2dBdBb4aBcBBb2cBbBaBbBa2bBBb2BBe1cBdBaBBaBeBdBc3aBd1Ba3cBb1BBg2BBdBdBeBcBd2a2aBd3dBBe2e2c2cBd3fBdBBb20BBfBdB2bBb3aBb1BBi2bBd2eBaBcBiBaBBcBcBb1BaBb3dBaBa3dBd1fBdBc3bBaBa1b2aBb2cBfBb3b",
+    "task": "a2g1dBBg1dBbBi2cBd01cBB2a1c0jBeBBbBi1f0a0c2bBBcBc2e1gBh0cBkBa2eBc2aBBc1g1bBaBB1e1bBcBf2dBd1Bd10c3aBjBb01c1dBbBBa0bBa0dB0hBe0fBb1b2aB1aB00B0BBd1cBc1BgBaBgB1fBb2h1g1i2BfBf2BaBaB1gBbBeBBc1cBcBgBBhB1gBcBc2c1Be2bBgB1a1a1BfBfBBi1gBh1b0f1BgBaBgB1cBc1d1BBBBBBa1Ba1b2b1fBe1hBBdBaBb0a10b0dBc2Bb3jBaBcBBd11dBdBf0cBb3e0BBaBbBg1c3Ba0cBe1a2k0cBh0g0eBcBcBBb2c0a1fBiBbBBeBj3cBaB20c1BdBc1i1bBdBgBBdBg1a",
     "puzzleID": "3014738"
   },
   {
@@ -4048,7 +4048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #2733068",
     "width": 30,
     "height": 30,
-    "task": "dBdBdBdBa2aBdBe1d1dBa2dBBBa2a22b2a1dBfBb2BfBdBdBaBBBa2dBb2aBeBBBcB0a2bBbBa1eBbBdBb2BdBb1bBdBf2a2aBd2c1eBB3dBa2BaBf2d1eBb4dBBb3c2a3bBa2c3bBd2bBaBhBa1Be2d2BdBdBb1bBb2aB1aBBBcBdB2aBBfBdBBdBcBBdB1b1cBdBBcB2aBaBeBeBB2c2bBBdB1Bb1Ba2d1d3aBBdB2dB1aBdBfBdBa3Bd1BdBBaBd2dBaBBbBBBd2BbBc2B2eBe3aBa1BcBBd2cBbB2dBBcBdBBdBf2BaB1dBc2BBaBBa0b2bBbBdBdBBd1eBBa2hBa2b2d2bBc3a2bBaBcBbB2dBbBeBdBfBaB2aBdBBBe1c1d2a1a1fBdBbBbBd20bBd1b3e2a2bBbBaB1c2BBeBaBb2dBaB1Ba1d1dBf2BbBfBd0aBb11a1aBBBd0a2dBdBeBd1aBaBdBd2d1d",
+    "task": "1BgBj1BbBBe2j1fBeBb2Bg1g1dBs1d1b3aB2i1dBBjBBBc0eBBd3d3dBBb3eBa1aBBhBa3c0eBBBa2cBa00aBe3aB1gBoBBa1Bd2cBBBh2a1hBb0Bg2aB0cBgBaB01dBB1b3c1i3bBc2cBh0hBgBb0B0cBbBaBe2aBcBaBaBd1cBdBdBBBfBhBBBBBaBbBaBBBBBh0fBB0dBdBc0d2a1a1c0a1eBa3b1cBB1b1g0hBh1c0c3bBi2cBb10BdB0Ba3g1cBBaBgBBb0hBa1h1BBc0dBBaBBo1g1BaBeBa2Ba2c1a210e0c4aBhBBa0aBeBbBBd4dBd00e1cB1BjB2dBiBBaBb0dBs3d2gBgB1b0eBfBj2eBBb1Bj2gBB",
     "puzzleID": "2733068"
   },
   {
@@ -4058,7 +4058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #2451398",
     "width": 30,
     "height": 30,
-    "task": "2dBa1b1dBdBaBd1Bb2dBdBd3aBaB3aBcBf3aBdBeBdBf1Bd22c2c1Be2b2aBe1BBBb1aBbBBc2Be1BcBeBc1aBdBaBaB1bBBa2d2BbBa2f1c4fBcBb1eBBcBfBBe2BfBBb1eBbBa1d2f1Bd1BbBc2e1cBa2a2bBa2a2c2BBcBbBaBBBb2cBBaBbBdBBa2aBa0eBc1b1dBbBc1fBb3aBBdBe3c2eBa4dBcB1dBcBaBbBaBbBa2BbBBbBBbB1aBbBa1bBa3cBd0Bc3d2aBe1cBeBdB2aBbBfBcBbBd1b2c2eBa1aBaB2dBbBaB2cBbBBBaBb2c2BBc0aBaBb2aBaBcBeBcBbBBdBBfBd2a2bBe1bB2fB2eBBf1cBBeBb2cBfBcBf2a3b1Bd2a2BbBBaBaBd3aBcBe1cBBeB2c1BbBaBbBB11eBa2bBeB1cBcBBdBBf3dBe2dBaBf2c3aBBa2aBdBd3d2bBBdBaBd3dBb2aBdB",
+    "task": "BBeBa1dBBBe1Bf1Bd2Bg3fB0b1eBfBh2e2g10eBd1fBgBj1cBBh3aB1i0hBdBcBa0gBcB2BgBd2dBdBbBBBc1bB1aBiBaB2c2bBBBBcBB1B2gBBBe1a0Bd1a01iBBaBBjBB0g0BdBb1i2fBBgB1bBf1BgBBg1cB0aBe0c1eBe0a2gBa3gBc110pBB1c1g1a1gBa1e0e1cBe1aBBc0gBBgB1f1bB0gB1f2iBb1d00gBB2jBBaBBiB0a1d12aBeBBBg00BBBcBB0BbBc21aBiBaB1bBcBBBb0d0d1d1gBB1cBg0aBc2dBh0iB1a0h0Bc3jBg0fBdBe2Bg2eBhBfBe1b1BfBg11d1BfBBe2B0d1aBe1B",
     "puzzleID": "2451398"
   },
   {
@@ -4068,7 +4068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #2169728",
     "width": 30,
     "height": 30,
-    "task": "BeBBa2e1d2eBbBd0dBd2bBcBcBa2fBBdBf1a1c2dBa2dBdB2fBc2a3dBbBBb4a2aBbBb2bBbB2c1BbBc3aBcBc3dBeBi3bBa1BcB1cB3bBBb3a1BaB2aBcBb1a1c2cBBiBd2fBBbBcBBcBaB1cBBd2b2BaBcBdBgBcBcB2dBd11g2BdBaBdBBc2d2aBa2aBd1aBf1bBc1bBBeBd3aB2bBe1a1BbBbBa2BcBb2b1aBBcBdBh3dBcBBa2bBb3cBBa2bBbB1aBeBbBBaBd2eBBbBcBb1fBaBd3aBa1aBd3cBBdBa2dBBg11dBd22cBc1g1dBc2aB1b2dBBcBBaBcBBcBbBBf2dBiBBcBcBaBbBc2aBBaB2a2bBBb2BcBBcBBaBbBi2eBd2c2c1aBcBbB2c2Bb4bBbBb2aBa1b10bBdBaBcBfBBdBd2aBd4cBaBfBdBBfBaBcBc2b2dBd1d2bBe2dBe2a21eB",
+    "task": "a2a0Bh2e2iBcBj2aBc2dBbBhBh1aBhBdBfB1B0bB0bBb22d0dB1a0c1bBe0aBBeBaBeBaBBdBfBf2hBBg1BBd1cBaBBa2bBaB0bBb0gBa0fB1BaBe1aBdBa1e0aBfBjBhBeBBb1g3b1g3f1jBcB1Bg2e1aBeBgBb1BBBf0d1bBeBbBdBa10eBg0h0bBBbBb21bBb2Bb1hBgBe0BaBdBb1e3bBd0fBB0Bb2gBe0aBeBgBB1cBjBf1gBb3gBb3BeBhBjBf3a3eBa1dBaBe0aBB1fBaBgBbBbBBaBb1aB0a0c1dB1BgBBhBf2f1d12aBeBa0eBBa2eBbBcBa3Bd1d1BbBbBBbB2BBf0dBh3aBh0hBbBdBc2aBj1c0i1e2hBBaBa",
     "puzzleID": "2169728"
   },
   {
@@ -4078,7 +4078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1888058",
     "width": 30,
     "height": 30,
-    "task": "b1c2dBBbBaBdBaBB2a2aBb2d1dBe3bBeBgBfBdBb2dBBaBeBd3f2eBBaBe1B1bBBBcBf2b1Bc1Ba3bBe4aBb21b11aBb2bBd1d2bBb3bBc1cBBcBaBcBBdBfBaBBcBdBB3aBa2dBBdBdBe3e1cBBBBb1bBBa2b1bBfBdBd1fBaBBcBBB2eBd2d1eBBBa4cBbBaBa1bBa2bBc2bBb3d2BBaBdBdBa2dBd1bBa2d1BdBdBa3dBhBd3a3d1dB2dBa1bBdBdBaBd1dBaBBBdBb2bBc4bBaBbBa1a1b1c1aBBBeBdBdBeBBBBcBBaBfBdBdBf2bBb2aB2bBb1BBBcBeBeBdBd2Bd2aBa3B1dBc1BaBfBdBBcBa2cBBc2cBbBb4bBd1d2bBbBa22bB1b4aBeBbBaBBcBBb1f2cBB1bB11e3a1BeBfBd1eBaBBd1bBd1f1g3eBb1eBd3d2bBaBaBBBa2d1aBbB1dBc2b",
+    "task": "d1bBeBj1BaBBBBaB2h2B1a1g0BBjBhBfBaBBcBbBc1BgBBd2cBb2gBBa0c0BBaBeB1b1BfBhBc12cBbBBB1dBBi0b2aBgBb2b1Bd1b0aBe1hBaBBd1BBb3a2d0cBeBg1b2bBh1f2bBbBaBcBBBi12fBb2BBBf1Bb1Ba3a1jBBBa2bBdBcBf0g1bB1g1gB1h1hBaBe1BBBdBB0BeBa1h2hB1g0gBBbBg2f0c0d1bBaBBBj1aBaBBbB1f1BB1b2fBBiBBBcBaBb2b2f2h0b4bBgBe3c0dBaBbBB1dBBaBh0eBaBb0d1BbBbBgBa0bBiB2dBBB1b1c20c1h2fBBbB1e2aBBBc2a1Bg0bBcBdBBgBBcBbBc1Ba1f0hBjBBBg1a0BBhBBa2BBBaB1jBe2b1d",
     "puzzleID": "1888058"
   },
   {
@@ -4088,7 +4088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1606388",
     "width": 30,
     "height": 30,
-    "task": "aBeBb2dB1bBdBd2f3d1bBaBb2aB3bBBa2b1dBbBd1eBBa2jBfBfBcBBdBfBBa2b2aBBbBb2f1c2B3bBdB3c1c1b2Bb3aBBa3aBaBBBaBbBBBaBa1eBb2bBdBb3cBdBbBa2BBBhBBd1b2Bf1cBg2fBd2bBb2cBaBdBBdBbBa2aBa2aBc2d22a2dBBb2eBd2d0fBbBbBaBc4dBcBeBbBa2bBBd3bBaBBc2f1b2a2eBaBa2eBaB2BaB3aBBBa2e1aBa2e1aBbBf1cB2aBbBdBBb3aBb2eBcBd2cBaBbBbBf2d0dBeBbBBdBa1Bd1cBaBaBaBa2b1dBBdBaBcBbBb2d2fBgBcBfBBbBdB1hB1BBaBb3dBc2bBd3b2b1e3aBaB2Bb2a2BBaBa3a21a2b21bBcBc2BdBbBB2c2fBbBb3BaBbBaB1f3dB2cBfBfBjBaBBeBd1b2d2b1aBBbBBaBb2a2bBdBfBdBd2bBBd1b1e2a",
+    "task": "BgBcBgBj1Be1B3aBb02bBB1cB1d2Bf1b1c1hBj1a1i2gB2bB2jBe1BBe2bBBgBBBBhBbBdBgBa1d1c1dBe3d0B1BBeBg0bBh0c10d0gBcBgB0fBc0eB2bBBeBBd2cBBBd1aBBfBeBdBa3cBd2eBf1cBa0gBBBf1b2BfBBiBkBcBBa0BbBe1B1c1cBbBc0cBBBe1b0BaBBc2k0iBBfB2b1f10Bg0aBc2f2eBdBcBa0d3eBf10a1d3BBc1dB1e1BbBBe3c1fB0gBcBg0dBBc0h3b1gBe1B01Bd1eBd1c0dBaBgBd2bBhB011gBBb0eBBBeBjBBb2Bg0i0a1jBhBc3bBf01d00c1B0b10bBaBBBe2Bj0gBc0gB",
     "puzzleID": "1606388"
   },
   {
@@ -4098,7 +4098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1324718",
     "width": 30,
     "height": 30,
-    "task": "aB1cBaBBdBeBd0e1dBd1b2b2bBaBaBd1fB1aBdBbBBd1e0a2dBbBe1Bd2aBdBB1a2aB1aB2a2a1BeBaBaBb2a3d3a2c2a2BdBd1dBdBaBBBBdBbBaBa2BaBaBBbBb1f2e2Bb2a1e3gBeBe1d1f2B1cBd2a3dBa1c2cBBe1BdBdBeBd2dBaBb2BBcBaBbBb3aBaBdBeBBdBaBc1cBaB1aBiBbBa3dBaBd3aBd2a2a3aBbBdBdBd3c2d1c4dBd1dBbBa2aBaBdBa3d2a2d0aBbBi2aB1aBcBc3aBd1BeBdBaBaBbBbBa4c1BBbBa2d2dBe2dBdB2e2Bc3c1a0dBa1dBcBBBfBdBe2e2gBe2aBbBBeBfBb2bBBaBa22a2a2bBdBBBBaBd3dBdBd1BaBcBaBdBaBb2aBaBe2BaBa3BaB1aBa2B2dBaBd11eBbBdBaBeBd2BbBdBa1BfBdBa1a1b1bBb3dBd2e2dBeBdBBa1cB1a",
+    "task": "aBa0gBh2dBb1eBd3h3BgBbBaBg2iBh11bBhBh0e2dBdBd13cBdBc0Bd101cBe3aBBBbB01h1eBfBaBaBd1c2b1e2hBcBaBj0eBa1bBeBa2c0b10c1a0eBb3BcBaBfB0dBd1b0i10d0e1fBgBdBf1b0BBBi3bBbBBBbBcBcB11eBa3Bf3e1b2gBfBfBBBb10BfBf1g2bBeBfB1a1e1B0c3c0b0BBbBbBiBB0BbBfBdBgBfBeBdB2i0bBdBd1BfBaBc21bBeBaBc1Bb1cBa1eBbBa4e2jBa1cBh1e1bBc1dBaBaBfBeBh0B0bBBBa4e1cBBBdB3cBdBcBBd2dBdBeBh0hBbB3h3iBg0aBbBgB1hBd3eBbBd3hBgBa1a",
     "puzzleID": "1324718"
   },
   {
@@ -4108,7 +4108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #1043048",
     "width": 30,
     "height": 30,
-    "task": "c2eBBaBb2dBaBBBb2aBd2c21BeBa4aB1f4fBfBbBaBbBe1BeBBd1f4d1b1eB1Ba3bBBBd1BdBbBBc1fB1cB1cBBbBeBc1aBdBd3aBaBbBc3cBbBBeBe3dBeB2i2b2cBBdBcBBbBaBaBBa2BbBfBBbBb3cBaBBeBaBaBbBBd2d3fBBa2b1cB1c2a2d2e2d1eBf3d20aBeBdBdBcBc2a2aBdBdBbBdBe2cBBc1BbB2bBBbB1c2Bc2eBd3bBd3d2aBaBcBc3dBdBe2aBBd2fBe2d2eBdBaBcBBcBbBa2BfBd2d1Bb4aBa2eBBaBc1b2bBBf2bB1aB1aBaBb1BcBdB2cBb2iBBe2dBeBeB1b2c2cBbBa2aBdBd1aBcBeBbBBc1Bc12fBcBBb3dBBd1BBbBaB1Be3bBdBf2dBBeBBeBbBa3bBfBf4fBBa3aBeBBBc4dBaBbBBBaBd2bBaBBe3c",
+    "task": "iBe1bBa1fBBbB3dBBeBBaBBg1a0b2dB0Be1d2Bd1jBaBa0e2d1bBBfBc0b1fB0aBa1d0Ba1b1c2hBBBcBBdBaBgBj2bBBBd2d1aBa1a1BBbBgBbBmBBB02g2aB0eBc1bBB1aBc1dBcBf0fBBaBf0g1Bd111hBdBgBBfBBgB1d2cBeBeB12i1j2hBBgBc2a1nBa2c1gBBh2jBi1B2eBe2cBdBBg0BfB0g0dBhBB2d1Bg2fBaBBf2f1cBd0cBaBB1bBc1e20a2g0BBBBmBbBgBb01BaBa2a2d2dBBBb1j0gBa2d0BcBB1h1c1b1a0BdBa3aBBf0bBc0fB1bBdBe1aBaBjBd1BdBeB01d2b2a3gBBa12eBBd2BbBBfBa1bBeBi",
     "puzzleID": "1043048"
   },
   {
@@ -4118,7 +4118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9761377",
     "width": 30,
     "height": 30,
-    "task": "fBBbBdBBdBa1bBaBBa11d2d1c3a3b2d2b1e0b1bBeBaBdBBhBf1BBeBBdBBBaBBcBd1BfBaBbBc2fBa1e2dBf2eBb3aBcBbBb1bBBb1BaBb2cBb1aB2aBaBBbB21fBcBBb2dBd1dBaBBdBd1BdBaBd2aBdBc2B2BaBcBaBdBa2fB1d2h2b2a1aBa2BBbBBbBBdBb2dBdBc1BbBaBf1cBa0aBdBdB1cB3bBdBc2cB1dBd3aBbBa22d2Ba3bBa1d1d21cBcBd4bB1cB1d0dBaBaBcBfBaBbB1cBdBd1b3dBBbB2bBBBa0aBaBb3hBdBBfBaBdBaBcBaBBB1cBd2aBdBa1d1BdBd13aBdBd2d0b2BcBfBBBbBBaBaB3aBbBc1b1a11bBBb3b2bBcBa1bBe2fBdBeBaBfBc2bBa3fB2d2c11a1BBd2BeBBBfBhB1d2aBe1bBb2eBb1dBb1aBcBd2d2BaBBaBbBaBdBBd2bBBf",
+    "task": "dBjB1fBbBdBaBa3b2eBbBBg1aBa0bBBaB1BaBBc3bBBf2b1g2gBb0a2gB1eBh2f2b2B10c0B1bBh2fBbBe2cBdBBhBBbBaBiBcBaBBbBc0f1h11b2bBgB0c1Bc1g1cB0B0c0bBcBBaBaBaBBa2e1eB0b1dBaBbBBBaBh100g2bBfB1f1jBiBbBBeBhBBc1c11Bc2Be2a20dBBhBBdB1aBe1Bc11Bc0cB1h1e1BbBiBjBfBBf1b2gBBBh2a2BBbBaBd1bB1e1eBaBBa4a1a11cBbBcBBBBc1g3cBBcB2gBb0bBBhBfBc1bBBa0c0i0aBbB1h01d1c0eBbBf0hBb1BBcBBBBb0f2hBe1Bg1a1bBgBgBb2fBBb2cB1a01Ba11b1a0aBg2BbBeBbBa1aBd0bBfBBj2d",
     "puzzleID": "9761377"
   },
   {
@@ -4128,7 +4128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9479707",
     "width": 30,
     "height": 30,
-    "task": "1cBc11dBa2BdBaBb3a2d2dBdBbBa3eBBa3fBdBeBe1c1dBdBa2d2dBaB2B2cBbBa2aBb1aBa2bBaBeBcB1eBeBbBBBBBcBcBdBcBd2cBe3eB1a1f1b1bBa2bBc2bBaBdBa4bBBBd2eBaBc1c2Ba3aBeBbBc2dBBdBdBd1aBe2cBeBf2a2dB3dBaBBfB1c1cBc2b4bBaBBb3bBBeBdBB2dB1e1dBc2aBaBaBdBf2dBBdB0d12dBBd2fBdBaBaBaBcBd2e1Bd3BBdBe21b1bB3aBb2b3cBcBcBBfBBaBd2Bd0a1fBe1cBeBaBd2d2dBBdBc1bBeBa2a13c2cBa3eBdB2Bb3a1dBa2bBcBbBa2bBb2f2aBBeBeBc2dBc1dBc1cBBB1Bb2eBeBBcBe2aBb2aBa1bBa1a1bBcBBB2aBdBd0a1dBdBcBe3eBd1fBaBBeBa2b2d0dBdBa2b3aBdBBaBdBBc2c1",
+    "task": "BaBdBi1gBbBbBBb0a1eBfBc2Ba0d0aBg1f3e1bBb1Bb1c00iBBk0i2g2fBBcBjB1bBdBa1cBBBa1g2aBBaBBh2fBaBBa11bBBgBcBBg2BfBiBb0k1BdBg2Ba1lBB11cBb1dBd01c1eBg0b1BBf1i2d1Bg1a2cBhBBcBBaBaBeBa3d1fBBb1b4aBd1d3bBBb2dBdBaBb3bBBf1dBa3e0aBaBBcBBhBc3aBgBBdBiBf0BBb3g0e0c10dBd2b0cBBB1l2aBBg2dBBk1bBiBf1BgB0c1g1Bb2BaBBa1fBhBBaBBa1gBa2BBc1a0d1b00j0cB1f0gBiBkBBiB1cBb2Bb3bBe4fBgBaBdBaBBc3f1e3a3bB3bBb2gBiBdBaB",
     "puzzleID": "9479707"
   },
   {
@@ -4138,7 +4138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #9198037",
     "width": 30,
     "height": 30,
-    "task": "a1dB1d2Bd2dBcBBeB2dBdBd1Bb1a2a1gBeBd1d3BeBd1fBcBBBBBdBBcBBa2BBBb1Bd2d2cBg3dB1d1Bc1eB0kBb1bBdBc1B1bBa3f2cBBaBdBbBdBa3f3aBBcBa3dB2cBBc2BbBBBa2aBeB1eBBdBbBcBcBa3bBbBaBf1bBbBdBbBd2cBaBbBa12g21cBeBa2c2fBbBdBdBBbBaBaBBcBcBb3a2d2a3bBeBb3aB11BaBBaBBBBa1bBeBb2a3dBaBbBcBcB1aBa2b1BdBdBbBfBcBaBeBc21g21a1b1aBc3dBb3dBbBbBf2aBbBb2aBcBc1bBdBBe1Be1aBaBB1b2Bc3Bc2Bd1aBcBBaBfBa3d2bBd1aB2c1fBaBbBBBc1dBb1b1kBBeBc1Bd2BdBg3cBdBd2BbBBB2a3Bc2BdB2BBBc1fBdBeBBd2d1e2g2a2aBbB1dBd2dB2eBBc1d1dBBd1BdBa",
+    "task": "gBh1iB1c1BBBa2f1i0aBa1d00BhBg0bBcBhB1f2BB1hBa0b2cBBd1BBeBBe2aBg0Bb1Bc2bBBBiBBBc0BhBbBg11BdBBBcBc3b111eBf3bBBBB0fBaBfBgBjB0c1aBb11cBd4hBaBBbBb2BkBBBf3h1mBfB2BgBaBBa3gBhBBg1a1c2gBa1BBBBa3a1b1bBaBbBaBb0b2a2aBBBBBaBg3cBaBgB1h0gBaB1aBgBBBf0mBhBfB1BkB1b1bBBa2hBd0cB3b0aBc0Bj1g2fBaBfB0BB2bBfBeB1Bb0cBcBBBd3B2gBbBhBBcBBBiBBBb2c22bB0gBaBe11eB2BdB1c0bBaBhB1BBf10h0cBbBgBhB01dBa0a1iBfBa1BBBcBBi2h1g",
     "puzzleID": "9198037"
   },
   {
@@ -4148,7 +4148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Daily 30x30 #8916367",
     "width": 30,
     "height": 30,
-    "task": "dBb1Bd2dBBdBcBeBd1cBf2dB2e2c2d1aBb2dB1BaBdBdBdBcBaBdBeB2B1Ba1B1b1cBbBb3aBd1BfBBdBd2BBBaBcBd1b2b1b2aB1dBdBbB2aBaBe1fBdBd2dBaBcBbBBaBBfBeBb3a2a1aBe1c3aBbBa2bBd3BbBBa2c1aBbBa4bBb3dBhBdBe2f1BaBc1dBdBb1BeBBc1B1eBb2BaBa2cBa2d1dBa0a1dBe1BBd1cBb2BBd2BBb3cBd2BBe2dBa3aBdBdBaBc2a2aBBb2eBBBcBBe3Bb2d1d2cBaBBf2eBdBhBd2b1bBaBb2a2c1aB2bBBd3b2aBbBaBc1e2aBaBa3bBeBf11aBBb2c2aBdBd1d2fBeBaBaBBbBd1dBBa3bBbBbBdBc1aBBBBd1dB1fBBdBaBbBb2c1bBBBaBB1BBe1d1aBcBd2dBd2aBBBdBbBaBdBc2e1Bd4fBc3dBe1cBdB1dBd2Bb1d",
+    "task": "dBbBBf1BgBl1a2j2e2kBBh1Bg0e2bBBBBhBj0cB2gBc3BBBb1dBi1jBa3b1dBi1gBd3c1cBa3cBa1bBBa1BcBbBBa1g2fBcBc2dBa00BfBa1cB1a3bBaBBjB2a0g2bBa1hBd1aBBBBfBbBB0c1dBa1Bb0iBBbBBcBdBbBcBb0a1cBb0Bj4fBaBBaBaBBa1BBgBBjBBg0BBa1Ba1a2BaBf3jB0b2cBaBb3cBbBdBcBBbBBiBbBBa3d1cBBBbBfB1B0aBd2hBa3bBgBa1Bj0Ba0b4aB0cBaBfBBBaBdBcBcBfBg2aBBb2cBBaBBbBa1c3aBcBcBd1gBi1d3b0a2jBiBd4bBBBBc2gB0c1jBh1BB2bBe3gBBh1Bk2eBjBaBlBg2Bf2Bb2d",
     "puzzleID": "8916367"
   },
   {
@@ -4158,7 +4158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #8634697",
     "width": 30,
     "height": 40,
-    "task": "Bd2dBf1cBBb2jB1eB1BaBaBBaB1BcBa2dBb2dBd2dBaBi2bBeBcBa2dBBBa3a1bBa2bBa3bBa1b2fBfBB1aBb3a3a2fBdBaBc3b1a2c2c2aBaBbBa2d1c3dBfBaBe1b3g2bBd1B2Bd2a2b3a2b1cBa0aBBeBBd3d2d0c2Be1cBaBdBdB1aBbBa2Bb1BBd2BBb2aBb2d2b3fBeBbBbBa2gBd1c2BBa2cBbBe1bBa2b1bB2aBd2BbBBBiBdBbBaBbBBc2dB2aBb2a3bBc3b2aBaBBBd2e2BBdBd2eBdBa1eBbBaBf2dBa2cB1B2a2a3e1a1aBa1a2bBbBdBBd3bBb2aBaBaBa2e1aBaBBBBcBaBd2fBaBbBeBaBdBe3d1d3B2e2d21BaBa3bBcBb3a2b1a2BdBcBBb3a2bBdBiBB2bB2d2aB2b2bBaBbBeBbBcBaBBBc2dBg1aBbBbBeBf2b2d3bBaBb1B1dBB2bBBa2bBaB2dBdBaBc1eB2cBdBd3d1BeBBaBaBc2bBa2b3a2dB1BBd2bBgBb2e1a1fBdBc2d1a2b1aBa2c2c2a2b3c3a2dBf3a2a2b2a1B2f1fBb1aBb3a1bBa2b1a1aBBBdBaBcBeBbBiBaBd2dBd0b2d1a2cB1BaBBaBaB1BeB2jBbBBc1fBdBdB",
+    "task": "aBBg1hBg2dBaBj2bBBB1B0Bg1a1fB1cB3b0d1hBb1BB10fBgBiBa1e1aBb4bBdBiB0gBf0b3jB1hBeB0jBhBB2BBdBc01d3a1a1a1cBcBBBb01dBcBbBg1a1eBcB0b13aBe1gBa3fBe3bBdB1BgBBc0Bh1aBdB2BbBcBcBBg1iBb1Ba3dB1c1g1hBbBg1aBaBg1hBBg1a0b2g1c1b1Ba0bBdBiBb1eBBaBBm2aBc1aBB1b2gBcBBhBbBh1bBa4d2a0b1hBb2hBBc0g1b1BBaBcBa1m0BaBBeBbBiBdBbBaB1bBcBgBb1a0g2Bh1g2aBaBgBb0h2gBc10dBa0Bb1i1gBBc2c1bBBBdBaBh00cBBgB01dBb2eBf1aBg1e1a12b00cBe4aBgBbBcBd0Bb2B0cBc0aBaBa3dBBcBdBB1BBhBjBBeBhB1j3b1fBg1Bi4d2bBbBa0eBa3i3g3f21BBBbBhBdBbB1cBBfBaBg10BBBBBb2j2aBdBg1h1g01a",
     "puzzleID": "8634697"
   },
   {
@@ -4168,7 +4168,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #8353027",
     "width": 30,
     "height": 40,
-    "task": "Bc2a1a1d1cBaB1cB2b2e1fBe3eBcBa3aBdBdBf2dBBc2f2a2dBb1BBBc2eBeBcBaBcBaBd2d2c1cBcB1b2BcBa2dB1f12c1b2eBBaBa3BaBd1b2cBBa3a2b2e2dBj1Bd3bBaBe3bBBBbBbBeBb3d2c2a2BcB3dBB2eBc2a2cBaB2gBd1dBdBaBc1BaBd3aBb2cBd3BBdBBcBb3a2b3a2eB2aBaBe2hBdBBcBd2a2b2aBbB1Bd2dB2dBBcBe3BdBfBeBdBd3d3aBBa2cBaB3aBb2BbBB2eBdBa2aB1d2e2a2a2aBa1BaBaBcBeBaBdBdBbBdBdBa2eBcBaBaB2a2aBa2aBeBdB1a1a2d2eBBBb12bBaBBaBcBaBBaBdBdBd1eBfBdB2eBcBBd1Bd2dBBBbBaBb2a2dBc1Bd1h2eBa1a1BeBa3b3a2bBc2Bd1BBd1c3b2a4d2a2BcBaBd2d1d2gBBa2cBa3cBeBBBdBBcBBa4c2dBbBeBbBb2BBbBe2aBb3d1Bj2d1eBb3aBaB2cBbBd2a2BaBa1BeBb2cB1fBBd2aBc2BbBBcBc1c1dBd1a3cBa3cBeBe1cB1BBbBd2aBf3c1BdBfBd2d3a3a2c1eBe2fBe2b21cBBaBcBdBa2a1cB",
+    "task": "cBi0g2cBBe2g1b0aBdBBg1d1hBf1b1oBcBe2Bg2BcBg1B0cBaB0f2d3e1aBaBc2gBbBBhBdBiBeBa1BbBB0a1c3c110b0e2j1gBfBB1aBi2fBBBe0bBBBBd2f1bBaBa1a2cBc11dBeBb0dBbBhBcBd2bBeBc3qBgBa1iBa2BBh3a3bBBeBaBcB0aBbBBeBBbBBB1g4eB1hBcBa1f4c3cB0fBaB1aBbB2cBiBBeBBBa2aBeBBdBb1h0c0iBd2iBcBh1bBdB0eBaBaBBBe1BiBc2BbBa2Ba3fB2cBcBf3aBcBhB1e1gBBB0bBBeBBbBa2Bc1aBeBBb1aBhBB1a0i3a1g2qBc0e0bBdBcBhBbBd1bBe0d1BcBcBa0aBaBbBf0d1B12b1eBBBf2iBaBB1fBg0j1eBb10Bc1c2aBBBb02aBeBiBdBhBBb1g2c2a3a1eBdBf1BaBcBBBgBc21gB1eBcBo1bBfBh3d2gB1d1aBb2g1eBBc1g1i0c",
     "puzzleID": "8353027"
   },
   {
@@ -4178,7 +4178,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #8071357",
     "width": 30,
     "height": 40,
-    "task": "dBd0dBBBf1a1a2aBa3d2d1dBBe2bBe2eBd1f1Bc1BBf2f2a1b2aBa1bBd3a1a3b2eBd1eBBaB1hBaBa1BaBbBc2dBd1aBaBBaBBdB3dBe3cBcBd1dBa3bBcBa2cBf2bBBBbBa1e1fBaB1d2e2dB2d1aBbBfBe2b2d3BBdBBd2dBdBcBdB3eBcBB2bB3a3aBa2dB1BaBBe31eBa3bBBdBe2aBBB3gB2f2dBd2h1BcBaBb3a21dBBe2eBBaBd3d1d1aBcBb11b2aBaBaBa3d2dBb3aBB2a0e1b1eBbBbBB3cBbBcBaBdB2c2BcBbBf2b1cB0c2BdBa2cBbBcBBBbBbBeBb2eBa31Ba3b2dBd4a3a3aBaBbBBbBcBa2d1d4d2aB1eBe12dB1a3bBaBcB1h1dBdBf2BgB1BBaBeBdBBb3aBe1BeB2aBB2dBa1a4a2Bb21BcBe1Bd1cBdBdBd02dBB2dBbBe1fBb3aBd21dBe2d2Ba2fBe1a2bBB1b2fBcBaBc2bBaBdBdBc2cBe3dBBdBBaBBaBaBdBdBc1b0aB1a1a2hBBaB2eBd1eBb3aBa3d2b2a2a1b2a1f2f2B1c1BfBdBe2e3bBeBBdBd1d3aBa2a3aBf0B1d1dBd",
+    "task": "gBg1g1Bi1aBf2BBBB1dB1d1c1BB0g2gBBeBBh2fBg2c1B12bBh1aBf1eBBeBd0g1B1aBd11b1d1aBBBgBh0jBBaBBgBBiB1fBBa01g1bBB0jB2i2dBBa0cBjBfBe2dBaBh11bBb3hBcB1Ba2jBdBcBBgB1BBb1fBbBdBaBa1iBBBBbB1aBdBd0kBd1c0cBc1i1aBcBa0gBe3hBBd01b2c1B1c2gBa0b2j0fBB1dB1bBcBcB0e0Ba3a00a1a1BeB1cBcBb1BdB1BfBj0bBa1g1cBB1c3bB0d1BhBeBgBaBcBa2iBc1c3cBd2k4dBd3aB1bBBB2i3aBaBdBbBfBbBBBBgB0cBd0j0aBBBc0h1b2b10h1aBdBeBf0jBcBaBBd1i2BjB01bBg1Ba3BfB2iB1gB3aBBj1h0gBBBa1dBb1Bd1a1B0g2dBeBBeBf1a1h1bB1B1c2g1f2hBBeBBgBgBBB2c2dBBdBBB1B0fBa1iB1g1gBg",
     "puzzleID": "8071357"
   },
   {
@@ -4188,7 +4188,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #7789687",
     "width": 30,
     "height": 40,
-    "task": "Ba2fB2d1dBaBBd1eBd3dBdBe1a2c2d1d0d1aBb4bBdBdBfBe1d3a3a1bBd1BaBaBBBBa1dBaBc2b2aBaBcBaBb21b0dBaBeBb1BBf2b2cBd1BBd2fBdBd011aBBb2b21b1b3a3dBdBdBd2b11a1b3aBb2BbBaBb2e1Bi2BB2b2c2a1aBBd1c1aBBBdBc2a3aBe1d1eBd2BBcB2dBBaBBaBaB3dBBdBe1cBeBa1a21Ba2eBb2aBBa3e2iBaBBBbBaBeBBa3b2gBBB2dBBBcBaBdBj2a4a2dBdBdBBeBbBBd3cB1e1a2cBa2c2bBd3d2a21eBBdB2eBBaBd1d1b2c1aBc2aBeB1c2dB1b1e11dBdBd3aBaBjBdBa1cBBBdBBBBgBb2aB1eBaBbBB1a1i3e2aB2a2bBeBaB1Ba1aBeBc2eBdB2d2BaBaBBaBBd3BcBB1d2eBd3e3a2a1cBdBB2a2cBdB2a3a3cBb2BB2iBBe3bBa1bB2bBa2bBaB3bBdBdBdBdBaBbBb2BbBb1BaBBBd2d1f2dBBBd1cBb3fB1Bb2e1aBdBbB2bBa3c1a1aBbBc2a1d3aBBBBaBaBBdBb1aBa1d1eBf1dBd2bBb2a1d1d3d1cBa1e2dBdBdBe2dB2a2dBd11f2aB",
+    "task": "bB1gBeBaBb1g0B0gBbB1fBe1aBBf2BBBBh0g0a0aB1gBg1Bb3a1aBeBg1gBhBbBe2hBa0cBi3eBgBBc2Bb0gB2a2d11a0g2aBBBfBgBaBa0iB1Bc1BBBBeBaBb1dBfBf2d3bBBf10bBBb10BgBiBBBd02b0a1Ba1dBBBbBdBBf2c2g1d1BcBbBbBjBhBB2aB1b2Ba2i1d1cBa0BBgBj1cBhBkBBBa0c01cBBBBfBl1cBcBg1bBa1c0b1hBB0fBa1bBa0fBB1hBb1c1a1b1g1cBcBl1f0BBBc02c3aBB0kBhBcBj0gB1Ba2c2d1iBaBBb1BaBBBh1j1b3b0cBBd0g3c2f00d1b11Bd0a2BaBb10dB01i2gBB1bBBbBBfB1bBdBfBf1d2bBaBeB10BBc0B1i3aBaBgBf1BBaBg2aB1d1aB0g1b0BcBBg1eBiBc2aBh2e3bBh1gBgBe1a1a0b0Bg1gB0aBa0gBhBBB10fB0aBe1fB2bBgBB0gBbBa1eBg2Bb",
     "puzzleID": "7789687"
   },
   {
@@ -4198,7 +4198,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #7508017",
     "width": 30,
     "height": 40,
-    "task": "1d1fBcB1dBd2b1c1BBdBBB1d1a0b2c3eBd1e1c2cBa1a3g2f2aBBd2BdBe2aBe1fBd1aBBB2a2a2bBcBc3e1fBd2a2Bb1BB1a2a10d1a1f1e1fBd1a2b2a2aBhBc2dBf3a2dB1BBc1Bd2dBfBa1b1c1c1dB11bBB2dBBb2BdBa0d2d1Bc2aB1eBb1Bc1cBdBBaBa3dBaBbBbBa1a2bBfBc2fB2eBb3dBc1d2cBgBdBb1a1eBbB2a2d1b1f1dBeBb2d1Bb1f2BBd1aBaBd2b2aBaBbBaB2d12b1aBb1dBcBa02BdBd1dBe3bBe2dBd1dBBBa2c1dBbBa2b2Bd11aBb2aBaBbBdBa1aBdB11fBbBBd2b0e2dBfBbBd1aBBb1e0a2bBd1g1cBdBcBdBb2eB3fBc3fBb1aBa2b1b3a1dBa3a2BdBc1c1Bb1e2BaBcBBdBdBaBdBBb3BdBBBb1B1d0c2c1b3aBfBdBdBBcB1BBd2a4fBd1c1h2a2a3bBaBd2fBeBfBaBdBBa2a2BB2bBBa1dBf2e2c1cBbBaBa3BB2a1d2fBeBa2eBdB2dBBa3f2g1aBaBc2c1e2d2e1c1bBa1d1BBBdBBBc2b2dBd1BcBf2dB",
+    "task": "aBiBaBaBj0d3e2d2B3g1oBdBe0d1bBiBb1iBg1BbB11d0g2b1Ba2eBbBBg2fBaBcBa0Ba1cBeBBcBBBdB2BaBdBb1eBd0fBb2j1a1gBf1aBiBb2d0dBg1eBdBaBb1g1q2gBh3Ba1g1aBbB0BfBbBBaBf1a0gB0aBbBa2BaBd1cBe1b1d1aBbBBBf1c11BbBBgBbBa0l3bBd1b2h2bBeBa3aBB0jBBBfBaBBa2dBe3fBfB3cBcBBB1b1aBgBfBg3aBb0BB0c2c01f0f2eBd1aBBa1fBBBj0BBaBaBe3bBh1b0d1bBlBaBbBg21bBB2c1f11BbBa2dBbBeBc1dBaB1aBb2aBBgBaBfBaBBb0f1B0b0a0gBaB0hBg3qBg1bBaBdBe1g0d0dBb3iBaBfBgBa1jBb1fBd1e1bBd3a3B1d11Bc1BeBcBaB2a4cBaBfBgB1bBeBa2Bb2gBd1BBb1Bg2iBb4i2b1d2e1dBo1gBB3d2e2dBjBaBaBiBa",
     "puzzleID": "7508017"
   },
   {
@@ -4208,7 +4208,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #7226347",
     "width": 30,
     "height": 40,
-    "task": "f1c1eBd2dBaBdBd3f2a3d2a1Bb2fBBBfBa3a3BBdB1bB2fBfBb2a2aBeBa2BaBaBd2c2aBb2dBBiBf1eBd2dBc1bBa3BBcBa2cBb3fBc2b3aBb1a1dBaB2d2Bf2b2Bf3aBeBB2e1d3c2bB2dB2c2cBa1d2cBbBa2Bc1bBdBBf2eBcB1bBfBb2cBc2d2dB2Bb3fBb2aBaBaBb3aBcBc2a2BdBaBbBdBBbBf1dBcBBa2dBbBd1aBeBc2BfBBa1Bd1BeBB2bBBBdBdBc1aBaB2aBaBdBc1cBa3dBf2eBa3d21dBBdBdBb3aBdBd2d2a1b2dBdBBd1BdBa2eBfBd2aBcBcBdBaBa22aBaBcBd2d1B1bBBBeB2dBBa21fBBc2e2a2dBbBdBa11cBdBf1bB3dBbBaBdB1aBcBcBaBb3a3a1aBb1f1bBBBdBd3cBcBb3fBbB1c3eBf1Bd1b2cBBa3b2cBd1aBcBc2Bd12bBcBd1e1BBe2aBfBBb3fBBd2Ba2d2aBbBaBb2cBf3bBc2aBc1B2aBb2c2d2d2e0fBiBBd3bBa2c1dBa2aB1aBeBaBa3bBfBf2BbBBd1B2a3aBfBBBfBbBBa1d2aBf3d2d2aBd2dBe1cBf",
+    "task": "bBB1hBhBfBdBgBBe4cBb1j3d0gBBb3aBaBc2Bg1Bc0gBa2eBBBBBBaBc2aBaBBfBe1eBdBjBfB1aBaBa0gBg2fBb2c0Bd00fBBa1lBb2aBBg11bB00jBBBa0B0fBg2hBg2cBBc1B1Bd0b02a2fBc0hBb1B0BBcBBd1a1BaB0hBBg0gBf1a1a2a3c00bBBBBa10gBfBfBa1f00c2aB2d01f2aBh0aBbBdBBjBb1cBaBb1BBaBB1kBb11j10c1g1a2b0iBa1hBaBi1bBa1g0cBBjBBb1kBB0a2BBbBa2c0bBj0BdBb3aBhBa2fBBdB0aBcB1fBa0fBf0gBBa0B11b1Bc2aBa3a0fBgBgB1h0BaBBaBd21cB00BBbBhBc1fBa11b1dBBBBcB1c0gBhBgBf1BBaB1Bj120b0BgBBa1b1lBaB1f10dBBcBb1f1g2gBa1a2aBBfBj0d0e2e1fB2aBa0cBaBBB0BBeBaBg2cBBg1Bc1aBa3b01gBd3jBbBcBeB0gBd2f1hBh1BBb",
     "puzzleID": "7226347"
   },
   {
@@ -4218,7 +4218,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #6944677",
     "width": 30,
     "height": 40,
-    "task": "d2d1d1cBBe1hBeBfBd21bBaB1a2d3e1fBdBdB2dBcBd2b4bBc1Ba1bBdBBaBBaBa4aBeBcBeBBBbBBaBaBdBbBcBd2b1Ba2aBc2BeB2cBB1cB2a2bBd2dBd3cB2a3c2dBd2dBcBBBa1a3iBa3cBBBaBa2b1eBBBbBf2fBBcBeBeB1Ba3b2c2d1cBd1aBb1e1d1BBd2cB3dBB1b1dBBbBdBcBb20cBdB2cBBb2a2aBaBdBiBdBdBdBc0b2dBBaBb1a2a3dB2a2dBaBBb1aBaBaBbB2dBBa2B2f1dBaBcBBbBa1b2eBaBBa1Bd2d2bBd2bBa2jBa2b2dBb1dBdB2a31aBeBb2aBbBBcBaBd2fBB3aB2d3BbBaBa1a2b12a3dBa22d3a2aBbBaB2dBb3cBdBdBdBiBdBaBa1a3bBBc2BdBc2BbBcBd2bBBd3b01Bd1BcBd1BBd2eBbBa3d2c1dBc4bBaBBBe2eBcBBf4fBbBBBeBb2aBaBBBc2aBi3a2aB1Bc1dBd2d1c2a2Bc1d1d1d1b1a2BcBBBcBBe1BcBa1a21b1dBc2bBd1aBaBBbB0BeBcBeBa1a1a1BaBBdBb2a12cBb1b2dBcBdBBdBdBf1e2d1a11a2bB3d1fBe1hBeB1cBd2d2d",
+    "task": "gBjBh0iBBf2bBc10h1dBB1f11B2B0dBi3iBBf0BBb1b1cB2aBb2d1h0h2dBa1fBa1jBa2aBd2cBc2e1BBdBa1bBfBa1BaBBaBd2e0eBhBBBg2aBh0cBd2gB1BaBB0BdBbBbBe1bBfBg1a1BaBB2cBd1b3a2a1fBb1BBd2hBBhBc1Bj1kB1Ba3i1aBcBa3b2cBa0a2gBBd1bBbBb3dBiBBe0hBeBi2g0f3bBdB2cBaBBBhBe01cBd1a2BgBfBg1Ba2d1cB2eBhBBBaBc0Bd1b1f1g3iBe2hBeBBiBdBb1b3bBdBBg3a1aBc3b0aBc0a1i2aB10k2j1Bc1hBBhBdBB1bBfBaBa0b0dBcB1BaBBa1gBf1b0eBbBbBdB2BBaBBBg0d0cBh1a3gBBBh1e0e3dBaBBaB1aBfBb1aBdBB1eBc0c2dBa2aBj1a0fBa3dBh0h3dBbBaBBc1b1bBBBfBBi3i1dBB1BBBf2BBd0hB2cBbBfBBiBh1jBg",
     "puzzleID": "6944677"
   },
   {
@@ -4228,7 +4228,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #6663007",
     "width": 30,
     "height": 40,
-    "task": "aBBdB2dBb2dBaBc2hBBa3BBBe1d2bBh1d2e1BdB1e2b2b2bBfBd2d2dBBc1Bb2aB2d2BeBdBc1BdBd11cBbBd2BBb2dBb1BBBdBa2e2eBc1dBdBbBB2aB1dBfBaBBdBb1a2c2a2d2d1Ba11fBaBe2a2bBa3a2BcBBdBBfBdBbBfBfBd1dBbBhBa2aBb3a2dB2c2Ba4cBa2Bf2B2b2a1b1a2a1c2dBBdBaBBd1c2bBa2Ba2a3cBeBb1aBbBdBg31d2bBeB1eB1BbBfBBeBeBcBfBaBd1d0Bd3BBaBB1c1c2aBd3dBBcBaBe1BeBa1c21dBd3a1cBc2B1a1BBdB1dBdBaBf3cBe1eBBf2b1BBeBBeBb1dB2gBd1b2aBb2eBc2a2aBBaBbBcBdBBaBd1Bd1cBaBaBb1a1bBB2fBBaBcBaB1cBBd2a3bBa1aBhBbBdBd2fBf2bBd1f2BdBBcBBa3a2bBa2eBa3fBBaB2d2d2a3cBaBbBdB1a2fBdBBaBBBbBd1dBc1e1eBa3d11BBb2dBbBBBd1bBcBBdBdBBcBd2e1BdBBaBb2Bc21d2d1d2fBb2b2b2e1Bd2BeBdBh0b1d3e1B11aBBh1cBaBd1bBdBBd21a",
+    "task": "gBg2gBmBbBc3cB1BaBBbBaB1f2aB10bBbB10e1b1l2b1a0Bh0d1Bf2bBaBa1BjBg0BdBjBa0aBBhBd1jBkBb0gBe01h02a1cB1d1dBBd2dBBc0f1aBdBBBf3aBbBBj1aBbBBgBiBBfB3cBBcBaBaBcB0aBg1BaBBgBBa1Bh1bB0BBBeB20e1fBdBg2c1bBbBg4bBBcBf20eBhBi2g0hBd1gBfBBc00bBaBb1Bh1cBb1cB0BbBj1BB0BcBd1cB0B10jBbB0BcBbBc3h10b1a1bB1cB1fBg1dBh1g1iBhBeBBf3cB1bBgBbBb0c1gBd2fBe01BeBBBBBb1h0Ba0Bg0BaB1gBa02c1aBaBc00cBBfBBiBgBBbBa2j2BbBa2fBBBdBa1fBc00d0dB1dBd1Bc1aB1h2Be0g0bBk0j2d1h21aBa1jBdBBgBjBBa2aBb0f1BdBhBBaBbBl0b0eB1BbBb01Ba1fBBaBbB1aB10c3c0bBm1gBg1g",
     "puzzleID": "6663007"
   },
   {
@@ -4238,7 +4238,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #6381337",
     "width": 30,
     "height": 40,
-    "task": "eBdBd2aBaBdBe1e1B1e2d2aB2c2a3bBf0dBb2a3Bc2bBb3a21d2dBb2d1dBgBaBbB3cBBcB0e1BBfBaBc3bB2bBbBc3e1c2f2a2d21b1dBaBe2dBBe2a2cBBc1b1BBf1a1bBeBbBi2bBdBc1dBb2a1i1bBeBeBa3aBBb2BcBc2BcBBbBBBBeBBBeBBc2B1bBdBbBBbBBc2B2b1BfB2bBc1BbBBd2fBaBd3a2bBb2d1c3a1bBd3BdBe2a2hBe3dBaBdBc2BdBe22d1d2b1eB2bBdBBd1dBb2b2h2dBdBBB2bBBBB2B1dBBBBBB2bBBBBdBd3h1bBb3d2dBBd2b11eBb4d2dBBeBdBBc2dBa1d2eBhBa3e2dBBdBb2a2c2d3bBb3aBdBa3fBdBBbB1cBb1BfBBbBB2cBBbBBbBd1bBBBc2BeB1BeBB11bB1cB2c3cBBbB2a3aBeBeBbBiBa3bBdBc1dBb2iBbBeBb1a2fB11b2cBBcBa2eBBd1eBaBd2bB1dBa1f2cBeBc2bBbBBbBcBaBf2BBe2Bc2Bc12bBaBg3d2d3bBd4d11aBb3b2cB2a2bBd3fBb1aBc3Ba2dBeB2BeBeBdBaBaBd2d2e",
+    "task": "aBb1fBBf1eBhBcBbBh0b4b1g0g21h3a3bBaBa0hBbBa0b2dBaBm1gBBi1j0bBbBaBd3dBc11gBbBbBiBd0eB1aBBb0b3gB1c0aBbBBfBgBb0BBf4b1bB0gBBBg3e3d1fBgBBkBg2d3bB1bBBBgBeBBBa2e0dBBd1bBB1BbBgBB0a1b1h000b10b0a1BcBh100fBa0bBh1Ba2bB1aBb1BbBdBgBaBiBBaB0c0Bh1a1cBdBaBd0jBf1aBBBg2g3hBBh1gBgBBBaBf0jBd1a0d1cBa1hB1cBBaBBiBaBgBdBbB1b2aBBb0aBBh0b0aBf0BBh1c10a0bBBb0BBh1bBa110g0b11B1bBdBBdBe1a1B1eBgBB3bBBb3dBgBk1Bg0f0d3e1g1BBgB1bBbBfBB1bBgBfB1bBaBcB2gBbBbB0aB0e2dBi0bBb1g1Bc0dBdBaBb0bBj1i1Bg3mBa1d1b1aBb3hBaBa4bBaBhB1gBgBb3b1h1b1c1h0e0f2BfBbBa",
     "puzzleID": "6381337"
   },
   {
@@ -4248,7 +4248,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #6099667",
     "width": 30,
     "height": 40,
-    "task": "BfBc2dBe1b2b1fBd2d1BaBd2dBe21d2aBd1cBdBcBcBd2dB2b2e1b3a2b2BBBBa3aBaB1d12b1e3aBc2b2bBBdBbBdBeBBBcBaBdBc1aBB1a1bBb1BdBe0bBb2aBbBbBd1b1aBc2Be1a3c1dB1fBd2a3bBdBf1dBbBa1Be2fB1c2d2b11bB1fBd3bBdBb4cBBeBBBaBaBBd2a3e2cBaBaBb2c2dBdBaBaBb2BBdB2f1bBBBaB1b1dBa2a2bBd1cB2dB2cBbBa1Ba1d2cBeBe2e0f2BdBdB2f1dBaBb2bBa2dBaBa2aBc2dBdBaBc3aB1BjB12aBc2aBdBd2c1a2aBaBd2a2b1bBa1dBfBBdBdBBfBe2eBeBc1d2a1Ba1b2c11d12cBdBbBaBaBdBbB2aBB1bBfBBd11Bb1aBaBdBd3c1bBaBaBc1e2a1dB1a1aB1BeB2c2bBd2bBdBfB1bB2b3d1c11f1eBBaBbBd1fBdBb1a1dBf2BdBc4aBeBBcBa2bBdBbBb3a3b1b2eBdBBb2bBa2BBaBcBdBa3cBBBe2dBb1d3Bb3b1cBaBeBb1BdB3aBa1aBBBB1b0aBb2e2b1BdBd2c1cBd3cBdBaBd2Be3dBd2aB1dBd2fBb2bBeBd2c1fB",
+    "task": "Bf1e1a0i01b0g0a1aBcBa1hBc0fBgBaBe012e1a2a200c0BbB2a1c1aBbB1cBaBh1a2b1aBBe1dBj1dBa0gBcBe1aBh00g1B1aBaBcB3aBiB1cBf0a1bBaB00eBh1e1aBa1BcBa2e1Bg0h0eBB0dBaBBBcBa1d0aBi0b1d10BdB2g0b0b2bBa2a0BBe2iBbB1eBa0aB0gBgBbBBBcBj1b1a1dB01gBe2cB1dBBe2a10aB1gBbB1Bd1d2bBcB1a0a1b0Ba2aBeBhBgBeB2a3d1g0pBgBd3aBBeBgBh0eBa1aB0bBaBa2Bc0b3dBd1BBbBgBBa11aBe12dB1cBeBgBB0dBa1b0j1cBBBbBgBg01aBaBeB2b0i2eB11aBaBb2bBbBg11dBBBd1b1iBa0d1a1cBB2aBd001eBh0g0Be0a0c11a1aBe1hBe0BBa0bBa2f3cB0iBaBBc2aBa1BBgB0h3a1eBcBg0aBd1j0d1e0Ba0b2aBh1a1c0Bb0a1cBaBBb01c0BBa1aBeB1BeBa0g0f1c0h0aBc0a0a1g1b0BiBa0eBf1",
     "puzzleID": "6099667"
   },
   {
@@ -4258,7 +4258,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #5817997",
     "width": 30,
     "height": 40,
-    "task": "fBBd1dBb1f1bBc2dBa1d11d110f2a2aBd3bBeBd2a2iBd2b1cBBB1bBB1b2aBB3aBfBdBdBd2bBaBe2BBdBaB1cBa2d2b1dBb1e1fBd2aBaBBBc2bBc2b2dB2d2c1b3b2cB2aBbBa1a3bB0bBBc2Bd1dBdBcB1eBBd3aBe1Bb21BdBfBb2bBaBbBbBa1bBcBd3dB1cBcBeBaBdBeBd3c2aBaBBaBe2Ba11cBc1aBdBd2a3aB2fBaBBbBB2a2c3d3e2b2Ba12dBdB3cB2d1i4aBb3eBb1BbBdBdBb2b3aBB0d3dBaBBBeBd2bBdB3d2aBa0a12a2aBaBd21dBb2dBe2B2aBd3dBBBa2b2bBdBd1b1BbBe2bBa3iBdBBc10dBdBBa22b1eBdBcBa2BBbBBa2f1BaBaBdBdBa2c1c1BaB2e2aB2aBa1cBdBeBdBa3e2c1cBBdBd2c3bBa1b3b1aBbBb2fBdBB2bB2eBa0dBBe0BcBdBdBd12cB1bBBb2aBaBbBa2Bc2bBbBc2dBBd2b3cBbBcBB1aBa3dBf3eBb2d2bBd2aBc21a2d21BeBa1b3d2dBd1fBaBBBa1b2BBb2BBBcBbBd2iBaBdBe2b1d2aBaBf1BBdB1d2a2d1cBbBf3bBd2dB1f",
+    "task": "e1BjBBBd2jB0a1gBa2eBc1c3B1BbBf11Bb2bBbBfBf1dBeBaBBb1eBgBa02BBfBa2bBBcBb2f1cBd2c2bB1bBcBaBg1bBcBeBBaBd3aBa1eBeB2bBaBaBBgBhBb2b31k1g1a0dBnBBe1BaBdBBBe2b1d1fBbBBc2e3h2gB0b3a3bBbBc2aBbBd1b2Bd3d2hBhBeBeBc1c0gB0Bb0aBBf2bBdBB1c3c1eBb0m2B3g1b0hBeBb3gBeBaBBdBa1c0gBhBf1hBg2c2aBd1Ba2eBgBbBe0h1bBg2B3m1bBeBcBcBBBdBbBfB0aBb00Bg2cBc1eBeBhBh1d0d1Bb2d1bBaBc2bBbBaBb2Bg0h2eBcBBb1fBd1b1e1B0d2aBBe0BnBd1aBgBkB0bBb2h0gBBa0a2bB2eBe0aBa3d1aBBeBcBb2gBa2cBb1Bb3c0dBcBfBb1cBBbBaBf01BBa3gBe3bBBaBeBd2fBf3b1b2b1B2f2bBB11cBc0eBaBg1aBBj1dBBBjB1e",
     "puzzleID": "5817997"
   },
   {
@@ -4268,7 +4268,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #5536327",
     "width": 30,
     "height": 40,
-    "task": "dBe1d2a2a21dBBBh2d1cBbBa2d1hBdBfBdB2dBb3d2dBBcBdBd0c2a3aB2dBBBB1d2bBBBBb2BBBd2b1cBc1b3aBBc3e2bBaB2b1bBb22bBa1bBaBeBBBBbBBd3a2fBg2fBdBBdBcBe2b21c2bB2aBd1c2b2a21aB2cBdBBdBaBd2cBdBcBBb3aBa1dBbBa3e1cB2a2a2aBbBBa2b2BdBd2bBcBd2dBdBb2b2b30cB2c1eBBd2f2dBb3d2a1bBc3aBfBdBb3bB1dBd2BBaBB2cBB1aBe1Bd12BdB1d3dBbBBdBBc3i2fBdBdBd1fBd3d2d2fBi1c2Bd12bBd1d1BdBBBdBBeBa2B1cBBBa2BBdBdBBb3bBdBf2a3c1b1aBd3bBd2f3dBBeBc1BcB2b2b1b2dBd2d2cBb3dBdB2bBaBBbBaBaBaB1c3e2a3bBdBa3aBbB2cBd1c2dBa2d1Bd2c2BaB1aBb2cBd2aBBbBc2BbBeBc2dB1d2fBgBfBa2dB2bBBBBeBaBbBa2b1BbBb2bBBaBb2e2cBBa2b3cBc0b2d2BB2bBBBBbBdB1BB1d2Ba3aBcBdBdBcBBdBd3b3d2BdBfBdBhBdBa3b2c2d1h2BBd12a2aBd3eBd",
+    "task": "aBBBg3dBb1Bg0jBBa3dBaBc0b2e2a1hBBBgBc3dBbBg0Bf110bBa3cBc2gBBeBc0aBb1b3i1b2cBcBn1b0e2hBbBBaBcB1g2iBa21g3gBa1a2fBeBBaBbBaBc3bBc2a1b10d2bBaBBb01bBdBa3kBBBcBgBd2c1gBd1bB1j1k3BcBBgBiB1bBBaBBdBeBc1fBBfBcBa0dBaBB1e2fBc2aBbBb2b1eBd0c2b1d0fBb0cBeBb2gBBBcBcBbBcBaBBgBb3dBbBa3dBa3b1dBbBgB1a1c1b4cBc1B2gBb2e1c3b0f3dBbBc1dBe1b2b1bBaBcBf0eB00aBd2aBc1fBBf0c1eBd2Ba3Bb01iBgB0cB3kBjBBb0dBg2cBdBgBcBBBk2a1d1bBBbBBa2b0dBBb1a2c0bBc3aBb1aB1eBfBa1aBgBgB0aBi1gBBc2aBBb1hBe1b0n3c1c2b0i2bBbBa3c0eBBg2cBc4aBbBBBfBBgBb1d3cBgBB0hBaBeBb1cBa4dBaBBjBgBBbBd1g101a",
     "puzzleID": "5536327"
   },
   {
@@ -4278,7 +4278,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #5254657",
     "width": 30,
     "height": 40,
-    "task": "d2BBd1b2a2a1cBe1BeB1c1d3eBBaB1Bd1bB2aBb1c1dB1b2e1aBaB2e1dBdBaBdBbBb3dB1b1d3e11cBe3bBcBaBb2a31dBdBb1c2dBe2a2dB1fBb1a3f2b1d2aBdBB2cBaBbBaBbBdBBBc22g1b2Bd2cBd2d2Ba3aBbBbBc2BBB2a2dBkBe2Bb1cBdBaBfBaBd2dBBBdBd0aBBBcBcB2b1a1d2c31e1b3aBBBd1dBb2a3bBaBdBeBdBe2bBdBdBaB2eBd1a1dBb2d1aBBdBBdBBdBdBa2aBcBc2aBcBBb2b1b3cBBc3a1bBaBaBbBc1aBa2cBBc2a1aBcBb2aBa1b2a3cBBc1bBbBbB3cBa2c3c2aBa2d1dB2dB2dB2a1d1bBd2a2dBeB2aBd0dBb2e1dBe1d2a1bBa1b1dBdBBBaBbBe12c2dBaBb2Bc1cB10a1d1d2BBd2dBa1f2aBdBc1b02eBkBd2aBBBB2cBb1bBa3aB1d2d2cBdB1bBg2BcBBBd3bBa1b1aBcBBBdBaBdBbBf1a1bBf1Bd2a2e2d1c2bBdBdB2a2bBa1cBbBe1c12e3dBb1Bd2b2bBd2aBdBdBeB1a1aBeBb2Bd2cBb1aB2bBdBBBaB3e2dBcBBe1Be2cBaBa3bBd1BBd",
+    "task": "e11aBB0g0g1BBf1dBgBBeBBB0a2g0Ba1aBi2aBbBBaBj1Ba4gBgB200BjBBBh2jBb0dBg21kBBbBj1b1c0aBaB1eBcBcBb2Bb1h1BBB1e1BBeBBbBB0k0d01c0bBBaB0b1g0aBd1dB1dBk0BaBbBe0B2cB1c10d1f0bB1BBBdB0iBc0BaBe2gBd3cBd0Bi1mBeBh1a0a2l2bBB1dB11g1dBa2bBf0gBaB0eBaBd11c1BbBa1aBa30fBaBBcBg10c0c02B101c0cB0g0c0BaBfBBaBa2a0b21cBBd0aBeBBaBgBf2bBa2d1gBB1d1BBb1lBa0aBhBeBmBiBBd1c2d2g0e0aB0cBiB1dBBB2Bb0f2dB1cBBc2B0e1bBaBBkBd0BdBdBaBg0b2BaBBbBc1BdBkB11bBBeB01e10B2BhBbB1b2cBc0eB1a2aBcBb2j1bBBk1BgBd1bBj2h1B1jB1BB1gBgBaBBjBa1BbBaBi2a2a11g1aBB12eBBgBd1fBBBg1gBBBaB1e",
     "puzzleID": "5254657"
   },
   {
@@ -4288,7 +4288,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #4972987",
     "width": 30,
     "height": 40,
-    "task": "aBa3b1dBdBd1bBaBBg1d3d2a0dB1d2e2d3dBe2bBa3cB1eBd1bBd1fBe2dBBBcBb3aBBb2cBc12aBBa21eBa2dBBd2a2eBBc0BBBa3aBc1f3bBfBcBe0eBBc1BcBdBb1d2eBd1g1a1cBaBaBb0a2Bc2aBc11cBbBa2dBd2dBb2a3b1dBBfBa0b2dBa1BcBb1d2aBe1a2b0aBbB2e1Bd2fBb2c1BdBdBdBbBa1e2aBeBa2BBaBbBc3d1dBBdBBdBa21Be1cBBdBc1dBdBb2c0BBfBaBd2bBa2bB3aBdBd3aB3aBb1BdBf3dBaBBd2Bd1Ba1d3fBdB1bBaB1a2dBd2a3Bb2a2b1dBaBfBB1cBb1dBdBc3dBBcBeBB2aBdB1d21d3d2c0b2a1B2a1eBaBeBa2b0dBdBd1BcBb1f2dBBeBBbBa3bBaBe2a1d1b3cBBaBdBb3aBfBBdBb2aBb2d1dBdBa1bBcBBcBaBcB1a1bBa2aBc2a1g2d2eBdBb2dBc12c12e2eBc2fBb1fBc4a3aBBBBc3BeBa1dBBd3aBeB2a11aB1c1cBbBBaBbBc2BBd2eBfBdBb0dBe1Bc1aBb2e3d2dBe1dBBd1a2dBdBgBBa1b1dBd1d2b2aBa",
+    "task": "1iBfBBc1Be10aB00g2eBe30l2g00aBB1c21cBa1b0cB0iBaBBeBg2a2gBjBh1j3i1a0B1bBBd1g2g0hBcB1aB0b1BBd0b1aBiB01aBd3bBeBc1g0bBa1b3aBd1fBfB1d1BBaBa01b1BBd1a01gBBBb2eBi1B1h1BfBeBhBg01aB0b1BdBc1a0d1c1eBcBBc3a0dB0hBbBcBBcBaBf2cBBaBe0B0m2cBBb2g0cBa0a0e0BbBBaBB2f1cBbBeB1dBaBdBgB3a2b1a20gBdBaBd2Be1b1c1fB11aBBbBBe1a0a1c0gBbBBc1mBB3eBa11c2fBa1c0Bc3bBh03dBa2cBBc3e0c0d3a1c0dBBbBBaB0g1hBe1f1Bh1B1iBeBbBBBgB1aBd1B0b00a3aBBBd0BfBfBdBa3b1a0bBg2c0e2bBdBa0B1iBaBb2dB12bBBa1BcBhBgBgBdB1bB1Ba2iBj0hBj1g2a1gBeB2aBiBBc1bBa1c30cBB2a0Bg0l1BeBe3gB1Ba10eB1cBBfBiB",
     "puzzleID": "4972987"
   },
   {
@@ -4298,7 +4298,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #4691317",
     "width": 30,
     "height": 40,
-    "task": "a2e2cBBaBd2c1d1BdBe1dBdBbBd2eBdBbBdBb1aBBaBa1fB1d2d2dB1c2Bc1aBaBaB1BBaBa2aB3aBeBaBd0b1dBdBd1d1dBc2BdBdBbBb2dBhB3aBd4cBBd1Bc3B1d2aBcB2fBa3dB2a2a2BBcBa4bBdBd2d2g2d3cB3cBBd2dBc2a1d1d3d1dBc2d2bBbBa1c2eBcB0c2dBaBa3aBdBaBcBfBe2aB2cBf2B2B1cB11aBb1dB1bBBBa1b3dBi2BfBdBb3b2g1BBdBd2cBdBbBa1eBBc1a2bBaBeBBdBa1a22c1a1bBbBa1aBbBdBBBBdBbBaBa3bBbBaBcB2a2a1dBBeBaBb3aBcB1eBa1bBd2c2dBdBB1g2b2bBd2f12i2d2bBaBB1bBBd3bBaB1BcBBBB2f3cBBa2e2fBc1a1d2aBa2aBd3c2BcBe2cBaBbBb3dBc2dBd2dBd4a2cBd2dBBcB1cBd3g1d2dBd2bBaBc11Ba2aB2d3aBfB2cBaBdBBBcB1dBBc2d2aBBh2d2b2bBdBdB2c1dBdBdBd1dBb2dBa2eBaBBaBaBaBBB3aBa1aBcB2c1BdBd2d2Bf2a2aB2aBb1dBb2dBeBdBb2d2d2e1d1BdBcBd3aB1cBe2a",
+    "task": "BgBh0f1cBh20i02dBb10Bg1Bg1gBdBa2gBB2d02bBcBBc0BcBBg1cBc1cBbBBfBb1BbBd1bBB0aBBBf11aBf2dBa1Bd1d2BdBa1aBa1BbBd2b0k1cBaBBbBbBd00iBh4aBi1i0a0gBBfBBaB12dBaBbBcBBc2cBdBcBb2bBf0d1c0aBa1b1cBc0bBBB0BgBa1BhBf1g0cBg1Ba0eBBd1b1cBBcBhBa31g0i1f2gB0h21iBBg01b2bBfBdBBhBbBdBlBdBbBh22d0f1b2bB1g1Bi1Bh1Bg1f2iBgBBaBh1c21cBb1d2BeBaBBg3cBgBfBhBBaBg00B1Bb2cBcBb1aBaBcBdBfBbBb2c1d2c0cB0c0bBa2dB1BaB1f0BgBa1i0i0a2hBiB0d2b0bB0aBcBkBb2d1b1Ba1a1aBd02d2d10aBdBf3aBBf1BBaBBBb1d1b11b3f1BbBc1c0c2g21cB0cB1c0b1BdB1Bg1a0dBgBgBBgBBBbBd21iB1hBcBf1h0g1",
     "puzzleID": "4691317"
   },
   {
@@ -4308,7 +4308,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #4409647",
     "width": 30,
     "height": 40,
-    "task": "e2aBd3dBBb0Bd2c2eBb22eBaBBaBa2bBa1dBd2cBcBe2bBhBdBd21cB1d1dBB2c1d2a22a2a4cBb2aBBBc2aBB1eBcBaBdBd2e2cBB2e1a2cBbBaBdBd1BcBdBdBa2b1eBeBe2bBB1b2eBB12bBdB1aBBfBd1BbBBdBBa4dBa1dBdBeBa1e2aBdB2d2aBfBBe2cB1BeBbBa0aBa2bBBeBcBdBd2dBb21dBa2d2dBa2cB1c2dBBc3cBBdBBaBiB2c1b2a3b2a2bBBaBfBbBfBBd2a3dBd2BBeBf2bB2d1Bc3b21BdBBcBdBe2aB3aBe1d1cBBdBB1b2cBBd2Bb1f2eBBBdBd3a2dBBfBbBfBa2Bb2a1b2a3bBcB1iBaBBdBBcBcB1d3cB2cBa3dBdBa1d1BbBdBd3dBc3eBBb3a1aBaBbBeBBBc3eBBf2a1d1BdBa1eBa2eBdBd1a2dBa1BdBBb1BdBfBBaBBd1bB1B1e2bBB3bBe1eBe2bBaBd3d1cB0dBdBaBb2c2aBe10BcBe1d2dBa3cBeBBBa1cBB2aBbBc4a2aBBaBd1c10BdBdB2cB1dBdBhBb2eBc2c2d2d2aBb1a3a2Ba1eB2bBe2cBdB2bBBd1dBa2e",
+    "task": "g1h1gBdBBgBaBBgB1a1e1BB1a0e01BgB1eBh1g1dBBB1dBg0BaBf1a11g0b4eBb0dBb1Bb0c0c3aBd0g1BfBBfBf1j1gBcBc3d1Bg0h2b0aBb2b1BgBe1dBcBBBBe0BBd1b00c0c1BBb0e0d1g3dBBbBg1aBb2a20Ba0f1Bh1cBbBeBa3Bg0BaBf11Bd1aBBfBc01Bg1gBg0i0BB0dBc0b1cBcBBBbBa1BBg0f02BBcBb0B1bBdBaBBfBaBBd1Bf0hBaBcBb2Bb1cBaBh3fBBdBBaBfB1aBdBbBBBbBc0BBBf1gB0Ba1b11BcBc1b0c1dB01Bi1gBgBgB1BcBf0Ba0d11BfBaB2g0BaBeBbBc1hBBf1a02BaBbBa0g1bBBdBgBd1eBbBBBc0cB0bBdBB0eBBBBc3dBe3gBBb1b2aBb4hBgB0d1cBcBg0jBf3fBBf1BgBd3aBcBc2bBBbBd1b1eBb0gB0aBfBa0Bg0d3BB1d1g0hBeBBg11BeBa1BB3eBa11gBBaBgBBdBgBh1g",
     "puzzleID": "4409647"
   },
   {
@@ -4318,7 +4318,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #4127977",
     "width": 30,
     "height": 40,
-    "task": "aBa1d2dBdBdBBcBBdBfBc1c0f2e2eBb3c1cBaBb2aBeBBdBfBa1b2bBaBc12d2BBcBBa1a2d2d2dBBa3BdBBa2d1c2bBa2bBeBb3aBd1eBdBcBb1fBdBb2a2bBc2b1fBeBBcBaBaBBb3BdBBbB2dBBeBe2a2c2b2a2dBBc3BcBa3aBb22eBaBBBcBd1f1d3dBa2b2b2e2d1bBe2cBfBBBc2BdBa1cBBaBdBb3fBa1cBdBbBa2aBaBB2dB2d1aBg3Bb22d2c2b3cBd1dBd4dBBb22a2e3b2bBd3dBbBc3Bf1cBBBeBc2aBb2a1BbB1dBBbBBaBbBa4cBe2B2c1fB2cBbBdBd3b1b2e1a22bBBd2dBdBd2c2b2cBdBBb12g2a2dBBdB1BaBaBaBbBd1c2a2f3bBdBaB1c1aBdBBcBB2f1c0eBb2d2eBb1b1a2d2dBf3d1cB1BaBeB2b1aBaBcB3cBBdBa4b2cBaBe2eBBdBBb2BdB1bB2a3aBc1BeBf1bBc2bBa2bBdBf2bBcBdBeBd1aBbBeBb1aBbBcBd2a1Bd1BaBBd2dBdBa1aBBc111d2Bc4a2b0bBaBfBdBBe2a2bBaBc2c2bBe3eBf1cBc1fBd1BcBBd1d1d2dBaBa",
+    "task": "eBgBBa1eBBf1BBBbBa2eBg2e1a1cBcB2gBgBa0lBe1Bc20B1iBaBbBB1eBa2BdB0BBg1cBBBh2a1aBcBdBa1d0cBgBaBB2e2Bb2b0gBeBe1bB0BdBbBb1d2bBeBBe0b1b11h1Bf12d0Bc2aB1gBmBdB3fBb1b3BiBiBiB2j1g1iBf010b1B0fBBbBbBc1a1g0BBg0aBc1aBaBb0cBdBd13aBa1h1bBcBBgBb1bBaBBb1h1gBBBe0e0BbBe0Ba0BgBa1l0aBg0BaB0eBb11eBeBB0g1h2bB0aBb3bBg1Bc1bBhBaBa11dBdBcBb1aBa2cBa0g0BBg3a0cBbBb01f1BBb0B1fBiBgBj20i1iBi1Bb0b1fBBd0m1g12aBcBBd1Bf1BhBBb2b0eB1eBb0dBb1bBd2B1b1e1e0g0b1bB1e12BaBg1c1dBaBdBcBaBaBhBB1cBg1B2Bd3BaBe1BBbBa1iB10Bc0Be0lBaBg2gBBc1cBa2eBgBeBa3bBB1Bf11e0aBBgBe",
     "puzzleID": "4127977"
   },
   {
@@ -4328,7 +4328,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #3846307",
     "width": 30,
     "height": 40,
-    "task": "f1e1cBBd21dBaBb1BaBb3dBc1Ba3d2gBbBe1aBe1aBd2c3cBfBaBd3dBe3a2BBdB2cBe3bBaBbBd1Bb2a2BBc1BdBdBb1BdBdBbBbBaBa1BaB2h1aB2cBeBbBb1d1cBc1b1BB1BcB2dBBdBc2dBaBdBa2dB1bBg2cBBd2a2aBd2b11bBcB2c1a2b2dBa2dBaBBa1b1cBf2d3d11eB2bBBaBbBBa1a2dBdBBa11dBBb3dBbBa3aBcBeBf4fB1eBBaBb1dBfBbBcBB2BdBgBa1a1aBa2c2d2a1aBa2d2aBBcBb12dBd1d3a12cBdBdB2bBb2bB1f1Bb1bBb1BdBdBc21a2dBdBdB1bBcBBaBdBa2a2a3dBc2aBaBa2aBg2dBBB2cBbBfBd2bBaBBeBBf3f2eBc1a3a2bBd2bBBd2BaB1d1d1aBaB1bBaB1b2BeB1d2dBfBcBb3a1Ba1dBaBdBb2a1cBBc3bBBbBd2aBa3dB1cBg1bB2dBa2dBaBdBc1d1Bd2BcBBB12bBcBc2dBb2bBeBcBBa1hBBa13aBaBbBbBd2dBBb2dBdB3c2BBaBbBBdBb2aBb2e2c2BdB12a2eBd3dBa1f2cBc1d3a3eBa1eBb2g1dBaBBc1d2b2aB2b1a2dB1dBBcBe1f",
+    "task": "Bg2gB1gBBe11BdB2hBeBa12hBjBf2bBbB3eBg1eBBBbB1BaBeBBBd4aBb0aBgBg1g3aBc0fBbBa1fBaBBBaBcBcBe1f1BgBB2a3cBa2bB1h2aBc3bBgBeBBBeBjBb1a01eBaBBBd0b3hBBkBfBc1c0B1fBe2iBbBeBm1h1pBBBaBdB1g0i3aB1d1cBeBB2cB1dBd1a1a3cBB3bBfBb1hBbBBBd1a0dBaBaBBa2eBcBBfB1BbBc2g0dBBi3fBiBBd1gBc1bB2BfBBc2e1aB1a2aBdBa1d2BBbBhBbBf0bB1Bc0aBaBdBdB0c1BBeBcBd11aBi2gB1d1aB00pBhBm2eBb1iBe3fBBBc1cBf1kBBh1bBdBBBaBe1BaBb1j2e1BBeBg2b2cBa2hB1b2a2c1aB2BgB2fBe1c1cBaBBBaBf1aBb1fBc3a1g3gBgBa0bBaBd1BBeBa100b00BeBgBe21bBbBf1j3hBBa1e1h11d1BBe0Bg1BgBgB",
     "puzzleID": "3846307"
   },
   {
@@ -4338,7 +4338,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Weekly 30x40 #3564637",
     "width": 30,
     "height": 40,
-    "task": "e2cBdB1eBBc1a1Bd3cBd1f2b1eBbBcBb1b2aBc1fBB2b3eBc2aBfB11f2bBd1Bc1a2b2a2eB1gBa2aBeB2Ba3bBBBBd1e2cBb1Be2dB2dBbBaBdBd2dBaBdBe2d2e1d1dB2cBB12d2cBbBbBd3aBc2aBcBBf1cBBBb2aBf1c2a2bBc2bBaBeBaBdBc3f2BBd12bB1bBeBb2aBdBaBBa2fBf1BcBbBBcBd2aBBa2bBaBd2dBfBeBdB11c1aBdBc4bBaBBaB2b2cBe2a4bBa3d12a2bBdBd1b4bBa1bBd3dB2d1BaBa3eBaBdBBfB2b11fBBd2a2e3aBa1BdB1dBdBbBa3b3bBd1d3bBaBBdBa2bBa3eBcBb2Ba1Ba1b1c2d2aBcBBBd1eBfBd2dBa1bBaB2aBdBcB1bBcBBfBf3a2Ba3d1a3bBe2bB2bB2dBBBf3c2dBa2eBaBbBc2b2a2cBf2aBb1BBc2f2BcBa2c1aBd2b1bBcBdB2B2cBBdBd2eBdBeBd2a2dBdBdBa2b2dB2d3eBBb2c2e1dBB1Bb2aBBBe2a4aBgB2eBaBb3a2cB2d2b2f1B0f3a3cBeBb2BBf2cBa1bBbBc2bBe1bBfBd1cBdBBa1c1Be1BdBc2e",
+    "task": "hBb0jBe1c11B11e0b3cB0b21a1eBBgBbBBf1jBg1c1B0Bf11hBBd0B0dBj0i0g01g2e1gBBBcBBg2aBaBa0B0cBc2j1d0cBBhBd0Bd2bBd3a2b1eBgB0b3BBB1BbBc1eBiBcBd1gB2B0b2BgBdBaB1bBaBcBd0hB3a2bBc1eBd0bBeBaBBg1c0BBa2eBa1Bb3dBh00gBjBBgBbBBfBc10a1c1fBBgB2aB2dBBcBaB1fBfBgBdBh2Bd1g0dB11Bd0gBd0BhBd1gBf0f1Ba0cBBd02a2Bg1BfBc3aB2cBfBBb3gBBjBgBBhBdBb00aBe1aBBBc1g11aBeBb1dBeBc0b1aBBh0d1cBa0bBBaBd1g12bBBB0gBdBcBiBeBc4b0B1BBBbB0gBe2b3aBdBb1d01dBhBBc1dBj2cBc1B1a1aBa0g0BcBBBg2e0g10g1iBjBdBB1dB0h1Bf1BBBc0gBj3fB0bBg0BeBaB3bBBc2bBe2B1B1c1eBjBbBh",
     "puzzleID": "3564637"
   },
   {
@@ -4348,7 +4348,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #3282967",
     "width": 40,
     "height": 50,
-    "task": "b1f1b2Bd3dBd1BbBa1c1Bb01d1d1Bd2c2c2a1dB1hBfBaBdBe3a2d2b0d1d1d2d1a2c11Bc1b3cB2e21bBa1B1a1bBBBBfB12d11c2Be2bBeBdBBa1c0d1a3a3dBgBdBa2d1cBa2dBb4a2dB1Bb2a11f1d20fB1d2e2Bd2BeBd1c1a3a1dBd0f2c2a111a1dBf3e11c0a1dBc1a1a1e3dBdBf2b2a1fBdBd4b2cBb1c1a2a11b2a1aBa1a2aBa0c12a2Bb1B1d1d1dBb11b2b2bBBeB1BdBaBB0cBdB2Be11dBeB1BBdB2eBb2aBd2c1c1a2bBd1bB21bBa3c1aBa2fBdBd1d1aBc1d2f1d3aBbBBb3c2BBb2d2b1c1f2B3a2bBc2b11b1a3d2d2a31d11gBcBa0BcBaBeBBc3aBaBa3hBd2BBd1BaBb1a2a2dBBe1a2d2b2a2d1d1B0f1dBaBd2b1d2f0B1cBd1d2fBc0Ba2dBb3a2a1c1BdB1e1a2B1bBaBb3b0aB2a3bBd3a1dBd1f1dBdBa1dBb4a31a1b1bBaBbB11a1e1Bd1BcBa3a3bBdBaB0c1f2d1dBc1BBf3d2b1d1aBd2fB11dBd3a2b3dBaBe2Bd3a2a2b1aBBd2B2d1h3a2a2a2c21eBaBc1BaBcBg12dB3aBd3d2a2bBBb1cBb3a3B1f1cBb2d1bBBBc2b0Bb2a4dBf1dBc0aBdBdBd2f1a3a1c2a1bB1BbBdBb4a2c3cBd2a2b1eB2dBB1Be3dB2e3BBd0c1B2a2d10BeB2bBb2b02bBd1d3d1B2bB2a1Bc1aBa3a2a1a3a2b01a2aBcBb1cBb3d2dBf3a3bBfBd1d3e1a1aBcBd2a3c11e2f1d1aB12a2c2f0dBd2a2a3cBdBeB2d1Be2dBBf12d1fB1a2bBB2dBa2b1dBa1c3d1a3dBg4d2aBaBdBcBaBBd3eBb2e21c2Bd102fB0B1b2aB11aBb12e1BcBb1c21BcBaBdBdBd2dBb3d2a2eBdBa1f0h2Bd1a2cBc2dBBd1dB1bBBc2a1b11d1d2dBBb2fBb",
+    "task": "0f1g0bB1a1h1g0a1e1a02hB0BBf0a0e2aBiBf0d0d20g1a0BaB10a1eBe0bBf02d0BaBl0f0h0hBf1gBd3b0bBd0eBc3g2j0d31b01BB20i0cBB1BBa11bBdBBaBd1c0cBcBa0b1f0a00b1e0gB0cBB2Bk0a0BBa0B00gBB1f2h1a1BBb0aBd0c3BdBi2g0c1cBb1eBd2cBb0aB0B0dB1g0g3iBg1hBaB11fBf0Bg0iB0Bi10BBa000bBg0iBBhBd1bB0cBc2eBa3a2b1a2fBBe0b1aBbB2bBaB2f10aBB110c11h0Bi1eBb0b1a11e1d1a00j03e211dBgBg0b2d0aBa3iBgBb0i0d02m3f0b1hBBj0b10BgB1aBc0d1gBgBgBb1B0dBBBa3b0c0aBg1j21g0bBb0c2BdBBa2dBa2BdB1c1b1b0gB3jBg3aBc0b1a1B0dBBBb0gBgBg0d0cBa11gB11b0j00hBbBfBm12dBi0b1g1i1a1a2d1b2gBg0d011e1BjBBa2d2eBBa0bBb2e1i10hBBc1BBBBaB0fB0aBb03b2aBb0e01fBa2bBa1a1e1c3cBBb0dBh2Bi0gBb0B1aBBB0iB0Bi0gB0f3fBB0a1h1gBi0g0g11d1BB2aBb1cBd0e3b0c2c0g2iBdB0cBdBa0b0B1a1h0f101gBB01aBBBa0k1BBBc11gBe0bBBa1fBbBa0c2c0c2dBaB0dBb2Ba0B00Bc1i1BBB11b0Bd0j0gBc2e0d1b1b0d1g0f1h0hBf1lBa00d0Bf2b0e3e0aB2Ba12a2g0BdBd1f1i1a0eBaBf1B00h1Ba1eBaBgBhBaBBbBg1f1",
     "puzzleID": "3282967"
   },
   {
@@ -4358,7 +4358,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #3001297",
     "width": 40,
     "height": 50,
-    "task": "d0b1b3dBc1Bb2aBfBB1dBa2d1eBdBaB1a3d2a2b1d2fBe1d1bBd3a1dBBc1BBb10Bd2BaBfBc1b31d1dB2a2aBc11cBa2aB1b1cBd1e1d2a2dBd1dBd1e01a1dB1hBBaBd2d22d1d1B1Bb1cBc2dBBfB2b2bBB1c1bB3cBBe0aBc11BaBaBeBa2a1b0d4a2c1c1b1dBcBbBf2a2Bc2a4bBbBc2d1aBb21d1b1b4f2a3b2bBaBbBd1bBa12bBb2a2cBbBa1b1e2dBBb2c2b0B1d2e1e1c2bBd12a1a1bBc1a1e1eBj3b1fBdBdB1b2a2cBaB1a2aBBdBa1f2e1Be2d1a2c3f1c21bBB2bB1dBb2a2bBcBcB1a12eB2d2c1d1d3cBaB12bBdB0Bc2f1Bb2Bf4g2b2a4dBa3eBd2a1a1f1eB2b3a2BdBdBd2b1dBa2Ba2gBe1Ba0b2aB1a1b1dBBfBeBd4eB2d21a2c2a2BaB11d22c1d2Ba1c11cB2aBe2d2b2b11d1fBdBeBcBB11j12B2c1eBdBfBd2Bb2bBd2e2aBBc1Bc2a2Bd1c02dB1BaBBaBc2aB1dB1e2d1e2fBBd2bBaBBa3bBa11eBg3a22a2d2b2dBdBd21a1bB1e3fBaBaBd1e2a3d1aBbBgBf1BbBBf2c1BBd1b11Ba0cBd1d2c1d2BeB1aB2c1cBb2a1bBd21b0BBb11c1f2cBaBd1e11e1fBaBd11a2aBBa1c1a3bB2d2dBf2bBjBe2eBaBc3b1a3a3Bd1b2c2e0e1dBB3bBc4bBBd2eBb3a2b2c3a1b2bBBa1b2d1bBaBb0b4a4f1bBb1d1BbBaBd1c1bBb4a3c10a1f1bBcBd1bBc2c2a4dBb1a1a2e1aBaB2BcBaBeBBc31bBcBB2bBb2BfBBdBc1c1b21BBdBd11dBd1a12h1BdBa10e1d1dBd0d1a4dBe1dBcBbB2a2aBcBBc2a3a20dBd13bBcBfBa2BdBB1b21Bc20d2a2d2b1d1e1f2d2b2a2dBaB2a2d1eBd2a1dBBBfBaBb1Bc1d2bBb1d",
+    "task": "g2d0d2gBhBc1aBc1dB1a11c010f20g0iBa1eBa0a0B1Ba2c0d0e2d3cBgB0g1g1h11BbB0d1fBgBa2a0BBc3d2eBd0a1cB0i1b2bBaBe1cBeB1f1cBgBb1Ba2cBc100f1e1a01aBb2b1cBfBb0hBe2hBBa01e1BgBbBi2b0d01a1c1aBa1e1aBfBb1cBa1fBf0e0fBa0gBBaBe11k0b3dBf1c0a1gB1m4g1aBBh0d3b0l4cBb11Bb0cBaB0fBBa1c1eBa31f0e002aBiBa3eBBg0aBj1b0d3c0Ba01b0gBdBg0bB0dBgBa20c0Ba0Bb2i0f3a2g3b0g1jBBBf4aBcBf1a1a0c1d3bBb3aBf2c20iBa1f1g3bBBl0d0dBg2hB0i1cBBaBd1BaBBBfBf0b11BcB0cBa01f1c0BBg2a1d0aBg20BcBfB0a0cB0c0B1b2fBf1BBa2Bd0a10c1iB1h0gBdBd1lB2b1g3f1a2i00cBfBaBb0b4d0cBa1aBf1c2a3f1BBj0g1b3gBa4fBi3b0Ba1Bc02aBgBdBBb0g3d0gBb1BaB1cBdBbBj1aBg10e2a1iBaB10e0f00aBe1cBa10f1Ba0cBb001b2c0l2bBdBh1Ba1gBm2Bg1aBcBf0d1b2k01e0a01gBa0f1eBf2f0aBc1b1fBa1eBa0a1cBa11dBb3i1b0gB1eBBaB0h1e1hBb2f1cBb0b1a00a0e1fBBBcBc1a1BbBg0c0f11eBc0e1a2b2bBi20c0a2d3eBd2c0BBa1a0g1fBdB0b1B1h1gBgB1g0c2d1e2d2c3aB000a0aBeBaBiBg10f1B0c21a3Bd0c1a1c2h0g0d1d0g",
     "puzzleID": "3001297"
   },
   {
@@ -4368,7 +4368,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #2719627",
     "width": 40,
     "height": 50,
-    "task": "bBb3d2d1dBcBe1e1cBa1c2d2dB1c2b12Bb1dBBjB2d2dBd2c2e1bB1c1dB1dBdBB1a1b1B2d2b1a1a2a2b11BdBd1a2aBaBeBaBb3eB2BB1bBbBBdBB2c2bBd1BcBdBcBe2b1dBd2d1dBa0a3bBh4bBbBb1e2d1b0bBdBa2d12d11b2b1aBb3a1b2cBd1c2aBBaB1d2Bc21bBd0Bd2a2a1bBeBd1cB0d1a1a2b1bBa0eB1e1bB2Bd1c1B2c3fB2a1b2b1aBaB2a1eBBBBd1d2a2bBd1b1a1b2c2Bc2eBaBeBB11Bd21e2BdBaB2b1a1cBBbBBf1a3d2d2b2aBfBcBa0Be2dBb1e1a3cBdBd1cBd2b1a1a1e1a1b1d3aBa1Bd3dBaBb2fBaBBaBe12a2cBB1Bb3dBb1a3bB1bBbBBf12eBdBdBeB2a1d3Bd2d1dB1bBaBc1a2c1bB2b3cBc11aBb3aBd2bB2e2dBf1aBb2eB1d2a3cBbBb3BdBaBa2c1d2a2e1c3dBf1h1e1f2a2e1dBBbBa1aBBa1aBb2Bd1e2aBf2eBhBf2dBc1e2a3d2c4aBaBdB2b2b2cBa1d2BeBb2a3f1d3e31bBd3a1b2aB1c1cBb21bBcBaBc2a1b2Bd3d1d1BdBa1BeBd1d1e31fB1b2b1Bb0a2b1d1b11BBc2a22eBa11aBf1bBa1d2dB2aBa2d2b1a2e2a3aBb2d2c2d2dBc3a2e1b2d2eBBaBcBfBaBb2dBdBaBfBBb10c1aBb3BaBdB1eBBdB1BB2e1a1e3c11c2b3aBb0d1bBa2dBdB11Be1a2Ba2a2bBb2a1Bf3c11BcBd2BBbBeBBeBa1b1b3aBa1d1BcBd2e1b2a2a1d1Bd1b11cBBdB2a10a1c2d1c2bBaBbBa1b1b12dB1d1a1d2b1b3d2eBb2b2b2hBb1aBaBd1d3dBdBb2eBcBdBcB1dBb2cB1Bd1Bb1bBBB20e3b1a2eBaBa1aBd2d21Bb2a2a2a2b2d2B1b2a1BBdBdB2d0c2Bb2e1c2dBd1d2Bj2Bd1b12Bb1c12dBd2c2a1c3eBe2cBd3dBd1bBb",
+    "task": "gBcBBj0cBd0e2i0d4g0b0b1aBaBc11Bc11i2aB1jBBh1eBa3e1aBg0bB0aBB1cB0BaBcB1b03d0aB1g1i3Ba0m0bBb1g1d0b3a3cBj0BcBaBBdBB0hBa2fBg01c2c1c0c3f2BB2c0c1b1aBgBe1cBf2dBa3j1BgB1fB0gB1b4bBfBb000a1Ba0i00i3a1c0a0BBb0h101B1dBB0i1Ba1f1b2gBhBjBeBa30b0g00d2d2h10aBbBBa2bBd1BaBBB01Bd31jBBb1g1dBaBgBaBa1c2cBa0bBdBb11cBa2fBBB1bBhBgBgBgBg0eBBBe1a1aBb0bBB2b2b0dBh0BB0i1hBc1c0dBa00b00a02cBcBc1dBbB1c0j0h1i0aBbBb2fBbBiB0B1e0fB0h2d2b1g1e0gBc1a1a0bBd10dBBaB0fBbB10f00d02fB02b2f11a11d12dBbBaBa1c0g3e0gBbBdBh0BfBe2B01i0b3f1b0bBa2iBhBj1cB0bBdBcBc0c10a10b00a2dBcBc3h1i1BBBh3d1b3b0BBb1bBaBaBeBBBeBgBgBg0gBh1bB10BfBa2cB1b0d1bBaBc2cBa2a3g0aBdBg0b00j03dBB10B0a10d0b1aB0b0a02h2dBdB0gBbBBa0e0j0hBg1bBfBa00i0B0d00B10h0bB0Ba3cBa2i02iBa01aBB2bBf0b2bB0gB1f11g0Bj1a2dBf0cBe2gBa2b0c2cB0B1f1cBc3cBcBBgBf1a3h000dB1aBc10j2cBaBb1d0g2b1b1mBaB2i0g21aBd10b12cBa1B1cBB1aB1bBg1a0e1aBe0hB0jBBaBi1Bc101c1a2a0bBb1g3dBi2e0dBc1jB0c2g",
     "puzzleID": "2719627"
   },
   {
@@ -4378,7 +4378,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #2437957",
     "width": 40,
     "height": 50,
-    "task": "a1d1bBa1d2d1aBdBc1Be1d2dBcBBd2b1a1a2aBb2b1dBfB1bBdBa11eBB2c2bBb0aBaBa2dBd4d1b1bBeBcBaBaBBaBa22aBBa2b3a2d2d1bB2fBd1d2aBc1cBf2a1d3d1b1b11a2fB1aBe21aBcBe11fBa2b3d1a2c20dBBaBbB2aBcBdB1d2a1b2cBBB1aBb1c1cBc1b21B2bBa2d1b1dBc21bBb2e0fBc3a1d1a1d2d1d3aBBeB2d2eBBa1d3fBd1a1bBdBb2a2b1aB2e1dBBc2B1d1eBc3a3b1b3cBBf3a2dBa1i1d1d1f1Bd1dBd1Bd1Bb2d2aBB1b11cBd1aBc1Bb1cB1a2aB1dBdBa2e2e3Bg1cBdBa1c3d12b1bBd1eB11bBcB1c2a3a2b2b3Ba2bBaBc1BbBBd1d2d1aBd2d2Be2e1fBc1b2e1e1c1aBB1c2c13bB1a2b1dBd1dBcBa1b12f3bBe1eBBd2eBf1bBc2aBBd2dBBaBe2a2a3bB12a1a1Bf2a12cB1bBa1aB1c3eBhBe3c2BaBaBb11c12a1fB1a1a12Bb2a3a2eBaBBd2dBBa2c0b1fBeBdB1e1eBb3f1BbBa1c2d3dBd1b1aBBbBBc1c1B1aBc2e1e2b2cBf2e1e22d1d1a2d3d2dBBb2BcBa4b3a11b2bBa2a2c2Bc4bBB1eBd3b3bB1d2c2aBd2cBgB1e2eBaBd1dB1a2aBBc3b1BcBa2d2cB1bB1Ba1d3bB1d21dBd0d1Bf2dBd1i1a1d1aBfB1c2bBb2a2c1e1d1B1c11d3eB1a1b2a4bBd1b1a2dBf3d1a1Be4d1BeBBa4dBd1dBa1d2a4c1f1e4bBb1Bc1d2bBd2aBb1B21bBc2cBc2b1aBBB2c2b1aBd2BdBcBa1BbBa11dBBc3aBd2b2aBf1Be1c2a12e2a2BfBa2Bb2b2d2dBaBf1c1cBa3dBd3f1Bb1dBd1a2bBa22aBBaBaBBa2a2c1e1b1bBd2d2d2aBa0a1bBb1cBBBe11a2dBbB2fBdBb2b2a1aBaBb2dBBc1d2d1eB1cBdBaBd2d1a2b1d1a",
+    "task": "g2aBgBg10Bf1mB1c3eB0g3b000aBd20cBh2e1b1fBb2b1iBj2fB0Bb0f1a2c1dBa2iBe1a1j2cBd0Bg0dB010a1a1eBb1c2e0hBe1c3cBe0aBb01a1c1aBaBb3cBgB0b3a2B0c20bBBdBg0c2cBaBh0j0Bh0e2cBeBi3a1c0a1aB0bB01f01d0i20a0Be0a1cBa0gBBmBg00bBa1g100d1b2b1hB10fBh0a01h1b0Be0BgBd1bBd11eBcBa2a1g2c0h2d0b2aBBb0b02f1Bc01Ba0aBdBb0d1dBa0b2e2B2bBa20c1c01BaBc0Ba2e1gBaBdBgBBbBBd3e0bB0fBB0g1b0Bb3m2BgBa1hBc03a20b0dBg1Bh0hBbBg2aB0eBBa2gBa3fBhBBb0e2b3f0Bg0bB1eBa010f01gBgBc3aBdBj0dBaBc0gBg1Bf020a0e13b2g0Bf3b1e2b20hBf1a0gBaBBe2BaBg2b1h1h1BgBdBbBBaB0cBh1aBg0BmBbBBb1g00Bf1Bb0e1dBBb1Bg0dBa0gBe0a00c2a30Bc1c2Ba1bBB0e3b0a1d1dBbBd0a3aBBBc10f1BbBbB1aBb0d1hBcBgBaBaBc2e00d0b0dBg01eBBbBhBBa0hBfB0Bh2bBb1d2BBg1aBb20g2m1Bg1a0cBaBe2BaB3iBd12f000b01a0a0cBa1i1eBc1e0hB1j0hBa0c2c0gBdB0b1Bc011aBb2BgBcBbBa1a0c1a10b2a1e0cBc0e1h0e1cBb3eBaBa0B00d1g0BdBc1j2aBe2iBa1d1c1a0f1b300f0jBi0bBb2f0b3e0h2cB1dBa0B2bBgB2e2c02m0f001g1gBa2g",
     "puzzleID": "2437957"
   },
   {
@@ -4388,7 +4388,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #2156287",
     "width": 40,
     "height": 50,
-    "task": "fBBBc1c10eB2bBaBd1b1b11c1c2e2b1b1a1c1dBf31dBfBBfBd2b1cBBcB2gBe0d2dBdBeBa2f1B1a12d1a2aB1f2d22cBcB1a3bB1b3aBBbBe2b3d1b2B1bBgBd1e11aB2a2cB1b1dBc1a1aBf1c1a2a2b2a1aBaB21d1c2aBd1e1aBa1a4a2d2b2a2BdBbBBe3eBd3a3d2a2b2b1bBaBaB1bBa2a2BBBaB1d3bBc2d11a3d1c1dB2e1aBd2a3a2aBaBBa3a2d13c11dB2cBd3a2dBa2c2e2a22dBd3eB2a3BdB2dB1a2aBd2bBd3eBaBfBa1c11a1b2c2dBaBb1dBa1d2f1e2dB2a2aB1a1dB0c2eBdBa3bBB2a1c2bBe2e2cBaBa1d2d1aBaB12d1e2b2Bc1aBd11cBb1BbBeBfBeBcBa4a2a2bBaBjBb3BB1bBeB2b2a2dBdBc11c11c2a2bBa3e1b1b1d3b2a2BBbB1a121d1a1a3bB2f1cBBa2bBb1d1c1e2Bd3dBBBBBaBBc1cBcBe12a2b1a2eBd2eBd2eBdBe2aBb2a2BeBcBc1c1BaBBBB2d2dB2eBcBd2bBb1aBBcBfBBb2a1a1d11Ba1Bb2BBa2b1d1b1bBe2aBb2a1cBBcB1cBd1d2a1b3BeBb1BB2b0j2a2b1aBa2aBcBeBf1eBbBBb2cBBd2a2cB2bBe3d111a3a1d4d1a3a1cBeBe2b2c2a3BBb3a3dBe2c11d1a2Ba3a2Bd1eBfBd2a2d2b2a2d1cBb3a2Bc3aBfBaBe2d2b1dBa3a2BdB1d21aBBe2d2d23a1e2cBaBd1a1d4c1BdB1c31d1a4a12a2a3aBaBd2a4eBBd1c2d2a31dBc1b3d2BaBBB1aBa1bBBa1aBb2b2b2a3d3a3dBeBe1Bb1d11a1b3d2a4a3aBa3eBdBa3c2dB21a2a1a1b4a3aBc3fBa2a2c1dBbBBc2a22a2Be1dBgBb1B2b1d3b3eBbBBa2b1Bb1a2Bc3c11d2fB2a2a2d21aBBBf2a1e1dBd2dBe2g11cBBc3b4d1fBBfBdB2fBd1cBa2b2b1eBc1c21bBb2dBaBbBBe20c2cBB1f",
+    "task": "f1a0b2aBc0c3eBBg0e0iBBbBiB0c1BdBd0b1Ba1BcBb1Bd1d1b1BdBBd1dBg1aB1g0j0cB0c20bBbBb1BhBg2lBd1BbBBa2B0aBaB10e1b002k0bBbBbBc20f01cBg2c0hBaB0g1g1g0Bg2b0i1bBeB0aB1d1c2b2bBaBBgBh0Bd2bBcBBBgBg0b1iB1c01h02g0d0c3gBaBhBb01gBgB0e0a0h3c0cBa1b0c3g1cBd11i0BBBBfBBBi00a13aBcBeBBBBb22cBd0cBdBc3g0B2d1cBgB11a0BbBBi1hBc1f1g00eBaBh1h2gBd1eB0b1e1b0i3dBBg0a00gBg1hBbB02b100c100g3cBc1eBBc2gBi0Be0hBb2a4e1aBj3aBb1dBaBa0e4a3c1iBfBB0Ba0g0gBg21gBg0g0aBB01f1iBc3aBe3aBaBd0bBa2j0a3e3aBb0h2e1Bi0g1cBBeBcBc3g2B0c0B1bB0Bb0h2g3gB0a2g01d0i2bBeBb11e1d3gBh3h2a2e10gBfBc0h0iBBb0BaB00g3c1dB01g3cBd0c0dBc30b1B0Be1c2aBBaB0i1BBf1101BiBBdBc3g1c2b1aBc0c2h0a1eBBg2gB0bBh1a0g2c1dBgB0h01cB0i0b1gBg01Bc2b0dBBh1g01a0bBb2c1d2BaB1e2b2i0bBgBBg1gBgB0aBh1c2gBc10fBBcBb1b1b0k10BbBe1BBa0a001aB0bB1dBl1g1hBBbBb1bB1cB2c0j0g1Ba2g3dBdB0d2Bb1d2d1BbBc03aBBbBd1d20cBBi1bB2i2e1g01e1cBc2a1bBa0f",
     "puzzleID": "2156287"
   },
   {
@@ -4398,7 +4398,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #1874617",
     "width": 40,
     "height": 50,
-    "task": "1b2c1c1dBa1dBfBdBb1e3d2aBd1b2Bd2dBb3jBb2dBd2d1a2b2f2aBa1b1aBb2e1b11dBd22c01a2cB1aB0b1BaBaB1a1Bd1B1dBa22a1c2a2aBBc2BaBe1bBdB21bBaBdBaBdBd1cBBeBa1b1cBb11BdBe1d3d1dBaBeBd1d1B1b3c2B1a4a3b1a1Bd2fBd21d2b22bBb3a3d2a2c3aBdBdBBbBa1dB1aBf2dBb1a1a2dBaBb1b2BaBd1d2Ba1Bd1eB1c2aBa1Bg22a1d1cB2d2dB1bBb2a2c2a2c2B1aBa1f1dBbBaBB0c4a2BdBeBd3c1dBa3dBe3a1dBfBb2a2Bd2aBb3dB2eBb1c2a2b2e2bB0a1b3d1b3bBeBa2d2a1c1d2dBd1Bb1a0bBb1a1a2c1aBbBbBb2b2c12eBg1BdBdBbB2b2eBeBc3bBdBbBb2aBc1b1b1a2Bb1e1e2a2cBb1d2aBaBbBc2dBcBf1Bf1d02aBbBb1dBBa1cB1B2b11dB1bBd2dBaBb2a1dBi1dBb1aBd2e1BbBa2aBc1B2Bc3a3a1b31e2d1aBb0d1i3dBa2bBaBd2dBb12d1Bb22BBcBa12d2b2b2a31dBfBBfBc2dBc2b2a3a1d3bBc2a1eBe2b1Ba1b2bBcBa3bBb2dBb2cBeBe1bBBb2dBd12gBe21c1b1b1b2b1a2c2a1a1b1bBa2b01d1dBdBc2a2dBa0e2b3bBd2b1aB1bBe2b1a1c1bBeBBd4b1aBdBBa3bBfBdBa3eBd4a3dBcBd2e1dB2a3cB1BaBb3d0fBaBa2B2c3aBc3a2bBbBBd2d1BcBd1a2BgB1a3a1c2BeBd11a12d1d2a11b1b2aBd1a2aBb2d2fBaB2d1aBb31d2dBa1c2a2d1a2b2b2BbBd11d1f1dBBa2b2aBaB2Bc2bBB1d1d1e0a0d2dBd2eBd1BBb2c2bBa0e1BcBd2dBa2dBa2bB1BdBb1e2aB1cB1a2a2cBa11a1dBB1d3Ba1BaBa1BbBBaB1c1aBBc11d1d22bBe1b1a2b1aBa2f1b2a2d3dBd2b2j3b1d1dB2b3dBa1dBe3bBdBfBd1aBd2c2c2bB",
+    "task": "g0g2f01d1Bg2f2Bb1h1iBa1e01hBcBc2Be2b2f1p0e00fBhBh1b4iBaBeBdBg0c1cBa3b1h2h2a000fBb2h0iBd2c0Bd3bB2d1dBa002eBa11a1a0bBc1Bh1a0bB1cBB0cBgBf0aBBd00f3c0g3g3a1BBh0gBe1cBcBg2bB2eBaBe0Bd0b1c2BfBcBh0a01b0a1bBdBaBd011bBbBe1c1a0fB1a1c1Bi1d0a10a1eBa1Bf1c0fBBc0b0BBk10c2BBg2c1cBeBh1gB0d0a2b10i2Bb1BgBBf2dBe1aBBc1dBa1gBc0f0BaBd2a10b10b0cBg0aBBhB0BdBaBa10cBb011g0i4jBcB0Bj1g1b2a3h1h1h1c100gBh1f0g00aBgBg1f1c1fB0dBeBc2d0c3cBh0c0c0d3c1eBd21f1cBfBgBg0aB1g1f2h2g0B2cBh1hBh2aBb2g0j002c0jBiBgB1BbBcB1a0a2dB11h10a2gBcBbBBbBBa4d1aB0f2c1g4aBd0c0BaBeBdBfBBgB2b1BiB0b1a0d02g0h2eBc1c1gB11c01k12Bb1c01f2cBf02aBeBaB1aBdBiBBcBa0Bf1aBc1eBb3b110dBaBdBb1aBb00a0h0cBfBBc2b1dBBeBa0e0BbBgBc3cBeBgBh0B1aBgBg2c2f00d22aBfBg1c101c11b1aBhB1c1b3a0a0Ba0e01Ba0d2d1Bb3dBBcBdBiBh2bBfB1BaBh0hBbBa1c0c1g0d4e1a2iBb1h1h3fBBe3p0fBb3e12c0c1h0BeBaBi1hBb13f0gB0d10f1g0g",
     "puzzleID": "1874617"
   },
   {
@@ -4408,7 +4408,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #1311277",
     "width": 40,
     "height": 50,
-    "task": "a1aBf1dBd2eBfB1d12b1b2cBb1cBeBbB2aBaBB0d1eBa0d2b1Bd2a2a1bB2dBd2eBd2eBd1d1Bc2d1f1BBc2BdBc22aBdBd2d1B1f2a2a2b1cBd1a3aBBc2BbBdB1a1Bd1a1BdB1a2b2d1d1a2a4d2eBBd1eBb0e1d1B2a2d2eBd1c1b2cBcB1a2d1f21aBdBd2d3e2BdBdBf0B2a21a1aB2a11c2b1dBd2Bc1e1d1d2e1d2c1BcBb3d1cB1BBBe2Ba2aBbBBb2a2b3aBd1a1dBBBbBe2a2dBa1d2cBbBa1a2dBc1d2d1d1cBBdBf20e1a0aBb2d2f1fBBd4e2e0bBa3a2a3a12a2d21aBcB2bB2c1Bd1b1a2a2dBdBhBd2e3BeBdBd2bBaB1b22a1bB1e3d0d2a2cBdB2a2d2dBaBb2BcBBfBd1Ba2b4bBd1Bd1aBcBBaBc11b2d1a2jB2b2a2c1d2a2e2B1e2dBBBc21e2dBdBb3a1aBc2b13dBfBd2cBdBf1d1b3d2f1d3c1dBf1d12bBc2a2a1b2d3dBe11c1B2dBe2B1e2a1dBcBa1b1BjBa1d1b21c1a01c1aBd1BdBb3b1a13dBfBBcB1bBaBd2d2a3Bd3cBaBd1d1e1BbBaB1bB2a2bBdBd2eB2eBd1hBd3dBaBa3bBd21cBBb22cBaBBd3a21a2a2a2aBbBeBe3dBBf2f3d2bBa2a4e11fBd1BcBd2d2d3c1dBa0a1bBc1d2a1d2a2eBbBB1dBaBd2a2b1a2bBBb2a2aBBeBBBBBcBd2b1cB2c2dBe3d2d2e1cBBd3dBb2cB3aBBa2a12a2BBfBdBdB1e3d3d1d1aB1f2dBaBBc1c1b3cBdBe2d1a3B1d2eBbBe1dBBe1d2aBa1d2dBb1aB1d21a2d11aB2d2bBBcB1a2aBdBc2b2a2a1f2BBd1dBd3a22c1dB2cB2Bf1d3cBBd2dBeBd1e1dBdBBb2a2aBd11b3d1aBe3dBBBaBa0Bb2e1c1b3cBbBb32dBBfBeBdBdBf2a3a",
+    "task": "c0bBi1i0Bf1a1f1c1gBdBBa2bBBe1i1aBaBBe30hBh0d0BeBb2Ba1eBiB10c0k1cBbBBBaBj0g1aBaBi1f0e1aBe2g2j1g12d0c1c1f1b3b1eBB1e1Be1f22fBaBg0B1e2e11gBB1j0BiBc0d1aBa0eBjBh1aB1BgBb0d1d300g3cBg00f01l00B0g2b2c0d1b2eBaBh2d00d1e1b0Bg1d1aB10bBc0Bi2c2Bd0b1BbBgB1hBgBa1c0Be1i00a2dBc3dBB0b01m0a0001fBa3gBg2eBc0jBa1bB1aBb2eB1b1cBbBfBgBa0b2j3b2Bb1BgBb11d0BaBdBBm0b0b1aB0b02BeBh2b1aBg1Bb0aBa0eBcBd1eB00bBb1e0Bg1aBa4g2dBd00bBaBc0aBgBBd1dB1l10dBdB0g3aBcBaBb01d0dBg1aBaBgB0eBbBbBB1e3dBc1e0aBaBb11g0a2b1hBe11BbB0a2bBbBm11dBa02dBBb1g03b1Bb3j1bBa3g0f0b2c0bB1eBb1a3Bb2a3j0c0e3g0gBa3f0B00a2m0Bb0BBdBc4d0aB0iBe1BcBa2g3hBBgBbBBb2d0Bc0iB0c3b11BaBdBgB0b0e2dBBdBh2a1e1b1d0c0b0g00B0lB1fBBgBc3g0B2d0dBb1g110a0h0j0e1a1a1dBcBi01j10BgBBeBe100g1a2f01f1e11eB0Be2b3b1f3c0c2d11g1jBg3eBa0e0f1i0aBa1gBj2aB01bBc0kBc10Bi2eBaBBb0e11d0hBh02e02a1a1i0eB0b3a2Bd2g1cBf1aBfBBiBiBb0c",
     "puzzleID": "1311277"
   },
   {
@@ -4428,7 +4428,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #9747936",
     "width": 40,
     "height": 50,
-    "task": "e2f1bBaBd1d2Bc2b1e1b2d1aBb2cB1a2aBb3eBaBaBb1dBd0e3eBc1B1eBcBa1c21d0d1f2dBb2e1dBBa1b1B1d1B1b2c2cBc2b3a3bBc2bBa1a12c3a11c2b3d1a2b3d1e2b1d2e11b1bBb1b2aB1Be2dBBbBB1eBc3a1Ba2eB0hBd2a1d1Bd2d2d1cB2a2d11d2dBaB2cB11c2aBBaBaBdBBaBbBfBBe1Bc1aBb2dBBa2a1eBa1d1d21dBb2a4b1a1d1Ba1cBBBa1a2a1d1f1c2d2cBdBd1d2a2a1b1b2eBfBg3d1Be0e4bB11d1aBaBf2a2eBa2bBbBa2a2Be2dBBcBa2Ba1eB1a2a1dBb2aBaBa2b3b1d2a1bBB12a1d1a3cBb2aBd3a2bBa2dBaBd1e2cBBfB12a3c1aBd2d2aB2dBbBaBd1d3e2aBd2c1dB1a1Bc1Bb1eBk3cBa2bBaB1aBd1d2f1aB1bBa2a3a1bBd2b2Bd3b2a2d2BBBa2b2a2d1b1d3c1c3d2aB1cBaBc2b2d2bB1d2cBBb1cBd1bBd2c2b2Bc2d1Bb1d1b2c1aBc21a2dBc2c2dBb2d3a2b1aBBB1d2aBb1dB1b2d1b2aBa3a1b1BaBfBd1d0a1BaBbBa4c2kBe3bBBcBBaB0d2cBdBaBe2d2d1a2bBdB1a1d2d1aBc3a1BBfB2cBeBdBa1dBa2b1a2d1aBbBc1aBd2a2BBBbBa3d2bBb2a2a1a1b2dBaBa3BeBaB2a3cB1dBeB3a1aBbBb2a1e1a3fBaBa4dB11b2e3eB2d2gBfBe2b1b3a3aBd3dBdBcBd3c1f1dBa2a1a2B1cBaB2dBa0b3a2b2dBBd1dBa1e1a4a11d1bBa2c1BeB1fBb3a20dBa2a21a1c21Bc2BaBdBd12dBa1Bc4dBd2dBBdBaBd1hBBeBaBBa2c1eBB1bBBd0eB1Ba2bBb1b2b2Be0d2b2eBdBb3a1d2b2c1BaBc22a1aBbBcBb2aBb2c3c1c1b2BBdBB1bBaB1d2eBbBd1f3dBdB2c2a2c1eBB2cBe3e1d1dBb2a2aBeBb1aBaB1c2b2aBd2b1e2bBc2Bd1d1aBb2f2e",
+    "task": "d0e0a2e1d1a1g1a0mBh0h1b00eBi0dB0g3eBBBh3h2a2Ba0b2eB1e3aBh1d1c3c00B0dBB0c1cBg1hBcBg1BB1h01Bg4cBb2a2fBBBa1gBd2gBa0a0hB1g0dB1b10o2e1b0cBBBa1g0d0b1c0d10gBb1cBd4bBBeB01aB1bBaBd11a1g0g02hBbBb0j0j1c1a3g0BBeBf1a0eBB01BBd2b1c00aBa1bBa00aBBa0BBc2aBg1a0a0B1g1aBaBBd1a0b1aB1g1cBaBh10gBgBn02bBdBa0d1BaB1fB1d1bBc2a1b2cBi00eB0d1c0b3iBc1d11d1a0c2a1BcBeBfB1i2i0aB1c0d12f01h1d1b1d0cB1cBb0g1h0bBh1c1i2eBB2eBa1Ba1b1d1eBd01aBe3eBc0aBmBB110a1e0bBg1a0Bf1Ba1g3b2e0aB0100mBa1cBeBe3aB1dBe2dBb0aBBa2e100e3i0c3h0b0hBg1bBc10cBdBb0d2h0BfB1dBc0Ba3i0i0BfBeBc11aBcBa2dB2d1cBi2b0cBdB0e0Bi1c3b0a0cBb1d01f1Ba0Bd2a0d2bBBn1g0g0Bh1a0c1g1Ba0b1a1d0BaBa0g1BBa1a2g1aBcBB0aBBaBBaBbBa1aB0c1b2d12B002e0a1f2eBBBgBa0cBjBjBb0bBh00g0gBa01d0a0b11aB11eB0b3d0c2b0gB0dBc0b1dBgBa2BBcBb1eBo00b20d0gBBhBa1aBg0dBg2a010f1aBbBc3g100h1BB1g2c3h2g0c2c0B1d11BBc3c0dBh1aBe0Be2bBa1Ba3h1h010e1gB1d1iBeBBb2h0h0m3aBgBa2d1eBaBeBd",
     "puzzleID": "9747936"
   },
   {
@@ -4438,7 +4438,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #9466266",
     "width": 40,
     "height": 50,
-    "task": "e0eBd1a2bB1c1c2Bc1BBBf1d2d1bBdBa1c2c1BdBa1bBd2e2a1c1e3d1d3d1c2d3a2dBa1d12d1bBdB0aBBa1aB11b3a2aBb1aB2cBa1BaBbBdBeBe1dBd2b1a2cBc10cBa1BdBaB11a2aBb3dBd10a2a2aBBaBBd3cBb2d1cB1eBd22a1e1a2b3bBdBb1Bd1aBBe1b1a1b21b1cBBbBc2d3f1aBe1aBeBBbBdBd1Bb21c12dB1cB2b1dBbBBcB2bBd1Bc2dBc1eBb1a1dBd1Bc2dBaBd2a12cBBdBc3aBb2b0d0d13d21b1bBB1c1a3c11e02a2c2b3a1dBc2c3aBf2a1b1d2d3a1d1c3aBa1b1aBb1f1aBcB1d1dBa11cBd1fBa12e11c1cBaBg0d2a11cBa2dBe1BdBfBdB1e2e1c01b1aBb2a2a3Bc3eB2e4cBa3cBd2a2e0b3a3bBBbBbB2b1BBb2b1aBa1B2d2c1a2Bd0a1dB1d1b2aBbBdBe1cB3bBb2a2bBd1BBeBa1d11a3b2Bb4fBf3aBBd2d2hBd3dBBaBf1f1b12bBa1Bd1a1eB1BdBbBa2b1b11cBe1dBb1a2b1dB1d3a2d12a2cBdBB2a1a1b2b2BBb2BbBb2Bb1a3b0eBaBd1cBaBc4eB2e2cB2a1aBbBaBb21c0e4eB2d1f2dBBeBd2a1cB2a2dBg2a2cBc11e20aBfBd2c11aBd1d2Bc2a2fBb1aBbBa1aBcBd2aBd1d1b2a1f0aBcBc2d2a1b2c1a1BeB2c2a2c2B1b2b1BdB1dBdBbBb2aBc1dB1c2BaBdBa1d1c1Bd1dBa0b1eBc2dBcB2d1bB2c10b2d2b10cB2dB2c21bBBdBd2bBBe2a4e2a2f3d1c2bB1cBb1Bb3a3bBeBBaBd1BbBdBb2b1aBeBaB1d1e20c1dBb1c2dBBaBBaBa2aB1d1d2bBa1aBBBaBd11aBc1Bc1cBa1b2dBdBeBeBdBbBaB2a2c1Ba1b2a1aBb112aBaB2a21d1b3dBBd1aBdBa1d2cBd1d3dBe2cBaBe1d2b0a2d22c1c1a1dBb1d1d1f1BB1cB1cBc1Bb1aBd1e2e",
+    "task": "c2BB0fBgB00g1aBe2h3h2g3e0b2lBg0d1b1fBa0dBi1a00f1h2fBc10Ba2cBg2c00e21gB0c1c0b1d1g0Bb0b0j2fBa2d1a30b3b0f00b2e0BBcBcBaBdB0b3f1Bd0gBbBdBd1b1Bb1Bb1a0g0a1Bg000BB0B20b0cB1gB0BB0Bb0dBa1aBfBg110fBB0B0i1e0aBaBa2d0Bb2c1e1c2aBb1g2Bf0a0f1b1B0fBd1bBg0d0dBaBd0bB1bBh0h0j3f0cBgBe1b1c1dB0gBB0a0h20fBBgB1a0f3b10bBbB1c0a1b0b2d0eBg1aBa2b0b12b0h4gBa1gB0h1fBaBa4cB0f1cBd1b1eB1a0e3cBdBcB0a0h1d3c0h0f2i1f1g2f00a0eBeBBlBb3a3eBBaBa2f10B1a3aBh0d3Bg21bBb100eBa0010aBe102b1b00gB1d1hBa1a0002f2a1a00eBaBbBl1Be1e1a11fBg1f1iBfBh0c1dBhBa01c2dBcBeBa11e2b1d0c1f02c2a2a1fBh1Bg2aBg1hBbB1b2b0aBaBg2eBd2b2b1a0cB2b0bBBb1fBa0BgB1fBBhBa1BBg1BdBc0bBe0g1c0f0j0h0hBb01b2d0a1d2d2g1b0d0fB1BbBf0a1fBBg0bBa2c1e0c4b00d0aBa2aBeBi1BB0BfB0BgBf0aBa2dBbBBB00Bg0BcBbBBB1001B1g03aBgBa0b2Bb3Bb0dBd0b1g1dBBfBb11dBaBc1cBBBe1b21fBb0b00a0d1a3fBj0bBb0Bg0d0b2c2cB1g00eBBc1g0c3a1B0c0f0h1fB2a2iBdBa1fBb3d1g1l3bBe3g1h0h0e1a0g0BBgBf11B0c",
     "puzzleID": "9466266"
   },
   {
@@ -4448,7 +4448,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #9184596",
     "width": 40,
     "height": 50,
-    "task": "d3d1d2fBf1bBa2b2a1bBdBf1eBcB1cBa1d1b2e1d10dBc2b1c2d3bBd2e2d0d1d11c2d2dBd1b1cBBc02a11BBe2aB2b111b0BeB2bB1a2d1c2f1Bd2a1c1a2a2b2f2cBc3dBdBa1eB1a2d1f2d2b3a11d1e1aBdBd2BbB2d2d1d2d2dBgBdBd1d3dBb2b2a2e1cBaBa2Ba0B2a2BbB3a2Ba1b3aBb1a2aBBbBb2Bc2BaBc2b2eBB1c1d1b2gB2dBc12Bc1Bb3aBf1d1a1a1f2fBf2dBBcBc1a1c3aBb2bBa2bBa1b2a1fB1BeBBf2b3b1eB1eBdBd3a2c1Bd22eB1a2dBBbBB2e1BgB1eBdBdB2dBe2a2e1b1f12bBa0cBc1BaBdB2b1a1a1dBaBdBBc1bBdBc2d1dB1b1aBBbB1e2eBd3b1B2d1Bb21BbBa11e2a1BdBb4a2fBd4eB1d3f1aB0d3d2bBaB1b4dB1c1b0d11dBaB1c13b0bBd2a1fBd2dBdBBd3h2dBBd3d1dBfBaBdBbBb21c11a2dB1d0b1c2Bd2b11aBb1d2dBBaBf1dBBe1dBf3a1b1d0Ba0e20a1b1BBb12d1BBb3dBe1e2Bb1BaBbB1d1dBcBd2b2cB2dBaBd1a1a1b10d3a1BcBc3a1b11f1b1eBa1e2d2Bd1dBe21gBBeB12b1Bd3a1Be2Bd2Bc2aBdBd2eB2e2b3b1fB2e2B1f1aBb1aBb2a2b2b2aBcBa2c2cB2dBfBf2f1a2aBdBfBaBbB2cB1Bc2d2Bg1b2d3c2BBeBbBc3aB1c10b1bB2a2a2b3a4b2a2Ba11bBBa3BBaB2a1a3cBe2a1b3b2dBdBdBdBg2dBd2d1d2d2Bb12d1dBa1eBdBBa3bBdBf3dBa1BeBa1d1d3cBc1f3bBaBaBc2aBd12f2c2dBaBBbB0e11b2BBb31a2eB11Ba1Bc1BcBb3d3d1d1c3Bd1d1d1eBd3b2d0c4b1cBd11d1e1b3d3a1cB3c1e3f1dBb1a1bBaBbBfBf2d0d2d",
+    "task": "h1gBg1d2b0d2a1aBbBa21BBj01a2fBfBBBe1Ba3hBh0g1d0eBgBj0f20h2c00h0d2gBgBd0h1c10b2aB1BaBb1Bg1k0fBf2bBd0b3aB1d12d00f1hBg4g2aB10bBBBhBh2b0dB0Bl2a0B2g01dBaBf1d1fBa1dBb1c0d2aBbB1c2gBaBg1f0BaBBB3d0dBd1B0fBbBBBd1dBaBaBb03aBa00h1gBBBjBf1BaBb2cBg0a0aB11gBcBbBj21c2aB1aBc0b1aBa10b1aB00eBBb4d2eB1BdB1jBf1fBBh1a1B0aBa2eBf2dBfBa1gBBaBfBbBdBg3h1fBg0b0d1bB2dBe0BBfBdB2dBb1Bc2c0f10BB1eBaBg0aBh0a2h0Bg3e11B0b2g01d1aBaBe2b3a1a0gBb2eBiBc12bBa1a0BBe2dBe001a2aBb12c1i1e0b2gBaBaBb2eBa2aBdBBg1b0BB1e2g00hBa1h1a0g2aBeBBBBBf1c0c3BbBd11d0f110e0dB2bBd1b1g2fBh0g0d0bBfBa20gBaBfBd1f2e0a0aBB1a1hB1f0fBj0Bd11Be0d4b00eB10a0b12aBa0b1c1aBBa0c22j1bBc1g0BBaBa1g1c1b1a20f0j1B0g1h01a2aB2b0aBaBdBd001b1fBBBdBd1dBB1Ba0Bf0gBa0gBcB0bBa2dBc3b0d0a0f1d0fBa0dB0g10BaBl20Bd0bBh1h10Bb1BBa2g0g2hBfB1dBBdB0a0b2dBb0f1f1k0g1Bb2a100a1b02c0h1d0gBg2d0h00c1h2Bf0jBg1e1d2g1h2h1aBBeBBBfBf2a21j1B02aBb1aBaBd0b2dBg0g1h",
     "puzzleID": "9184596"
   },
   {
@@ -4468,7 +4468,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #8621256",
     "width": 40,
     "height": 50,
-    "task": "d1d2d1B1cB11a12c1cBbBd0c21c2d2BBd11eB1c2Bc1c12b1Bd1d0c02bBd1a3a3b0d1Be1d2d1Bb2Be0Bc2BbBa2bBBc111Bd2d1d1c1eBgB2a2a2f1dBb3a2dBg1aB2c2fB11a22d1a11Bb1aBc2f2d1c11aB2cBb2a2d2bBa2a2c1BBdBd1bBe2e21f2c2BBd2c1dBaBaB1cBB2dBb1bBc2a20a1aBb1a1dBd2bBa1Bc2gBdBaB1cB3a2d1eBc0f1bBa1f1d2a2dB11eBBaBbB21bBBb2a2e2e3dBa1a1fBc11B1fB2a3a1e3aBa2Bb1cBh3bBd2a2b1cB2c2cBf0b2b2b1d1a1d111d2aBd11e2bBBd1Bc2dBe2bB2cBB11b2bB1bBd2a4cB1cBe2a2f1d2bBd1dBeBe1Bc1b3bBfBb1aBdBe0Ba2cBdBaB11g1aBb2a2bB1cBd22dBcB2c1d2c1dBd1a1a11d1dBdBaBB02aBb2cB1b0a1dBB1BBaBc2a2h1eB1Bc1B0dBf2a2bBa1d3a1b1aBfBdB1Bc121e1hBaBc2aBBB11d1a2b12cBb2a111Ba1d1d1d12a2aBd2d2c1d2cB1cBd11d1c11b2a2bBa1gB11a4dBc1a2BeBd0a1bBfBb2b3cB1eBeBdBdBb1d2fBa2e1c10c2aBd2b21bBb11BBc2Bb1e2d2cB1d11b1e1Bd2a2d1B1d1a1dBb2bBbBf1c3c1BcBb2a2d1b1hBc2bB2a2a2eBa2a3BfBB0BcBfBa0aBd3e2e2a1bBBbB12bBa1BeBBBd1a2d3f1aBb1f2c1e1d1aBBc3BaBdBg1cBBa1b1dBdBa1b2a1a1Ba1c1b3b2d2B1cBBaBa3d1cBdB11c3f12eBeBbBdBd10Bc1a3a3b1dBaBb2c11a1Bc3d1f2c2aBbBB2aBd2Ba111fBc13a2gBd2a3b2dBfBa1aBBg2e0cBdBd1dB011cB1b0a1bBBc2BeB2bB1d2d2e1BdBb1a4a2d1b21cBd1d21b1BcBc22c2BeBBd1B1d2c12c2d3bBc2cBBa1B1c1BBd1d2d",
+    "task": "aB1eBgBgBbBfBBf1b1aBa11g1Be1f2a0b2i0b0b1f1g2b1BaBaBe1dBe101dBc10c2b0aBlBe0aBg2aBg1d0f2cBgBeBb1gBf1d4aBB0a0iBB0f0Bb10eBd3b2bBg1c0e0c1c2c3c02b2b3a0fBf1cBiBBd1BBc1bBe3b1d1eB0cB1BgBBb1gBi3i11f0c20gBa2aBe3g1e2b00Bd2eBa0a0eBBc1b00dBb0a0c2aB0Ba10c1a1g20cBbBBBeBcBc0Bg2aB11g1dBjBa0bBi1b0b2b0d2c10BhBBcBoB0cBBg3e0bBaBg1b2g1aBd1g10Be003bBgBeBf0aBfBa00f1dBb0g3c1c1gB0l0aBd1a3f3g3bB0kB00a0aB0eBh1BbBeBd0aBhBaBBd10g0a3cB0a1a1bBaBg3b0d0f2eBaBd0a1e3f0d2b0g0a0bBaBa1Bc0a2g11dB0a0h3aBdBeBbB1h0e01aBa10Bk00bBg1f2a1d0aBl0BgBc1c2gBb2d1fBBa0fBaBfBe1g0b101e00Bg1d0aBg1b0g0aBbBe1gBBc0Bo1cB3hB0Bc1dBbBb1b0iBb0aBj0d0g110aBgBBcBc0e0B0b1c0Bg1a0cBBa1B1a2c1aBb0dB0b2cB2e0a2aBe2d0B0b2e0gBe1a0a0gB1cBfBBi0iBg0b30g2BBcBBe1d3bBe1b3cB01dBBi0cBf1fBaBbBbBBc1cBc1cBeBcBg3b2bBd2e2BbBBfB02iBa1BBa1d3fBg1b1e1gBc0f2d3gBa2gBaBe0lBa3bBcBBc0d10Be1dBe0aBa03b0g2f1b1b0i1bBaBf1eB1g1Ba0aBb0f2Bf2b0g1gBe11a",
     "puzzleID": "8621256"
   },
   {
@@ -4478,7 +4478,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "Monthly 40x50 #8339586",
     "width": 40,
     "height": 50,
-    "task": "b1d1dBd1b1a1d1dB2a2aBd2eBa2d1fBb3dBc3d2eBe12dBa2bBa2bBBd2a3aB1fBfB1dBdBa3BfBcBb11Bb2c1a0c22a3bBa0b2b2c2b1b1d2BdBB2a2b3bBd2bBaBBb3Bg2a1Ba1aBdBdBbBBe1f11dBa1a2bBdB2b0b2dBdBBd2fB2a12Bd3cBBe1Bd1cB2c2B1fBaBBc1d21aBd1aBbBa1a12cB0bBf1b1b2a1dB21bBBc3d1Be2b2bBfBb2BeBBd2d2bBa2a2b3b1a1cBBfBe2aBdBe2d2cBBcBaBd2aBb3d1B1BaBb2aB1b2dBaBaBc3fBhBBb1BdBcB1d1b2bBd2a2BeBbBd2Bf3dBBd2BaBBb2aBc1f2d1b3a31aBb1aBd1aBbBcBd2a2b12b1b3dBd2c2d2fBe1b3bBd1dBd2d3c2BeBd3b1BdB2cBBa2b2b2a3a2b13aBe2d1dBcBd21a1aBb1cBd3a2bBaBaBB12cBaBeBdBf1b2a4eBb1b2Bb1c1cBa1cBdBBeBb2dBfBd3cB1dBBcBdBf1d2bBe2BdBc1a4cBc2bB1b1b1e2a2b1f1d3e1a1c12B1aBa2b2a2d1c2bBa1aB3dBcBdBd2eBa1Bb4a2aBb1b2aBBc1BdBBb2d1e12c2d2dBdBd2b3b2eBf1d2c1d1dBb1b22bBaBd4c1b2aBdBa2b1aB2a2bBdBf2cBa1b21aB2d2Bd4f1Bd1b1e1Ba1d2b3bBd2Bc2d1Bb3BhBf2c1a1aBd2bB2a2b2a11B1d1b1aBdBaBcBBcBd3e1dBa1eBf21c1a1bBb2a1a1bBd2dB1e2Bb1f1b2b1eB1d3cB2bBB2dBa1b2b1fBb1Bc22a2a2b2aBd1aB2d2c2BaBf1B2cB2c1dB1e1BcBdB21a2Bf1dBBdBd3b2b11dBb3a2a3dBBf1e13b2d1d1a1a2BaBg12b11a2b3d1b2b2aB1BdB1dBb1b2c2b2bBa1b2a13c1a3c1bBB1b1cBf13a1dBdBBfBf12a2a1dB2b2aBb1a3d1BeBe1d2c2d1b1fBdBa1e1d2a1a2Bd2d1a2b1d2d2d1b",
+    "task": "Bg3cBBB1Bj2aBgBc0hBBbBaB0cBf1g21d0g0bBBfBfBgBcBgBj3aBa0aBbBa21Bd0b1d1aBcBdBcBc0b00f10c1fBdBiBj0eBe0aBb00B3b1e1b2iBi00gBaBgBaBcBa1a1Bk0a1eB0gBd0f3a1a10b2i0b0c2b0e0b3Bf2aB1h0dBb0b0d1B03bBfBhBfB2d10e3p0a1bBBb0b1d1cBbB2m1f0b2a30g2cBd11cBf102f3cBBfBg2c1c0c1aBf3g1b0Bg1eBb2f1bBi2gBBb1fBjBbBBc1g0b0cBe00bB1g0aBBaBBhBaBi0d0cB03e0a0c2c0B2g2d3c1cBa3i0BBaB1h3a2d3gBaB2aBgBBaBaBi0dBc0b1a1b0gBe11c110fBbBdBg2Bb200d0a1j01gBe4aBc1f00f2cBa2e1g3BjBa0d2B1bBBgBdBbBfBB1cBBe0g1b2aBb1c0d1i1aBa00g0aBBa3gBdBa0h10a1B0i3a2c0cBd0gB10cBc1aBe10Bc1d1iBa1h0BaBBaBg01b00e3c1b0gBc21b0j1f2b01g1i1b1fBb1e2g11b0g0fBa0c0c1c1g0f10cBf00Bf0cB0d1cBg22a1b1f1mB1bBc0d1b0b00bBa0pBeBBdBBf3h3fBb01B1d2b1b0dBh0Ba2f1BbBe0bBcBb3i0bB0a2a2f1d0g1BeBa1k1BaBa0c1aBgBaBgB0iBi3b2e1b0B1Bb0a0e1e0j0i0dBf1c21f00bBc1cBdBc1aBdBbBd1BBa0b0aBa1aBjBg2cBgBf0f03b0g1dBBgBfBc11a2bB2h1c2gBa1j1BBB0c0gB",
     "puzzleID": "8339586"
   },
   {
@@ -4488,7 +4488,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8057916",
     "width": 25,
     "height": 25,
-    "task": "eBa1d1dBc2c0c1Bd2d2a2b2g2BeBbBeBaBb2dB2dBa2fBfBBaBaBaBa11bBa1aB1aB1Ba1e1BaBcBaBbBeB1cBd1cBdBa1cBc2aBbBBe2a2f1dBd2bBBb2dBdB2aBb2bBBf2cB1f2BBdBc3b3aBbBBe2d2BaBBcBBaBgBaBd2dBa0g1aBBcBBaBBdBe11b3a2bBc1d0BBfB2cBfB2bBbBa31dBd2bBBbBdBdBf3a2eB1b3aBc1cBa3dBcBd2cBBeBbBaBc2aBBe1a2B2aBBa2aBb3BaBa1a1aB2fBf4aBd2BdBbBaBeBbBeBBgBbBa3dBdB2cBc2c1dBd1aBe",
+    "task": "iB0gBfBd0BB2a01e2aBc3b1a2hBd0Bb1aBBd1aBBdBjBi2d1j2aBg1dBgBcBBf0gBB2cBcBc2bB1b1b3gBBBdBb1cBa3dB0g2d10BaBaBd1B1gBBhBfBi2dBcBg1bBBfBc2f1Bb2g1c2dBi1fBh0Bg1B0dBaBa0BBd4g1Bd1a1cBbBd0B1gBb1bBBb2cBcBc01BgBfBBc0gBdBg1a2j1d2i3j1d0BaBdBBaBbBBd2h1a1b0c3aBe2Ba11BBd0fBgBBi",
     "puzzleID": "8057916"
   },
   {
@@ -4498,7 +4498,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7776246",
     "width": 25,
     "height": 25,
-    "task": "1cBb1eBf2BgBBd1b1dBbBB2d1Bc1dBbBc2aBfBeBfBaBeBB1BBB1bBBB2a2Bc1dB1bBd2d3dBd1aBaBaBbB2cBd2bB2bBb1dBcBaBbBaBdBe0dBf3b2bBBB1BBbBbBa2dBa4aBdBf2e1fBdBb3BcB1eBeB0g2aBdBaBdBa2gBBe1eBBcB2bBdBfBeBfBdBa2aBd3a4bBbBB1BBBb1bBf3d1eBdBaBb2a2c1dBbBb31b2d3cBBb2aBaBa2dBdBd1dBbBBdBcB1aBBBBbB1BBB2Be2a2fBeBfBa2c3b1dBcBBd2BBb1dBbBdBBgBBfBe2b1c1",
+    "task": "aBh1c1bBBb10d1jBaBb1cBBa2c2aB1B1fBaBdBaBcBdBfBa0cBBb2B1hBb0BfBkBe1dB01Bb0dBe4b0cB1hBaBcBBa3cBhBbBaBb3aBd0B0l3cBhBfBc3aBc0cBB1b1jBa0f2gBBB2aBdBe2d0aBB10gBfBaBj2b0B1cBc3a2c1f2hBc3lBB1d1a1bBa1bBh2c2aBBcBaBh1BcBb1eBdBb2BBBd0eBkBfB2b1hB00bBBc1aBfBdBcBaBdBaBf111BaBc1aBBcBbBa1jBdB2bB0bBc1h0a",
     "puzzleID": "7776246"
   },
   {
@@ -4508,7 +4508,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7494576",
     "width": 25,
     "height": 25,
-    "task": "Ba1d2e1dBa3jBdBeBBBaBBBaBb1Bf2d1dBa1f1cBdBBcBcBB2cBdBb1aBd11eBeB1eBaBf1c3a1e11e1BdBb3aBa2B2c1aBbBd1bBBbBdBf1c3b1Ba1d2c1bBa0eB1dBcBb1Bb2c2b1d1aBbBBdBfBfBbBa1aBbBB1aB00bBaBaBbBf1fBdBBb1aBd3bBcBbBBb1cBdBBe1a1bBc1d2aB0b2c3fBdBbB2bBd2b2a2c1BBaBa1b2d01eBBeBa3cBfBaBe2Be3e1BdBaBbBdBcBBBcBcB1d2c2f2aBd1dBf01bBaBBBa3B1eBdBj3a2d1e2dBa1",
+    "task": "i2BgBBbBhBB2f2cBb00Bb0cBb2dBBdBbBf2cBB1hB0aBcBdBh12bB0a1h0e0cBBaBnBh0f1Ba2cBc0a3bBa1B2cBeB2bBg2g1Ba2bBb2BgBb1cBBBa0BBg0fBcBBf1aBg0cBaBe2aBc2cBaBe1a3cBgBa2fB0cBfBgBBBaBBBc0b1g0Bb1b2aBBg1g0bBBe1cB0Ba1bBa1c0c1aB2fBh1nBa20cBeBhBaBBb12hBdBcBaBBh1BBc1f2bBdBBd2b1c1bBBBb2cBfBB1h1bB1gBBi",
     "puzzleID": "7494576"
   },
   {
@@ -4518,7 +4518,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7212906",
     "width": 25,
     "height": 25,
-    "task": "1cBd1b2eBcBbBcBeBbBbBcB3a3bBbB0b1dBbBa3cBdB2d1bBb1Ba2a3dB2eBBd2dBdBf2e2e2BcBbBfBbBbBdBbBa21b3e2BdBd1b3eBBaBBd2aB1BdBdBc4dBbBBa1dBi3dBa1fBdBe1cBcBaBaBBbB2cBBdBBbBa2b1BdB2c1BbBBa2aBcBc1e2dBfBaBd3iBdBa22bBdBc1dBdBBBaBdBBaB2e2b3dBd2BeBb2BaBb1dBb3b1fBb2c01eBe3fBdBdBd1BeBBd2aBaB2b1b1d1Bd1c3a3bBd1b1Bb2bBa2BcBbBb0eBcBb2cBe3bBdBc1",
+    "task": "1gBe2bBd1cBeBBBg1i11hBBj1a0BBBBg1aBBBb3e1g2aBaBe3a1j3cBeB2Bd2cBg0d0bBc1cB0f011cBgBh1cBbBg2dBBiBiBBb2bBeBfBbBbBd1bBa2Be2b3aBcBB0e2aBaBaBeBB3cBa0bBeBBa3bBdBbBbBfBeBb0bB3iBi2BdBgBbBc1hBg3cB1BfBBcBc0b1dBg2cBdBBBeBc0j2a1e0a2aBgBe2bBB1aBg1BBBBa0jB0h1BiBgBBBe3c3dBb2eBgB",
     "puzzleID": "7212906"
   },
   {
@@ -4528,7 +4528,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6931236",
     "width": 25,
     "height": 25,
-    "task": "dBdBd1aBBa2aBe0bB2dB3cBc3c2cBcBeBdBdBa3e1aBaBdBfBc2bBe2dBdBhBdBBdB2aBaBB3aBdB2bBaBB2a3b1a2dBBa22aBaBBdBBeBbBeBa1c2dBfBgBeBaBaBc2d1fBbBa1d0eBbBBc1b2aBBBBd2a2aBbBBB2a2a1bBc3bBaBaBBB1bBaBaBdBBBBaBbBcBBb2eBdBaBb2fBd1c2a0a2eBgBfBd2cBa4e2bBeBBdBBa3aBBaBBd4aBbBaBBBaBbBBd0a1BBaBa12dBBdBh1dBdBe1b1c2fBdBa3a2e1a3dBd1eBc0cBcBc2cB3d2Bb1e2aBa2BaBdBd2d",
+    "task": "hBgBbBcBk1d1b2Bc0aBf21j02jBf0b1cBaBb2f0BBBBhBaBB0aBgBBBb0d2a3k2bBeB0aBeBB10aBB1c0aBb1hBBeBh0cBBc2hBj1dBbB1dBBd2aBkBdB1c2g2aBe2bBeBb1eBa1g2cB0d2kBaBdBBd12bBdBj0hBcB1cBhBe1Bh1bBaBc10Ba0BBBeBa01e2b1k3aBd1bBBBg2aB2Ba3hBBBB1fBbBaBcBb0fBjB1j12f1a1cBBbBd1k1c2b2g0h",
     "puzzleID": "6931236"
   },
   {
@@ -4538,7 +4538,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6649566",
     "width": 25,
     "height": 25,
-    "task": "e2Bd2d1bBBb2a2c2cBd2eBBBiBdBd0b2dBaBcBd3dBb2a3d1b3aBcBbBaBfBb2aBcBa4bBBaBBb2a2cBc2a2d2aB2dBcBBcBa3bBa2eBa2BdBgBdBdBbBaBaBb1BdBd3aBBBdBc2eBdBdBa1dBB1bBaBbBaBbBaBBdB1gBB1aBa1c3a2aBBBgBBdBBaBb3aBbBa2bB12d2aBdBd3eBcBdB2BaBd3dBBbBaBaBb2dBd1gBdBBaBeBaBb4a2cBBcBd2BaBd3a3c3c4aBb2BaB2b3aBc2a3bBfBaBbBcBa2bBdBa1bBd3dBcBaBd2bBdBdBiBBBe3dBc1cBa2bBBbBd2d11e",
+    "task": "eBBB1fBBeBd1fB1hBB1Bd11f2b1eBlBc2gBi1c0dBb1g2d1c1d1BbBdBBBaBaBcBdBb3b1Ba0c1Bg0c1eBBdB1c1cBdBg3bB1c21bBi2hBbBb1BBBg1B0hB0bBBBB0aBcBaBBeBb1cBaBc1b1eBBaBcBaBBBBBbB1hB2BgB1BBb1b2hBiBb0BcB1b2gBdBc1cBBd0Be3cBgB1cBaB3bBb3d2cBa2a1B1dBbBBdBc0d0g2b0d2c0iBgBcBlBeBbBf0Bd1B2BhBBfBdBe11fB1BBe",
     "puzzleID": "6649566"
   },
   {
@@ -4548,7 +4548,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6367896",
     "width": 25,
     "height": 25,
-    "task": "eBfBa3bBb2c1d3e1dBBBc3fBd0dBeBd0cBaBd3bBb3a2fB2b3d3a2Bf2aBB0bBBcBBBaBcBeBjBaBBbBdBdBBBa2cBf2aBbBBBiBaBdBBBaBd1dBb2a1d3aBdB3bBaB1BaBbBe3d2cBiBaB2a2bBcB2c3b2BcBa2a3a2BBaBaBaBcB1b3c1BcBb2aBBa1iBcBdBeBb1aBB1aBb2Bd2a3dBaBbBd1dBaBB2d2a2iB2BbBaBfBcBaBBBd2d1bBBaBjBeBc3aBBBcB2b2BBa3f22a3d3b12f3a2bBb3dBaBcBdBeBdBdBf3cBBBdBe3dBc2bBb3aBf3e",
+    "task": "aBa1Bb1bB1cBBgBgB1b2b0B1bBa1d1e0aBeBaBb0Ba1g1BhBiBcBfBBBkBa2aBb3i2e1BaBBBBBBa2f1BcBaBBBfBfBa0eBcBa13bBi1c1BlBBe1c01c0eBd0bBBB1e1Bd1aBgBBgB1c1BaBa1e1aBaBBc1BgBBgBa1d11eBBBBb1dBeBcB1cBe12lBBc2i0bBBa0cBeBa2fBfBB2aBcBBfBaBB1BBBa2BeBi3bBa0aBkB0BfBcBi1hB1g0a01b1a2e0aBeBd0aBbBBBbBbBBgBgBBc1Bb1b10aBa",
     "puzzleID": "6367896"
   },
   {
@@ -4558,7 +4558,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6086226",
     "width": 25,
     "height": 25,
-    "task": "fBBf2dBdBd2Ba2d1d1d1BBBb2b3fBa1dBfBb3d3aBeBaBBdBd2aB2aBBaBcBb2a1a2dBeBBa2a3bBaBa0eBBaBb2BaBcBd2bBbBaBc2eB2Be2Bb2a3dBeBdBBdBcBBf2aBbBBdBe2b0dBd1eBBb2cB2bB3aBa2c2aB1b2dBdBaBd3d1bBBaBc1a2aB0bBBcBbBBeBdBdBbBeBdB1b1aBfBBcBdB1dBe1d3aBbB3eBBBeBcBa1b2b3dBc3aBBb2aBBe2aBa1b2aBaBBeBd3a2aBbBc1aBBaBBa3d3dB1a1eBaBdBbBfBd3aBf2b2b1BB1d1d2d2aB2d1dBdBfBBf",
+    "task": "bB1bB0dBBe2a2i2e1h0bBcBcBdBcB10a1b2hBaB2a1b0BBBdBhBfB1Ba1g1dBBBBfBp2BBBdBaBc1c1bB1cBB1f2i2cBeBg1cBf0Ba0BB1eBa2e2dBc1hBdBg2hB0dBBBBgB2cBBgBBB1d0Bh3g2dBhBcBdBeBaBe0BBBaB1fBc2gBeBcBiBf2BBcB2b2cBcBa1dBBB0pBf1BBBd0gBaBB0fBh1dB1B1bBaB1aBhBb3aBBBcBd0c1c3bBh1e1iBa1eBBdBBbB1b",
     "puzzleID": "6086226"
   },
   {
@@ -4568,7 +4568,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5804556",
     "width": 25,
     "height": 25,
-    "task": "d2a3eBd1aB1cBBd3e1a2bBeBbBdBbBdBBBeBbBa3cBcBdBB2aBc1dBBeB1b4cBc3BfBfBBdBbBb2a1Bd2BdBaBd3eBdBb2b2eBcBbBc2dBd1bBaBBbB1a1c1BfBBd1Bd2f21bBaBbBd21dBBBd21cBaBe2cBcBaBBbBBaBBbBBa2cBc2eBaBcB2dBBBdBBd1bBa2bBBf2dB2dBBfB2c1a2Bb2BaBbBd2d2cBbBcBe3bBb2dBeBdBaBdBBdBBa3bBb2dB2fBfBBcBc4bB1eB2d0c1aBBBd1c1cBaBbBeB0Bd1bBdBb1e3bBaBeBd1BcBBa3d1e2a2d",
+    "task": "1a1aBaBbBB0f0aBa2fBaBgBe0k2g1a0BaBcBaBB1d01Bi0bBdBh0gBd0aBBc3j1a0c0BBf3d1a1eBb1gBaBgBfBe2h3bBaBa3d0b2hBbB1dBdBaBh1h1fBaBbBB11jB1hBBBBaBBB1h1BjBBB1b1aBfBh3hBa1d0dBBbBh2bBdBa0aBb0hBe1fBg2aBgBb4e0a1dBf11BcBa0j3cBBa0dBg2hBd1bBiBBBd0BBa2c0aB1a2gBk0e2gBa0f0aBaBfB1Bb1a1a1a1",
     "puzzleID": "5804556"
   },
   {
@@ -4578,7 +4578,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5522886",
     "width": 25,
     "height": 25,
-    "task": "aBBaBc1dBd1a1dBe4eBaBcBkBb1cB2cBd1Be1BBd2a0cBB2BcBfBBaBe2b2b1d3a2aBb1BBeBdBg2dBdBBf2dBaBdBbBa2aB2dBBB2a1BBcBBdBBcBB2gBa1B2dBcBeBeBd4aBa2bBaBbBaBaBa1BaBd3a4aBaBeBc21dBBaBcBa21d11cBeBaBaBaBdBa12aBa2a3b1aBbBaBaBd1e1eBc3dBB1aBg2BBc2BdBBcB2Ba1B1Bd1BaBaBbBdBa2d1fBBd2dBgBdBeBB3bBaBaBdBb2b4eBaBBf0c2BBBcBa2dBB2e1BdBcBBcBb2kBcBa2eBeBdBaBd1dBc2aB1a",
+    "task": "BBh1bBBBBgBeBa1BfBbB21e22bBaB1dB2Bb3aBkBeBaBBBa4d1gBjBe1c1cBe2a0gBh3eBaBcB0g1Ba3fBBf2cB0BBBdBBBBaB1fBe02cBaBBBb1c1BcBe3aBjBd4aBgBf1Bh1Bg1Ba2aBBgBBhB2f2gBa1dBj3a2e2c11cBbBBBaBcBBeBfBBaBBBBd1BB11cBfBBfBa0BgBBc2aBe2h1gBaBeBc1c0eBjBgBd3aBBBa3eBkBaBbBBBd1BaBb20e1B0b0fBBaBeBgBBBBb2h1B",
     "puzzleID": "5522886"
   },
   {
@@ -4588,7 +4588,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5241216",
     "width": 25,
     "height": 25,
-    "task": "2dBa2dBBBBaBdB2e0b0d2dBc2BbBeBeBdBa2iBe1e2eBa1a21BBcBBBeBBaBBa2fBa22cBb20aBBkBeBcBdBBcBe0eBBd2dBaBfBb0dBeBdBb2c2d2dB2aBBB1b1BBd2aBBc111a2aBBeBBeBbBcBjBaBdBa2dBa1jBcBbBeBBe21a2a1B1cB1a1dB21bBBBBa2Bd3dBc1bBd1eBdBb2fBa1d2dBBeBeBcBBdBc2e3kBBa21bBcB3a2fBaBBaBBeB1BcBB1BaBa2eBe2eBiBaBdBeBe1b21cBdBd2b3eBBd2aB1B1dBaBdB",
+    "task": "fBg1eBc1a1c0bBb1Be1a2e1b2b1Bf1a1eBBbBb2gB2fBBBBBj0aBiBa1gBd1BB0aBaBbBh1eBB1bBb1mBgB2b13dBBd3bBcBaBc1e2b1e13c0kBg1aBBaBBeBb1b0iBcBcBd2g0aBg1dBcBc0i0bBb1eB1aBBaBg1kBcBBe3bBe1cBa1cBb3dB0d1Bb1Bg3m0b1bBB1eBh2b1aBa1BB1d1g2a0iBaBj1BB11fBBgBbBbBBe1a0fB0b3bBe0a1eBBb1b2c1a1cBeBgBf",
     "puzzleID": "5241216"
   },
   {
@@ -4598,7 +4598,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4959546",
     "width": 25,
     "height": 25,
-    "task": "d1dB1cBeB2cBc1B1f3c3bBe2a1eBfBdBg1eBaBeBe1aBBBaBB1BcBBa2bB2bBBaB2eBc4dBaBjBe3dBBBb22c1b2eBBcBbBBd1cBdBc1fBeBeBBa1a1aB3fBa2fBeBaBaBa3bBBBaBaB1bBdBBb1c3c2fBBa2eBe2aBBfBcBc2bBBdBbB2a2aBB1bBa2a1aBeBf3a2fBBaBaBa1BeBe1f1c2d2cBdBBb2cBBe2bBc2Bb0BBdBe1jBaBdBcBeBBa2BbB1bBa11cBBBBaB1BaBeBe1a2eBg0dBfBe1a2eBb2cBf2B1cBc11e1c1BdBd",
+    "task": "hBfBe1B1b2c2g2BBm0b1cBgBcBgBd1g10c1bBc3hBgBcBgBcBb2g2Bg0Bd1aBB1g0dBBaBeBdBbBcB1g0BBb3c01BBBd1d2cBgBBbBcBBa0b4g0g3fBb4jB2dB1dBcBdBBd2BjBb1fBgBg2b2aB1c2bBBg2cBdBdBBB11c0bBBBg3BcBbBdBeBaBBdBg0BBa0dB2gB2g2b1cBg1cBg1h0c2b2cB1g0dBg3cBgBc1b2mB21gBcBbBB1eBf1h",
     "puzzleID": "4959546"
   },
   {
@@ -4608,7 +4608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4677876",
     "width": 25,
     "height": 25,
-    "task": "BBdBbBc10d1bBe1a3bBBdBdBd1f3dBe1fBbBb2e2b1BcBdB1B2dBdBe1aB2a2eBBdBb1dBc3aBcBBBb21c1bB1cBg2aBbBcBe3iBdBaBbBaBaBb0a2a1B1aBbBcB2BaBdBhBc3aBbBd3c2eBa2bBf1dBcBB1dBBaBBcBBaBBd2BBc1dBf3bBa2e2cBdBbBaBcBhBdBa1B2cBbBaB1Ba3aBb3aBaBbBaBdBiBeBcBb2aBg2cB1bBcB2bBB1cBaBc1d2bBdBBeBaBBa2eBd1dBB0Bd3c1Bb2eBb3bBf1eBd2fBdBdBdBBb3aBe2b1dB1cBbBdBB",
+    "task": "BbB1b0B1gBBfBa30fBe1aBdBBfB1bBBa0f0a2f1aBe2eBBBBBdBgBc1c2eBa00g1gB2c0hBg0Bi1bBg1g2a11bB0Ba0bBb1B1c0c2Bh1b2eBb1BBaBf2aBaBaBh1e1aBbB1aBg1i1gBBcBBg2iBgBaB1b2aBeBh2a0aBa0f1a00Bb1eBb3hBBcBc0BBbBbBaBBBb02aBg1g4b1iB0g1hBcBBg0gBBa1e1c1c1gBd1B1BBeBeBa0f0a2fBaB2bB1fBBdBaBe2fBBaBfBBgBBBbB0bB",
     "puzzleID": "4677876"
   },
   {
@@ -4618,7 +4618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4396206",
     "width": 25,
     "height": 25,
-    "task": "aBbBd2bBd2bBcBdBaBd3cBBBBd2b2b2dBb2eBc2g3dBbBBcBBd1BbBcBBdBc1BbBdB3aBeBaBb3a3d2BBa2aBc3b0BaBb2aBbBdBd2dB2cBaBa2h2BeBbBd3e1e3aBBBaBdBdBcBBd3f1Ba21dB1bBBdBdBdBd2Bd2Bd3a4aBdBBdB1dBd4dBd0Bb11dBBa2BfBdB2c2dBdBaBBBa2eBe2dBbBeBBhBa2aBcBBdBd1dBbBaBbBa1Bb4cBa1aB1BdBaBb2aBeBa2BdBb21cBdBBc2bB1dBBcBBb3dBgBcBeBb3d3bBb2dB11Bc2d1aBd2c2bBdBbBdBb2a",
+    "task": "c1i1gBBdBcBgBBBa3cBlBaB1a1f3a1i1Bb2iBB1B0aB1dBBg1jBc0a1j2d0BBbBaBgBcBdBaBb1B0Bi2B0d2a2cBBbBcBfBiBhBa3m1BdBeBaBaBaBgBcBcBb1b2BaB1f1a3cBaBf11aBBbBbBc1cBgBa1aBa1e1dBBmBa0h0i2fBcBbBBcBa1dBB2iBBBBb2aBd2c1gBaBbBBBdBj2a3cBj1gBBdB3aBBBB1i2bBBi2a2fBaB3a2lBcBaB1Bg0c2dBBgBiBc",
     "puzzleID": "4396206"
   },
   {
@@ -4628,7 +4628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4114536",
     "width": 25,
     "height": 25,
-    "task": "cBdBfBdBa3b2eBf3b2BeBBfBb2dBBbBBe1Be0e0BeBbB1bBa2dBaBBBf2Bf1B2a2c2dBdBgBbBb3bBbBBbBaBeBdBbBc2Ba1bBBb1dBdBcBd1aBb3b3aBaBb1bBa2a2eBBa1BdBb1dBc1a1i1B0bBaBBcBb1g2a2bBBBc1B2bBa2gBbBc2Ba1b2B1iBaBc2d1b1d1Ba1BeBaBaBbBb1aBaBbBb2aBd2cBdBdBb2BbBa22cBbBd2eBa3b2BbBb3bBb1gBdBd2c2aBB3f1BfBBBaBd2a2b11b2eBBeBeB0eB1bB1d3bBf12eB1bBf3eBbBaBdBf1d1c",
+    "task": "e1hBbBc1Ba22dBBb2jBlBgBa2BeBc12dBe1d1a1B1Bb2f2dBc1n2b1bBg2gBd0i1d1cBBgB0c1BeB1aBgBBa3e1a1b1BBBfBBa3aBaBa1dBBe1a1b1gB1bBb3iBBBbB0cBbBfBBe1BfBb1c10b0BBi0b2bBBgBbBa1eBBdBa1aBa2aBBfBBBBbBaBeBa3Bg3aBBe01cBBgBBc2dBiBdBg0g1bBb3n0cBd4fBb0BB1aBdBeBdBBcBe3BaBg1l3j2b12d1Ba1Bc1bBh0e",
     "puzzleID": "4114536"
   },
   {
@@ -4638,7 +4638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3832866",
     "width": 25,
     "height": 25,
-    "task": "dB1Bd1eBBdB0a3dBdBa3a4dBa2f1d2dBaBaBBBBcBf2dBaBdBd0Ba1bBb2a1dBcBBhBeBdBa2e1BaBa2bBdBa1bBcBfBdBc3eB2bBBb2fBBBb2aB1dBBa3e2dBfBb1gB3cBbBaBbBBc1c1a1bB1dBbB2aBc1hB1BcBcBc1BBhBc1aBBbBd1BbBaBcBc11b3aBbBcB2gBb2fBd1e3aBBd2BaBbB2BfBbBBbBBeBcBd2fBc1b2aBdBb3a2a2BeBaBd1eBhB1cBdBa3b2bBa1Bd2dBaBdBf1c1BB3aBaBd0dBf1a0d1aBa1d2d1aBBdBBeBd1BBd",
+    "task": "a1jBdBbBeB2e2g2a1m0B3g2d2d2BBcBaBbBBdBlBc1h0B0h0gBe1BbBb1dBeBc0e2BBaBBa0aB2hBdBa0gBdBb2f1aB01eBBeBa1BaBa1cBBf0c0aBb2f2d1b1BgBBBo2aBa2a3oBBBgBBb2d1fBbBa1cBf0Bc2aBaB3a3eB1eB00a0fBb0d0gBa2dBhBBa0a0BaBBBe1cBe0dBb2bBBeBg1h0B0hBcBlBd20bBa0cB1Bd1dBg2B0m1a2g2e2BeBbBdBj1a",
     "puzzleID": "3832866"
   },
   {
@@ -4648,7 +4648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3551196",
     "width": 25,
     "height": 25,
-    "task": "dBc1dBbBb2aB2aBa3d3fBdBBd1dBfBaBc1BdBb1eBc3d1c2dBaBBa2cB3aBaBcB1f4fBBe2bBa1aB2eBBdBa1c2dBb2dBaBb3aBBdBb2b3aBBc3b2dBb2b2gB1c1Be2dBcBeBeBb3bB1Bb11BfBd1cBdBdBb2dBaBb2bBaBd4b2d3dBcBdBfBBBbBBBbBb2e1eBc1dBeBBc1BgBb3bBdBb2cB2a3bBb2d20aBb3aBdBbBd2c1aBd3Be2BaBaBb2eBBf2fBBcBa2aBBcBaBBa1d3cBd2c0e3bBdBBcBa2fBd2dBBdBf2d2aBaBBaBb2b1dBcBd",
+    "task": "h3hBBBa2b2f1Ba3hBc1hB1aBjBe0b1BgBBBg0gBeBBBhB1a2BB0g0e1hBBBi3c1b0c1BBbBd0e0iBb2Ba11b1aBbB10b0bBa1e0fB1cBa0Ba1aBeBBBfBb0Ba0cB1aBdBbBdBaBfBbBaBa3BeB1aBaBbBf0aBd0bBd1aBBcBaBBbBfBBBeBaBaBBaBcB2f0eBa1b1bBB1bBa1b12aB1b2iBeBd0bB0BcBb0cBiBBBhBe2gB1BBa0BhBB1eBg2g1B1g1Bb1eBj1aBBhBc1h2aB2fBbBaBBBhBh",
     "puzzleID": "3551196"
   },
   {
@@ -4658,7 +4658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3269526",
     "width": 25,
     "height": 25,
-    "task": "2cBdBe2fBcBc12a2d1Bc12c0cBcBd2dBdBg1cBd1aBaBb2BBBdBB2a1bBaBbBe1cBdBaBBBaBcBb2aBBBBBdBdBc11BeBb2a3bBB12b2aBfBgBa1BfBd1bBa2BcBBbBdBdBdBbBBcBcBbB2dBBcBBd2dB1a1eBa3a1b1f4a2aBBaBBa3a3fBbBaBaBeBa1BdBd3Bc2Bd2BbBcBcBBbBdBd2dBb01cBBa3bBdBfBBaBgBfBa2bBBB1b1aBbBe1B1c2dBdB2BBBa2bBcBa1B2aBd2cBeBbBaBbBaBBBdBBB2bBa2aBdBc1g1d4d2dBc2c0cB1c11d1aBBcBcBfBe1d1cB",
+    "task": "d0BB2c2eBa0BbBgBcBfBbBbBB21gBgBBlBaBg0bBb3aBgBBdBc1hBd4dBBa2d00BbBa1BdBj1iBd2bBc2cBBjBd2g1iBa0BaB2BfBBaBjBiBaBc2aBd0bBc2cBa1Bb2gBeBaBeBg2bBBaBcBc1bBdBa0cBa1iBj1aBBf2BBaB0a2i2gBd0j2BcBc0b3dBiBj1dB2a0bB0BdBaBBd0d1h3c3d0Bg1aBb2b2gBaBlBBg0g2BBBb1bBfBcBg1bB0aBe2c0BB1d",
     "puzzleID": "3269526"
   },
   {
@@ -4668,7 +4668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2987856",
     "width": 25,
     "height": 25,
-    "task": "d1d2dBdBcBaBdB1c1bBa1e21bBc1a1dBBBd1g2eBdBa3c1aBgBBbBBdBaBBdBa1dBe3aBB1c3eBc2aBBdBa1c2bBdBdBa2dBbBaBd12bBc1dBa3eB1bBaBbBa1B2d4d2bBdBgBa1dBfBb3dBcBe1a2bBBdBbBa11dBaBa2dBBa1b2dBBbBaBe2cBdBbBf2dBa3g2dBb1d2dBB1a2bBa1bB2eBaBd1cBb2BdBa2bBdBaBd1d2bBcBa2d12a2cBeBcBBBaBeBd1aBdBBaBdBBb2BgBaBc3a2dBe2gBd2B2dBa0cBbB3eBa2bBc1BdBaBcBd2dBd2d",
+    "task": "c1Bb1d0bBbBBb1e1cBB2gBa20dBgBh1c1d2gBjBi0B2bB2b1e0aB0i2aBBdBeBfB1gBa3gB2b0a0hBcBbBbBhBd2dBBB0a0l2dB0aBf1aBBgBBb00dBBc0BhBBe0BaBe01BBBc2cBcBBB12eBa10eBBhBBc1Bd0BbB1gB0aBfBaBBdBl2aBBBBd2d0hBbBb1cBhBa1bBBgBaBg21f0eBdB0a1i1Ba2e1b2BbB00iBjBg1d0c2hBg2dBBaBg1B1c1e1bBBb2bBd0bB1c",
     "puzzleID": "2987856"
   },
   {
@@ -4678,7 +4678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2706186",
     "width": 25,
     "height": 25,
-    "task": "aBaBc2bBaBBa1BdBBg0e2dBb1a2dBdBaBeBaBc3b1b3d1bBdBb3dBaBbBb1eBcBBaBa3d1bBBb1b2a2d2cB2aBeBBfBeBfBdBaBb2dBbBc2BBd2c2dBdBdBbB3dBa2d1aBBaBa2bBcBBa1cB2bBBdBiBfBdB3dBa3d2cBBaBBc2d2a3d2BdBfBi1dBBb12cBa1BcBb1aBaBBa3d3aBd3BbBdBd2d2cBdBBBc1b1dBbBaBd1fBeBfBBeBa1BcBdBa2bBb2Bb2d1aBaBBc2eBbBb1a2d3b0dBb2d1b2b2cBaBeBaBd2dBaBb2d3e2gB1dBBaBBa3bBcBaBa",
+    "task": "h1gBBkBfB1BcBBb0dBa1BgBd1B1a1a1BaBg3gBe2a3gBBBBBcBd11iBBBBd3c2bBBh0bBc3cBa3aBdBdBBaBf1Bk2BBaBBb1gBjBa3cBe1g1aBeBgBc3cB10g03f0cBaBgBgBg1a0cBfBBg11Bc2c2g0e3aBgBeBcBa0jBg1bBBa0B1kB2fBaBBdBd2a2aBc2c0bBhBBb1c3dBBB1i10dBc1BBBBgBaBeBg1g2a0BaBa0B1dBgB0a2dBbBBcB1Bf1k1Bg1h",
     "puzzleID": "2706186"
   },
   {
@@ -4688,7 +4688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2424516",
     "width": 25,
     "height": 25,
-    "task": "aBBf2aBaBB1cBBdBa2bBd2eBa1a1Ba2e1f3eBfBaBc3dBb2cBd2c2b3cBb2BcBe2hBBBBeBBb2cB1b1BcBf2cBaBBaBfBBc1BdBdBB1a1cB1d2aBd2d1BeBd2cBaBaBdBfBc1BbBdBa1dBa112c2BeBBbBaBc1eBBdBa2dB1eBc3aBbB2eB2cBB2aBd2aBd2bBBcBfBdBaBaBcBdBeBBd1d2aBd11cBaBBBd2dBBc01f1aBBa1cBfBcB0b1Bc2b2Be1BBBhBeBcB2bBcBbBc1d1c1b4dBc3a3fBe3fBe3aBBa2a2eBd2b1aBdBBcBBBaBaBfBBa",
+    "task": "e1f1Bb1bBaBcBcBBgBBa0d2Ba0b0h3bBg2cBBg3iBb2jBeBgBb2gB0b0a0aBBBBb1bBBb3dBdBb3gBaBaB3bBiBi1cBcBa2a10b3a0hBhBbBbBcB0e3aBhBBc1BiBa1e10eB1eBbBe1b1e0BeBBeBa0iB2c2BhBaBeBBcBbBb3hBh1a0bBBa4aBc2cBiBiBbBBa3aBg1b0d2d0bB1bBbB1BBa0aBbBBgBb1gBe1jBbBi1g10c2g1b1hBb0aBBdBaBBg10c1cBa0b1bB1fBe",
     "puzzleID": "2424516"
   },
   {
@@ -4698,7 +4698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #2142846",
     "width": 25,
     "height": 25,
-    "task": "e1eBbBb1dBBc1eBdBa2c1BcBb1cBe3eBg1b4eB2aBcBBb2aBaBa1BcBBBc1aBa2dBfBa1fBf3b2eBBfBBBaBbBbBa1d1f2eBbBe1b1aBBd2eB2dBbBaBBcB2a2bBd2Bc1b2Bd1cB1cBaBiBaBBBaBc2a2dB2eBBeBaBeBBe3Bd2aBcBaBB0aBiBa3c2Bc2dB2b2cBBdBbBaBBc11a1b1dB1e2dBBaBbBe2bBe3fBdBaBb1b2aBBBf1BeBbBfBf1aBf1dBaBaBcBBBcB2aBaBaBb1BcBaB0e3b3g1e4eBcBbBc2BcBa4dBeBc2BdBbBbBe1e",
+    "task": "f2B2fBaBbBaBBhBgBBBBa3aBaBd11Bb0g0dB2aBfBaBBgBeBhBBd4b2fBg1g3dBBa0a2g0dBbBB00BdBB11dBBa1BdBeBaBg0gBhBbBa1eBdBBa0BeBBBaBf2c2bBBeBBfB2fBBa1b0b0dBbBeBbBdBb1b2aB3fBBfBBeBBb2c0fBa1BBe1BaBBdBe1aBb2hBg0gBa1e2d10a11dB2BBdBBBBBb1dBg0aBa01dBg0g1f3bBd1BhBeBgBBaBfBa3Bd2gBbB11dBaBaBa1BB1g3hB1aBbBa2fBB2f",
     "puzzleID": "2142846"
   },
   {
@@ -4708,7 +4708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1861176",
     "width": 25,
     "height": 25,
-    "task": "1fBa1dBBd2cBd1e2bBa2bBbBB2eBd1BcB1dBf2bBBd2bBdBdBaBBBdB1b3aBb1aBb3a21aBa3bBbBeBBcBg1eBaBBdBa2d2a2f1dBa3bBcBBdBaBb1eBcBb3BdBBBcBa3bBf2dBbBb1b1b1BBaBcBBfBbBBcBdB3aBa2bBd2a1dBdBa2d1b2aBaBBdBcBBbBf2BcBa10Bb1b2bBb2dBf1bBaBc1BBd1Bb2c2eBb1aBdBBcBb3a2d1fBaBd4aBdBBa2e1g3cBBeBb1b1a1a11aBbBaBb2aBbBBd1B2a0d1dBb2d01b2f1dBBcBBdBe2BBbBb2aBb2eBd2c1dB2d2a1f1",
+    "task": "f11fB1m3bBj1aBg4aBfBBh1fBaBfBaBe2BBa0d3c1d3cB1b2jB1hBb21g0bBh1gBBhBfBi1BbBjBc0g2a02bB0eBcBBgBeBBcBBa2bB00hBcBBdBa0gBc3a3Bc2BaBcBgBaBdBBc3h1BBbBaBBc1Be3g0BcBe1Bb0Ba3g1cBj0bB1iBfBh01g1h0bBgBBbBhBBj0b30c2d0c1dBa1B1eBaBfBaBf1hB2f4a4g1aBjBb4mB1fBBf",
     "puzzleID": "1861176"
   },
   {
@@ -4718,7 +4718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1579506",
     "width": 25,
     "height": 25,
-    "task": "Bb1dBaBBdBcBcBa2dBaBa2d2BB1c2fBd3d2aBBa1BaBgBbBcBcB1c1aBcBb3a2Bd2fBb2a3aBaBdBa2bBdBd3aBb2a1b1d11bBBBg3dBaBb2fBa2gBfBBb2cBBi2aBdBBbBe1BBa2a1eBBcBd0aBcBbBa2BaBaB2c2b1bBc2aBbBdBaBdBb2a0cBbBb3cBBaBa1Ba2b2c3a3d2cB2eBa3aBBBeBbBBdBaBiBBc2bB1fBg2aBf3bBa1dBgBB1bBBdBbBa2b3a1dBd2bBa3dBa2aBaBb2f2dBBa2bBc1a2cBBc1cBbBg1a2BaBBaBdBdBfBc3BB2dBa3aBdBa1cBcBdBBaBd3b1",
+    "task": "fBBbBeBa1f10a1c1c3fBdBaBhBBc0c01a2bBa2a2B0BdBB0dBBbBcBBa1BBeBb1nBbBBh0kBa2Ba2b0aBaBaBlBc0h3lBbBdBm1b1Ba0dBn0bBa0b1dBB1c0BaBb0gBd1BaBc2g2Ba1a1BgBcBaBBdBgBb4aB1cBB1d1b0aBbBn1dBa02b0mBdBb1l1hBcBlBa2a1a2bBaBBaBk1h1Bb1nBbBe1BBaB2c2bB0d2BBd0BBBa2a2b3a10c1cB0hBaBd0f3cBcBaB1f1a0eBb11f",
     "puzzleID": "1579506"
   },
   {
@@ -4728,7 +4728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1297836",
     "width": 25,
     "height": 25,
-    "task": "c1bBBb2eB2dBaBd2bBfB2d1b3a2e1f2dBi1eBeBaBdBgBdBBBe1B0Bd01aBa2dBc3bBBdBb1dB1dBBcBBBaBh0dBdBBf2B2a1eBd3bBaBcBeBBc2b2b3e1h1cBBBdB1dBa3d1BaBBc3dBcBBBb1d0Bc2aBcBBd0bBBBcBdBc2Ba1BdBaBd2BdBBBc1hBe1b2b2cBBe2c2aBb1dBe0a0BBfBBd2dBh2aBBBcB1dB2d3bBdBBbBcBd2aBaBBdB1BBeB1BdBg1d3a0e1e2iBdBfBe2aBb3d11fBb0d1aBdBBe1bBBb1c",
+    "task": "aBe2cBBaBaBBaBdBe22gBBk1aBBfBBBg1lBcBd2Ba0e10f2aBdB2bBfBBe2a0aBfBjBeB2g2c3eBBiBe2BaBBBa0fBc1c11Bb3cB1f11e0fBeBBaBcBeBa1i1g2bBa1dBbBe0aBe1bBd0a0bBgBi0a2eBc0aB1e2f2e1BfBBcBbBB2c1c0f3aBB1a2Be2iBBeBc1gBBe1j0f2a2aBe11f1b1BdBaBfBBeBa12dBcBlBgB00f02aBkBBgB2eBd1aBBaBaBBc1e1a",
     "puzzleID": "1297836"
   },
   {
@@ -4738,7 +4738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #1016166",
     "width": 25,
     "height": 25,
-    "task": "bBe3a2dBBBbBcBd1eBBdBe4fBfBd2cBBg2bBb1dBc2f4aBaBBa2Bc2d2aBaBaBfBBeB1dB2d1BBaBdBbBaBbBBc0Bg1d1d1dBgBBd1d2eBf2BaBa1bBb4dBaB11aB2bBdBc3bBcBd2e1BdBd2aBb1aBdBdB1cB2d1dBaBbBaBd2dBBe2dBc2b1cBd0b2Ba1BBa1dBb3bBa1aBBf0eBdBd2Bg0dBdBdBgBBcBBbBa3bBd0aBBBdB2d1Be2BfBa1a1a3d0c2BaBBaBa4fBcBdBb2bBg0BcBd0fBf1eBdBBe1dBc3bBB2dBa2eBb",
+    "task": "jBg1f1cB11g2e0a1cBb0BjBeBfBBBB1f1nBbBa3Bh0a1BBc110aBa4aBBBc0fBb11cBBcBaBg0bBa1c0fBaBbBBb0c10c1Be1dBbBBBh1dBBBBg2hBdB0gBcBg1b2c2cB2Bk1a1cBa2k01BcBc2bBg2c1g0BdBh1gB1B1d2h2B1bBdBe1BcBBc1b1Bb1aBfBcBa0bBgBaBcBBc1BbBfBcBB0aBaBa0B1c1B1aBh10a2bBn1fBBBBBf1e1j1Bb1c1a1eBgB11c0f1gBj",
     "puzzleID": "1016166"
   },
   {
@@ -4748,7 +4748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9734495",
     "width": 25,
     "height": 25,
-    "task": "c2bBBeBB2a2Bd11d3d2dBa3b1bBhBd21b2bBBaBd3b0d1dBeBdBa1aB1bBBBBaBeBBb1dBBBbBb2aBeBdBb1cBdBd2aBc2Be4b1bBaBb3aBbBaBaBcBb1d2d3d2cBBbBdBdBaBbBBeBcBbBaBBbBb3a3g2cBf3d4dBa3aB2e1Ba3a1BeBBaBaBdBdBfBcBgBa1bBb1BaBbBc3e1BbBaBd3dBbBBcBd3dBdBb3c2a1aBb3a3bBaBbBb3eB2cBaBdBd3c2bBdBeBaBbBbBBBd0bB1eBa2BBBbBBa2aBdBeBdBdBb3d2aBBb4b1BdBhBbBb4aBd3dBd11dBBaBBBeBBb1c",
+    "task": "gBg0eBb0c0cB10e0a1aBcBBaBhBa10dBBBa2c1BgBaBBd0BBaBjBaB0bBa1cBj4cBe0b1Bc1e2aB1b1eBj1cBBaBg2e02bBBBaBj0l1b2aB1aBf2a1hBc1Bj0aBB1aBhBb1c0BBBe1bBa0e0a0bBeBBBBcBbBhBaB1BaBj1Bc3h1a0f1a11aBb3lBjBaBB1b11e1gBaBBc2jBeBbB1aBeBc2Bb0eBcBjBcBa2bBBa0j1aBB0d02a1gB2c0aBB0d1BaBhBa1BcBaBa1e11Bc1cBb0eBg2g",
     "puzzleID": "9734495"
   },
   {
@@ -4758,7 +4758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9452825",
     "width": 25,
     "height": 25,
-    "task": "1eBd2BBb1cBBcBd2cBbBa2f2BB2d2fBbBd1bBgBBaBa2cBBBBBcBaBb1bBeBc2eBbBa2a2b3dBa2b1c2BbBdBb2c1Bc1bBb3bBc1f1dBfB1dBcBBd1b2cBgBdBBcBBfBcB2c3b1Bb1dBa2e2cBa3dB1b1BaBbBBaBBaBb3dBa2dBb3aB1aB1bBa2BbBBd3aBcBe2aBd1bBBbBc1BcBfBBcBBdBgBc3bBd1BcBd2BfBdBfBc2bBbBb1c2Bc2bBdBb22cBbBaBd2bBaBaBbBeBcBeBb2bBaBc1BBB2c1aBaBBg2b1dBbBf2dBB1Bf1aBb2c2dBcBBc1bBBBd1e1",
+    "task": "g1g2g2eBBBa0cBa2b0bBa3Bb1a2BB2aBBB00dBBb2mBaBbBBfBBa0gBf2fBkBh1bBBh0bBfBb0aBbB1Bc1c13aBfBBBcBg1hBd4c1hBb1dBdBc3a2bB0eBB1kBBaBB0b1dBkB0bBg2b11k2dBb0B1aBBkBBBeB1bBaBc3dBdBbBhBc4dBh1g2cBBBf2aBBcBc2BBbBa2b2fBb1hBBbBhBkBf1fBg2aB2fBBbBa1mBb11dB0BBBaBB11a1bBBa3bBb3aBc2aBBBe0gBg2g",
     "puzzleID": "9452825"
   },
   {
@@ -4768,7 +4768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #9171155",
     "width": 25,
     "height": 25,
-    "task": "dBdBd3fBBg2dBdBBcBa2b2eBdBa2dBaBdBb3bBdBc2cBaBdBbBBaB1b2BBdBe3bBaBaBeBa1b1eBeBeBeBc2aBBeBBa2a3bBd3Bb3bB2a2BeBeBBbBdBaBd1f3aBcBdBeBc2e1bB1dBb0dBBaBBbBdBaBa1e2bBd2d1b1e3a3aBd2bB2a1BdBbBdBBb1e2cBeBd1cBaBf1d2aBdBb1BeBeBBa22bBb2Bd3b0aBaBBeBBa2c0eBeBeBe1bBaBe3aBa2b1eBdBBBb1Ba31b2d1aBc1cBdBb2bBdBaBd4aBdBe1bBa1cBBd2dBg1Bf1d2d1d",
+    "task": "aBgB1dBBBg2f12gBg2g1aBg1fBfBc1c2bBBe1b31eBB0f1B1BBBa1bBhBh0dBBiBgBBe0Ba2fBBf1hBgBb2n1c2eBBgBb1c0Bb1a1cBgBa0dBeB0bBBc1eBd11BeBB2dBeBcBBbBBeBd2aBgBcBaBbBBc0b2gBBe3c2nBb0gBh0f11f0a0BeBBg0iB2dBhBhBbBaB111BBf1BBe2BbBe11bBc0cBfBfBgBa1g2gBgB1f2gBB2dBBg2a",
     "puzzleID": "9171155"
   },
   {
@@ -4778,7 +4778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8889485",
     "width": 25,
     "height": 25,
-    "task": "2aB1bBe2eB1dBfBbBcBBd2BcBBaBcBb3eBBBd2fBe2bBcBc3dBb2bBBBaBcB3c3b2cBaBBBBd3bBa3dBb1bBaBaBfBcBB2BbBeBd3dBfBBc2d1dBB2d1d3e0bBBe2Bf2eBBeBBd1f111bBaBbBBBBeB2a1Bf3dB1cBBdBfBBa3BeBB1BbBaBb0B2f2dBBeBBeBfBBeBBb2eBdBdBB1d2dBcB3fBdBdBe2bBBB1c2f2aBaBb2b3d2aBb1dBBBBa1c2b1cBBcBa1BBb2b1dBc2cBb0e1f1dBBBeBb2cBaBBcB1d12cBbBfBd1Be2eBbBBa1",
+    "task": "aBaBd1dBj0c12Ba0cBBBeBB1hBe0aBB1hBeBaBbB0a1a1Bc3BfBcBcBaBcBc2f0c0Ba0BBe1BBe1h1hBb1a0fBBgBcBcBb0a0dBc1gBhBbBa1c1e0eBa0fBdB1cBBbBfBeBd1BBBa0aBbBa1c3dBd3cBa2bBaBaBBBBd1e0fBbBBc1BdBf2aBe1e2c1aBbBhBg2cBd0a1b2c2c0gBBf2aBb1hBh0eBB0eBB0a1Bc1fBcBc1aBc0cBf12cBBaBaBBb1aBe0hB11aBeBhBBBeBBBc1a1B1c1j0d1dBa1a",
     "puzzleID": "8889485"
   },
   {
@@ -4788,7 +4788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8607815",
     "width": 25,
     "height": 25,
-    "task": "dBd3bBaBc1dBa2e0dBd3dBgBdBd1Ba1aB1Bb1d1cBbBd3b1b3c11BBBd3bBdBcB3fBBBBcB1BBeBcBc4dBBf3dBcBfBaBcBaBcBiBBb2cB1cB1dBcB1b1dBdBcB1Bc1aBeBB1b2f1b1dBBc1f2dBc1bBcBa1c2a2cBbBcBd1fBcBBd1b2f1bB1BeBa3c2BBc2dBdBbBBcBd2BcBBc2b1Bi3cBaBc2aBf3c1dBfB2d2cBcBeBB1BcBBBBf12c1dBb1d2B1B2cBbBb3dBbBcBd1bBBBa1a31dBdBg3d2dBdBeBaBdBcBaBb2d2d",
+    "task": "a2BBbBBf01dBb1cB01aBd1Bb1c1BaB1Bj0aBgBBbBj1f1a1iBbB2aBhBm12j0gB0h0eBb0bBaBe0d1bBB1c1Bb2BcB1Ba1eBbBeBd1BaBb1bBgBfBBf0BaBeBb2d2gBj2eB2cBBcBBc2BeBjBgBd1bBe2a0BfBBf3gBb3b0aBBd3eBbBeBa01Bc13bBBc00BbBdBeBaBb0b2eBhB2g3jBBmBhBa00bBi1a2fBj1bBBgBa2jBB1aBBc2bBBdBa1BBcBb2dBBf1Bb0B1a",
     "puzzleID": "8607815"
   },
   {
@@ -4798,7 +4798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8326145",
     "width": 25,
     "height": 25,
-    "task": "0a2d1c1BBcBcB2aBdBfBb1aBc2hBd1Bd2dBaBaBd1e00e2aBcBb2B1aB0BBeBBbB1cBcBdBd4dBe1a1aBdBBdB2bBb1b2e2dBBeBc1BBaBc1c12bBaBfBaBBe2BBbB0dBb1BgBBeBb1aBa0e2cBb1dBfB1cBc2bBe2aBa1a2e2b3c2cBBfBd3b3c3eBa1aBbBe3BgBBbBdBBbB02eBBa1fBa3b2Bc2cBaB1BcBeBBdBeBbBb1bBBd3BdBaBa1e1d2dBdBcBc12b1BeB1BBa3B1bBc1aBeBBeBdBa1aBd3dB1d1h1c2aBbBf1d2aBBcBcBB1cBd2aB",
+    "task": "hBaBB1g2bBaB1BeBBcBb0b1bBi3eBg1Bb1hBBBaBh0B110eBh0bBBBBBBd3bBd1bBaBa0aBBe1cBgBg2dBbBd2BBB0aBBi0a0eBgBa0Bg1b2BfB1BBaBe0aBbBhBBbBd1gBaBc1a0h1BbBb0BBBcBBBBb1bB1hBa1cBa0g1dBbBBhBb1a1e1a1BB1fBBb1g11aBgBe3aBi2BaB1BB0d2b0dBgBgBc0eBBaBa2a1b1dBb1dBBBBBBbBhBe1BBB0hBa100h0bB2gBe3iBbBb1b0cBBeB11a3b0gB0BaBh",
     "puzzleID": "8326145"
   },
   {
@@ -4808,7 +4808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #8044475",
     "width": 25,
     "height": 25,
-    "task": "B1dBfBdBaBaBf1e2d4cBBb2f3eBBaBbBdBaBd3aBBcBb2aBeBBcBBBdBBdB1c02c2Bf3dBcB2cBeBaBaBeBe1b1f4eB3aBaBdBc2Bb4cBd3fBa2bBBeBb2a3bBB1cBbBaBBaBcBBd1Bc1e2bBbBa0d1dBdBfBBd2c1dB3f1d2dBd1aBbBb2e1cBBd2BcBaBBaBb4cB1Bb3aBbBeBBb3aBf3dBcBb21cBd2aBa2BeBfBbBeBeBa3a3eBc2BcBdBfBBc1BcB3d11dB2Bc2BeBaBbBcBBa2d1aBdBb2aBBeBfBbBBcBd1e1fBaBa3d1f2d1B",
+    "task": "aBBg3g1b1Bc2fBbBBBa1BdBj3b2a0g0Bg0c2c1aBeBk2dBaBb0B0a0jB1eBiBe0h0bBe2dBBBBf1e0g1eBBd3dBfBe2gBcBaBcBaBg1bBbBc0B0dBa1B1e1BfBBe1aBd0aBaBa3dBaBeB0fBBe1B1aBd0B0cBb1b2g1a2c1aBc2g1eBfBd3dBBe3gBe3fBB0BdBe1b1hBe1i0eBBj2aB10b0aBdBkBe0aBc2c1g2BgBaBb3jBd1BaBBBb3fBc1Bb0g1g1Ba",
     "puzzleID": "8044475"
   },
   {
@@ -4818,7 +4818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7762805",
     "width": 25,
     "height": 25,
-    "task": "1eBd3a2b1dBg1dBe1BaBdBcBbBBeBfBa2b2d2d1dBaBcBBB2bB1Ba21aBaBBe2dBaBBb1cBdBe2d3b1bBf2cB1aBbBaBe2bBa3c2aBc3hBfBbBBbBb3a1d2dBaBbBeBBbBgBB1Be2bBd1aBB2dBdBd1d2a3eBdBBcB1dBe3aBd2dBd2dB1BaBdBb1eB0BBgBb2BeBb2a1d1dBa3b2bBBb4fBhBcBaBc2aBbBeBa1bBa21c1f1bBbBdBe2d2cBbB3aBdBeB2aBaB3aB21bBBB2c1aBd2d2dBbBa3f1eBBb2c3d1aBBe1d2gBd1bBaBdBeB",
+    "task": "g10gBmBaBd110bB2bBaBkBb2c1Bj0aBaB1aBbBdBcBg0B1b1Bb2f3a1cBBg1g0bBBa2d0dBhBa3aBb1c1dBaBa1g2a2Bc11eBcBc2c2aBaBg1hBBeBBa1dBg3aB2e1Bb1c1d0c1lBBaBcBa1Bl2c1dBcBbBBe0Ba2gBdBa1Be2BhBgBa2aBc1cBc3e2Bc0BaBg2aBaBdBc2bBaBaBhBdBdBaBBbBg0gBBcBaBfBbBBbBBBg4cBdBb2a20aBa3jBBc0bBkBaBb01b1B0dBa0mBg1Bg",
     "puzzleID": "7762805"
   },
   {
@@ -4828,7 +4828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7481135",
     "width": 25,
     "height": 25,
-    "task": "1c2c2fBcBgBdBBd3bBa21a1b1dBd2dBBBaBc0BgBdBBdBbBdB2a1BBc2cBa2dBiBd2dBd1b11b1dBBd2bBd1B1eBa3Bd2d3B0e2d4d2bBdBb1aBd1BdBa2bBBaBBeBdBdBBeBBb1eBdBa4cB1bBBc1BbBBc11dBaBdB3cB2b1BcBBbBBc2aBdBeBbBBeB2d1dBeBBaBBb2aBdB1dBa1b2dBbBd3d1eBB3d2dB3aBeB2BdBb3dBBdBb2BbBdBdBdBiBd1a2c3cB21aBBd1bBdB2dBgBBc2aBBBdBdBd0b2a1Ba1b3dB2d1gBcBf1c2cB",
+    "task": "d2g2gBg3g2aBcBb13i1Bf0cBeBgBb1BBBdB1dBa1cBBi1bBfB0bBg21BB2aBaBf1b0hBcBa01b2aBB1cBBd1gBf0eBaBaBd0cBaBj1cBc0B1dBdBBcB0iBd2dBd1gBbBa3g2gBg1aBb0gBdBdBdBi1Bc01d3dBBBc3c0jBa1c0dBaBa2e2fBg1dBBc0BBaBbBBa2cBh0bBfBaBaBBBB1gBbB1fBb1iBBc0a1dBBd1B2Bb2g1eBcBfBBi0Bb3cBa3g4gBgBgBd",
     "puzzleID": "7481135"
   },
   {
@@ -4838,7 +4838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #7199465",
     "width": 25,
     "height": 25,
-    "task": "aBBd2cBB1bBc1h3c2dBdBBa1h2Bb1b1fBd1b1a2aBdBc1a2b1aBb1b0dBBBc2dBc3BdBbBd1e2cBcBbBf10BcBBc2bB2cBa0cBd1a2bBbBbBc1eBaBdBhBBd1dBBd4bBBc1Bd2dB1cBa3aBf3b3aBa11f2bBBbBcBBcBaBc1Bc1b1BbBfBBa3a3bBfBaBa1cBBdBd1BcB1bBdBBdBdBBhBdBa4eBc1b3b2bBa2dBcBa4cB0bBcB2cBBBfBbBcBcBeBdBbBdBBcBd2c12BdBbBb2a1b2a2cBdBaBa4b1dBfBbBbBBh1aB1dBd2c1hBc1bBB2cBdB1a",
+    "task": "d11d1bBB1bBBBb1hBfBb0iBbBBgBa1g3a2Bc0jBdBc0f1BBdBb4bBeBdBbBf3aBb2e2BaBcBb3bBhBg0a0aBaBa2cBh0cBBbBgBjBaBaBaBgBb2BfBBBbB1eBhBb3aB2gBaBaBb2cB1b2bBe3bBbBBcBbBaBa3gBBa3b1h1eBBbBBBf11bBgBaBaBa0jBgBbBBc0h1cBaBa0aBaBg1h2bBb0cBaB2e2bBaBfBbBd1e1b3bBd2B2fBc0d3j0c01aBgBa1gB2b0iBb1fBh1b0B0bBB0bBd2Bd",
     "puzzleID": "7199465"
   },
   {
@@ -4848,7 +4848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6917795",
     "width": 25,
     "height": 25,
-    "task": "c2dBaBBdBBcBb2dBa2fBf2aBbBf11e1cBBiBe2bBB1d2bBcBa1d2a0BaBB3dBaBB11aBaBfBdBaBaBc1eBd1dBe3b1dBa2B1cBb1aBaBjBBdBdBa3aBgBbBf1bBaBa1a21aBB1c1Ba22bBdBiBd3b3bBdBaBbBdBBa3bBa4b2aB1dBb2aBdBb2bBd2iBdBb2Ba2BcBBBa2Ba2aBa1bBfBbBgBaBaBdBdB2j2aBa1bBcBBBa3d1bBeBd1d3eBc2aBa3dBf3a1a1BBBaBd2B2aB3aBdBaBc2bBd1BBb4eBiBBcBeBBfBb2a2fBf3aBdBb2cBBdBBaBd2c",
+    "task": "d0B1eBaBaBf1Ba20f0cBBBa2eB1gBa0gBb1fBc3b2g0n2cBa00c1c2i1gBl0eB1iBBBaBB2aBdBBBBa0dBB0BBcBaBB1d1e1BcBmBcBhBeBBdBa1a0g21c100Bc2Bc1hBcBBbBdBaBd1b01cBh1cB0cBBB1c13gBa0aBdB0eBhBc0m0cB1e1dBB0aBc0BBBBdBa0BB1d1aBB0aBB1iBBe1lBgBi0c3cB0a1cBnBg0b2cBf0bBgBaBg10eBa3BBc1fB3aBBf3aBaBe2BBd",
     "puzzleID": "6917795"
   },
   {
@@ -4858,7 +4858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6636125",
     "width": 25,
     "height": 25,
-    "task": "d0bBdBfBh2Bd2c2Bd3bBa3eBBfBaBb3d2eBBe1BeBBd21BBBa1b1aBb3dBbBf2aBa1d3a1aBaBbBcBdBc21BbBb3a2Ba2f1B1a2f1Bd2BBgBa1BcBeBdBb11c2dBfBaBg2c1d3dBbBb21Ba2d2aBBBdBBeBbBaBBc2eBcB3aBbBeBBdB2Ba1d2aBBBb2bBdBdBcBgBa2fBd4cBBb1dBe2cBBaBgBBBd02fBa1B1f2a22aBbBbB1BcBd2cBbBaBa2aBdBaBaBfBbBd2b2aBbBaB1B12dB1e1BeB2eBd1bBaBfBBe3a3bBd1Bc2dB2hBfBd1b2d",
+    "task": "aBB2bBBdBb0g1h0aBi2l0a2fBaBa0Be1BdBdBb2fB1b0gBj0jBfBB1bBBfB2c11jBBd11cBaBg0b00d2bBaBaB2cBdBcBfBBaBBg2aB0c2BeBe2aB0b1BeBcBb2aBeBgBb2bBhBBBBBhBb2b0g0e0aBb0cBeBBb11aBeBeBBcBBaBgBBa10f3cBd1c2Ba3aBb2dB2bBgBaBcB1d0BjBBcBBfB1bBBBf2jBjBgBb1BfBb0dBd11e11aBaBf2a1l2i1aBh1g0bBdB1bBB1a",
     "puzzleID": "6636125"
   },
   {
@@ -4868,7 +4868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6354455",
     "width": 25,
     "height": 25,
-    "task": "1e1e001e10B2e1e10d200c2a2d1b1a0c11d0i1d0e03b1a0c01e1d0d3d11a1a10a011b2c11d1b1b2c2a11b1b1b3a2d0f1a0d1d2b0d1b20d20d0d101b1d2b2a21a2a0e2b1b01c102d1d2b1e1a31d10c0a2d0b1d1c2a1c2d1b3d0a0c01d11a0e4b0d1d302c00b2b3e0a2a12a3b1d1b111d1d02d20b1d1b2d1d0a2f1d3a1b1b1b01a2c1b1b2d11c1b011a21a1a10d1d1d0e10c0a0b11e1d0i0d20c2a1b1d2a0c020d12e0e1B01e101e1e1",
+    "task": "h1bBc0d1c1h1bBBa2fBe11Be3bBbB12cBc2aBB0eBgBcBcBd0dBhBjB1g2bBi0dBBg1b0bBeBBc01cBdBdBBiBi2g0d0aBbBBBdB3gBcBaBBBc0cBaBdBc1cBd1c10Bd1d1a3eBa1d1dBB3c1d2cBcBd3aBc1cBBBaBc2gBBdB10bBaBdBgBi0iBBdBdBc00cB0e1b3bBgBBdBiBb1g1Bj3hBdBd4cBc2g4eBBBa4cBcB0BbBb3eB1BeBf2a1Bb1h2cBd2cBb1h",
     "puzzleID": "6354455"
   },
   {
@@ -4878,7 +4878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #6072785",
     "width": 25,
     "height": 25,
-    "task": "b1cBBb1d1bBBeBdBB1bBcBBcB2a1aBd2fB1dB1aBaBe1BbBb3d2dBBbBaBaBdBdBb2dBa3cBa2dBaBd2dBc1d3dBdBaBaB2iB2bBb12d3bB01d2c2bBc3dBdBa3d1dBdBBdBdBBfBaBdBdBb1d2b2aBcBbBb1e1bBaBb3a3a3a3b3a2bBe2bBb3cBaBbBd3bBdBdBaBf1BdBdBBdBdBd1aBdBd2cBb3cBd1BBb3dBBbBb22iB2aBa2d2dBdBc1d2dBaBd2a2c2aBdBbBdBdBa2aBbBBdBd2bBb1Be3aBaBBdBBfBdBaBa1Bc21c2bBBBdBeBBbBdBb11c1b",
+    "task": "aBg2g1bBcB2g3b1a1f01eBeBaBbBcB1cBiBh1b1bBiBc3g0bBf2bBd2a0aBbBbBa1cBf11aBBi1b2aBc2bBa1BgBBBaBeBdBaBe0aBbBe3b1e2cBBB1gBaBaB1h0f3fBaBgBBc202d1a1a2eBa3aBdBB2c01gBaBfBf0hBBaBaBg0BBBc1e2b2e3bBa0eBaBdBeBa1BBgBBa1bBcBa1bBiBBaB0f1c0a2bBbBa1a0dBb2fBbBgBcBi0b2b0hBi0c1Bc2bBa0eBeBBfBa2b2g21c1b1g2gBa",
     "puzzleID": "6072785"
   },
   {
@@ -4888,7 +4888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5791115",
     "width": 25,
     "height": 25,
-    "task": "d2cBa2fBdBa1d1b1BdBBbBdBeBdBeBe2e3eBc1d2dBa2a2cBBc2bBBBB1BdBaBbBaBe21Ba2Bc1dBc2b2a1cBeBdBeBBb1eBBdB2cBdBc1d1c2BbB3b3bBf1a2aBaBdBfBb1a2b2f2dBbBBBa2dBd1eBa1dBcBB1c1BBcBdBa3eBdBd2aB1BbBd2fBb2aBbBfBdBa3aBa1fBb0bBBb2Bc2dBcBd1cBBd2Be1b12e4dBeBc1a2b2cBd1cBBaBBBeBa2bBa2dBBB1BBb1c0BcBa2a2dBd1c1e3e2eBe1dBe1dBb2BdBBb3dBaBdBfBa2cBd",
+    "task": "i1a0g2dB1B1h0cBd2aBBa1eBdBc2g1gBe20BgBBgBg2aBaBfB1Ba1fBBd3a3lBe2aBBk3aBbBi0a001bBgBBgBh1a0dBcBc3lBc1B0f1c1e1BBBbBa0eBBfB1Ba1b2d1aBd3bBa1BBfB1eBaBb3BBBeBc0f1BBcBlBcBcBd4a1h3gBBgBbBBBa3iBb0aBkB0aBe1l1aBd3BfBa1B0fBaBa0gBg2BgBBBeBgBgBc3dBe2aB2aBd0cBh2BB1d2gBaBi",
     "puzzleID": "5791115"
   },
   {
@@ -4898,7 +4898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5509445",
     "width": 25,
     "height": 25,
-    "task": "cBd2eBe1Bb1dBcBdBaBdBd1d1eBb2a3Ba3fBcBb1dBdBaBbBc1bB1aBcBBaBb2Bb2d11c1BB1cBBe2a11dBdBdBd2aBBfBa2a2b3aBb2BcBc21bBfB3aBeBa2f1BcBcBdBb4dBeBbBbBaBb2dBBbBe2bBBcBdBaBBcBBBBcBBa1BcBBBBcB2a3d2c2Bb3e2b1BdBbBaBbBb2eBdBbBd2cBc2BfBaBeBaBBfBb12c1c12b1a2bBa1aBfBBa2dBdBdBd1Ba2eBBcBBBBc11dBb1Bb3aBBcBaBBbBcBbBaBdBdBb1cBf1aBBaBb3eBd2dBdBa1d1cBdBb11eBeBd2c",
+    "task": "g1jBBf1Bb3BBBhBBgBhBc2eB10gBa1hB1jBaBeBcBaBb1bB1c1aBgBaBhBi1e2g1dBc2dBf1a1B0aBdBaBBb3gBb1c1BaBB11bBBBBaBBb0b1c1b1BbBd1B1Bb2eB1cBBBaBh3fB0eB3gBBeBBf1hBa2B0c0BeBb2BBBd2bBBbBcBb1bBBaBB1BbBBB0aBBcBbBg0bBBaBd2a1BBaBf1d3cBdBg0eBiBh1aBg0aBcBBb2bBa2c0eBa0j1BhBaBg2BBe2cBh2gBBhBBBBb3Bf2Bj1g",
     "puzzleID": "5509445"
   },
   {
@@ -4908,7 +4908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #5227775",
     "width": 25,
     "height": 25,
-    "task": "cBaBb0d2BBdBaBa21dBd2a3aB2c2Bh2aBd2aBdBaB2dBf1dBaBBBeBe2bBa0cBdBb3aBBaB2d1dB1cBbBcB3bBBdBBcBcBBbBBeBaBBcBbBcBj21b11dB2bBcBa2BeBd2eB1cBaBa2bBbBa2b3BbBaBbBBcBB2cBaBdBdBdBd4bBbBaBa2b1b3dBd3dBd3a2cBBBc1BbBa2bBBb1aBbBb2aBaBcB2eBdBeBBaBcBb1BdBBbBBjBcBb2c12aBe1Bb1Bc1cBBdB2bBBc1b2cBBdBdB2aBBa3b3dBc3aBbBe0eBB2aBd3f3d2Ba1dBaBd2a2hBBcBBa4aBd3d1BaBaBd1B2dBbBaBc",
+    "task": "hBiBeBBf1i2fBa10dB1b1d1c1BaBb1B1gBBBa0BBb1eBa1cBc12gBbBBaBaBb2BBgBc0a1a2gBg1b1mBaBeBc3eBdB1gBcBaBd2g1B1gBhBa2dBhBg2bBcBc0Bd1b3hB1Bc1BBcB00hBb0dBBcBcBbBgBh2d1a0hBgB10gBd3aBc2g00d1e3cBeBa0m1bBgBgBaBaBc0gBB0b0a1aBBb1g1BcBc1aBeBb1BBa1BBgBBBb3a1Bc0d2bB2dBBaBfBiBf11eBi3h",
     "puzzleID": "5227775"
   },
   {
@@ -4918,7 +4918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4946105",
     "width": 25,
     "height": 25,
-    "task": "a1cBa1eBfBg0aBeB1d1d2g3d3eBBB3bBf4d2cBBc3d1cBBdBbBaBaBdBBBa20cBaBBaBBc1b1aBf2cBBd3dBdBaBgBaBc3BdBeBeBdBeBBcB3dBd1dBBaBd3bBB1c4d1bBBe3aBa2cB3cBc2BBBc2gBb2BBaBcBcBaBBBbBg2cBBBBcBc22c1a2a2eBBb2dBcBBBbBdBa2Bd3d2d2BcBBeBdBeBe2dBBcBa2gBaBdBd4dB2cBfBa2bBcB2aBBa2c32aBB1dBaBaBbBdBBc4dBc21cBdBf2b2BBBe2d2g1dBdBBeBa2gBf2eBaBc1a",
+    "task": "f10Bb1c0d1eBBeBb1f21m2dB0bBn1bBc2a0iBh0BBBh2Bb1cBa10dBeBBdBBcBb0g1dB2b2bB1BBbBdBeBfBbBg3bBb11c2aBdBgBa1bBBBe2b1BBg1bB1kBfB1cBl11dBdBBlBc02fBkBBbBgBB1b2e211b1aBgBdBa1cBBbBbBgBbBfBeBd3b1B2Bb0bBBd2gBbBcBBd2Be1dBBa1c2bB1hBB2BhBiBa0c2bBnBb20dBm21fBb0e00eBdBc0bBBBf",
     "puzzleID": "4946105"
   },
   {
@@ -4928,7 +4928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4664435",
     "width": 25,
     "height": 25,
-    "task": "f1a0aBeBBa2dB0eBd1BeBBBcBBeBdBd1dB3f2d2d3d3c3b21BcB21cBaBdBaBgBBcB1bBcBeBBcBaBeBBb12Bd2aBc3cBcBBdBbBaBfBd3a2d21cBeBcBBBdBBd2b1aBB1BeBaBbBdBBcBbBcB2BBbBc3f1B1e2d3aBdBeBB0fBc4bBBB1c1bBc11dBbBaBeBB11a1bBdBBdB2BcBeBcB2dBa2dBfBa2bBdBBcBc1cBaBdBBBbBBe2aBc12eBc4b2Bc2BgBa3d3aBcBBBcB1Bb0cBd3d1d2f1BdBdBdBeBBcBB3eBBdBe0BdBaBBe2a3a2f",
+    "task": "1iBj1cBg1B2bBBc2Be1b0a1bBg1bBj1bBhBnBg2BBa0aB0hBf1BbBa2aBb1c2c1i0fBbBBc0cBB0gBbBaBB0a0cBj1b2aBBbBcBaBaBe0dBh0Be01c1cBbBgB01fBBBBe3hBa0h4eB1BBfBBBg3bBc1c3BeBBhBd1eBaBaBcBbBBaBbBj1c2a1B1a1bBgBB0c1cB1bBf1i0cBc2b0aBaBbB2fBh11aBaBB1g2nBhBbBjBb0g2bBa1bBeBBc1BbBB1g1c1jBiB",
     "puzzleID": "4664435"
   },
   {
@@ -4938,7 +4938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4382765",
     "width": 25,
     "height": 25,
-    "task": "e1d2fBcBBBc21eBfBcBa2fBd3c1Bc1aBbBBd2eBeBaBa2dBBcBBaBbB2bBa1dBeBc3BbBb1dB2b1eBd2dBdBaBBb3aBcBd1d2Bb2aBe3dBaBbBd2Bd2aBdBeBb2dBdBa2cBb3d2cBd10cBBBbBaBaBcBa2b1bBd1Ba2bBBaBBb3aBBdBbBbBa2cBa2a3bBBBcBBdBc2dBb1c1aBd2dBbBeBd1a2dB2dBbBa1d1eBa3b2Bd2dBcBaBbBBaBdBd2dBeBb3Bd1bBbB0c3e2dBa1b2Bb1aBBcB2dBaBaBe1eBdB1bBa1c2BcBdBfBa1c1fBeB3cBBBcBf3d1e",
+    "task": "1f1BgB0b1iBeB1Ba2aBcB2aBeBBa3a3fBBfBa0eBBcBbBBi1eBdBc2f0a11fBBb2hBBiBBBh2aBaBbB0Bc2BBcBf1bBa1BaBf2c2fBBBbBbBfB0aBBh2d1Ba0gBg3Bf1BjBm2B1eBBBmBjB3f1BgBg2aB1d0hBBa01fBbBbB12f1cBfBaBBa0b2fBc1B2cBB0b1aBa1hBBBiBBh1bBBfB1aBfBcBd2e1i13bBc3Be1aBfBBfBaBaB0eBaB2c1aBaBBBe1iBbB1g11fB",
     "puzzleID": "4382765"
   },
   {
@@ -4948,7 +4948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #4101095",
     "width": 25,
     "height": 25,
-    "task": "a1d2b2eBBdBBcBf3b1d2a1eBfBdBBaBb1cBBf3BeBBeBbBa1BeBd3b2a1aBaBd1bBbBa2aBbBf1c3aB3aBaBBa1dBfBaBa3Be1dBbBa2fBdBbBdBa4a4bBbBa2e1BdBBb4aBBBa2hBb2a2BaBcBdBd2cBb3cBf2aBbBBaBcBdBa2dBcBa1BbBa3fBc3b2cBd0dBcBaBBa3bBhBaBBBa3bB1dB1eBaBbBb3aBaBdBbBdBf3a2bBdBeB3aBa2fBd3a2BaBa3Ba4cBf2bBaBaBb3bBdBaBaBa3b1dBeBBaBb2eBBeB2fBBc3bBaBBdBfBeBa3dBb3fBc12dB2e2bBd2a",
+    "task": "g1hBaBeBaBbBfBBBaBg4a0a0a1dB2h1iBcBaBiBBBjBa0d3gBcBc0bBbBaBaBd2BBb4iBeBjBBB0bBaBBj1d0Bh2c1BcBfBbBeBgB1b0c1c2b1BhBbBaBg0Ba3gBbBcBb0c0a3aBa1cBb2c2b1gBa10gBa1bBhBBb1c1c0b0BgBe1b0f0c3BcBhB1dBjB1aBb1BBBj1eBi0b00BdBa3a0bBb1c0c2gBdBaBjB10i1a2c0iBh0BdBaBa3aBg1aB1Bf2b3aBe1aBhBg",
     "puzzleID": "4101095"
   },
   {
@@ -4958,7 +4958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3819425",
     "width": 25,
     "height": 25,
-    "task": "B1dBa1dB2eBaBcBd2dBaBf1aBBcBd3eBBeBiBaBcBcBa2Be1c1BdBBa3c3b3aBbB2e1aBBBBdBcBb3b2cBd3b1cBdBh2aBBdBa1d22bBd2fBdBaBcBa2aB1Ba21cB0bBa1e1eBd21cBb1BBdBeBbBaBbBeBBaBaBaBa4dBaBcBa1dBaBaBaBaBBe2bBaBb3eBdBBBbBcB1dBe2e2aBbB3cBBaBB3aBaBc1aBdBfBdBbBBdBa2d1BaBhBd2c4bBdBcBb1b2cBdBBBBa0e1Bb2aBbBc2aBBdB2cBeB2a2c2cBa3iBeBBe2d2c20a1fBa1dBd2c2aBe0BdBaBdBB",
+    "task": "g1eBBBcBBc1a11gBcB2f1aBb1gBgBeBj0gBd1gBaB10a1f2bBBdBbBiBc0aB1g2iBBj2cBa1B0eBBfBg11B1b11bB0BBd1e2bBb1gBeBaB1dBg2a0f0aBeBaBBgBbBb1Bg2aBgBBb2b1g1Ba0eBaBfBa1gBd00aBeBg1bBb1e3dB1BBb1Bb2BB1g3fBBeBB1aBc0j0BiBgBBa1c1iBb1dB1bBf1a001a2gBdBgBjBe0gBg1bBaBfB0c2gB0aBc21cBBBe1g",
     "puzzleID": "3819425"
   },
   {
@@ -4968,7 +4968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3537755",
     "width": 25,
     "height": 25,
-    "task": "d1Bd1dBdBBBc3aBe2Be3BcBg2eBdBb2d2c2bBfB2dBeBdBb3a2d2dBdBBaBb1aBaBaBb0BcB1jBaBbBdB2aBb3e0Bd2BcBaBd3a3bBbBdBcBdBc2aBd1e2a2BBbBfB3aBd2d2aBB1d1gBaBa2BaBcBa3dB3e2BBdBaBdBBBeBBdBaBcBaBBaBaBgBdBBBaBd1d2aBBf3bB02a2e1dBa1c3dBcBdBb2bBaBdBaBcBBdBBe2bBaBBd1b2a2jBBcBBbBaBaBa4bBaB1dBdBdBaBb3dBe1d3BfBb1c4dBbBdBeBg1cB2e12e3a1cBBBdBdBd1Bd",
+    "task": "b1a0iBBhBdBd1f4cBaBB0d1c01BBBBBb3dBeBgBa1fB1Bc1BB0eB1gBf2cBi1g0a2hBg2kBa2BhBc11fBiBdB0i1g1bBaBBdB0b0cBa3d0BB1fBbBgBaBBc3aB2bBBbBgB2aBaBBgBbB0bB1aBcBBaBg2bBfBB1BdBa1cBbB2dB1aBb2g2i1Bd0i3fBBc3hBBa4k3gBhBa1gBi1cBfBgB1e1BB1c11BfBaBg3eBdBb1B0BBBBc2dBB1a0cBf3dBdBhBBiBa0b",
     "puzzleID": "3537755"
   },
   {
@@ -4978,7 +4978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Easy #3256085",
     "width": 25,
     "height": 25,
-    "task": "2bBeBcBb1a1aBgBb1c12dBf3bBdBeBb3eBg13dB3d2aBb1aBc2aBcBBdBbBB3dBc2BbBa2cBBeBbBaBdBd2aBaBBdBaBaBbBc2aBeBd12cBB1eBaBfBeBBBdBe2d4dB2f2aBaBcBBa2aBBd3dBa3bBBBc1d2aBbBa2d2eBaBeBd2aBb3aBdBcBB1bBa1dBdB3aBaB3cBaBa2fBBdBd3e2dBB2eBfBaBeBBBcBBd1eBaBc1bBaBaBd2Ba2a1dBdBaBb2eBBcBa3bB2c3dBBBbBdBBcBaBc2aBb2a3d11dB1gBe3bBe2d1bBf1dB1cBbBg2aBaBb2cBe2bB",
+    "task": "1cB1fBc1g0e1f1B0f0aBbBBc0Bh2c1f1bBBf2iBeBaB1e01i11cBbBfBg3fBcBbBcBeBa2dBa2c12BaBa1BB10a1g3f1BeBn1cBa1a0i2eBi0b3aBa2gBhBBBb3BdBdBBg1BdBdBBb3B1hBgBa3aBb1i1e1iBaBa1cBn0eBBfBgBa1B1BBa0aB11c3aBd0aBeBcBbBc3f2g2fBbBc2Bi1BeBBaBe1iBf1BbBf1cBhBBcBBbBa2f11Bf3eBgBc1fBBc0",
     "puzzleID": "3256085"
   },
   {
@@ -4988,7 +4988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2974415",
     "width": 25,
     "height": 25,
-    "task": "d2d1bBc2aBdBfBBeBa2BdB1h1b2dBd2e3a1a1cBBBfBbBbB2dBb3cB1c1d0aBa21cBBdBdBa1bBaBd1dBbBa0aBBb2b2g2dBd2eBc2a1cBbBd3aBBdBe2aBeBBb3aBb3aBaBb2a2b2a3dBBbBd2bBf1a2bBeBBi1aBcBcBcBaBiBBe2bBa2fBbBdBbBBdBaBb3a2b2aBa3b2a2bBBe3aBeBdBBaBd4bBcBa2cBe3dBdBgBbBbBBa1aBbBdBdBa2b3aBdBd2Bc2BaBa2dBcBBc3bBdBBbBbBf2BBcBa1a2e2dBdBb2h1Bd13aBe2BfBdBaBcBb1d1d",
+    "task": "1eBd2i0aBaBf2bBgBb2cBi1b1c10oBBgBc1g1j2BB0jBg0B2aBBe0b2Bg1d2aBd2Ba2a21dBaBgBgBeBBaB0fBBaBdBc3bBhBbBBb1a1d3aBa2a1dB2j0BBa1BgBBaB0BhBi1h1B1aB0g0Ba100j0Bd1a2aBaBdBa0b1BbBhBb1cBd1aBBfBBaB1e2g1g0aBdBBa3aB0d2aBd0gB3b1e0BaBB2gBjBBB2j1g1cBgBBoB2cBbBiBcBb1g2b3fBa2a2iBd3eB",
     "puzzleID": "2974415"
   },
   {
@@ -4998,7 +4998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2692745",
     "width": 25,
     "height": 25,
-    "task": "aBb2BBaBBd1eBbBa2d2cBe1dB1B1bBe3d2bBb1d1BdBcBd2aBbBaBf2b1f3cB1a2BfBBeBa3BaBcBe2dBdBBbBBaBeBBeBa2b1f2d3cBBbBb2a1eBbBaBh1dBd0bBa2d2Ba1dBBaBBdBdBhBBeBBe2bB1cB12d12c1BdBBBc3Bb2eB1eB1hBd2dBBaBBd2aBBd2aBb2dBd0hBa2bBeBa3bBbBBc4dBfBb2aBeBBeBaBBb1BdBd3eBcBa2BaBe1BfBBaB2cBfBb2f2a3bBaBd3c1dBBd1bBb2d2eBbBBBBd1eBc2d3a2bBeBd1BaBBBbBa",
+    "task": "a0bB1Bi1e2i0jBbBd0eBa0BBa0g3d0Bb1a1BB0Bb0g2e1a0eBBbBa2aBd2g2eBB0dBBm0bBBeBcBbBgBcBbBaBbBb2a1aB0B0d3BBa0Ba1b10hBe2dBeBaB1B0bBiBf0cBa1b02f1d0b0hBg0hBbBdBfB1b1aBcBfBiBb0BBBaBeBdBeBh30bBaB3aBB1d1BBBa0a0b2b2aBb1cBg0bBcBeBBb1mB1dBBBe1g2dBa2a0b1Be0a1eBgBbB1BBBa0bB1d1gBa0BBa0e1d2b0j1iBeBiBB1bBa",
     "puzzleID": "2692745"
   },
   {
@@ -5008,7 +5008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2411075",
     "width": 25,
     "height": 25,
-    "task": "dBa2e1b1cBBBc2eBa2aBaBdB1c2a2b1d2bBeBdBaBfBdBc0d2BdBBa1b1bBc1d3aBaB1b1bBBb2aB1cBcBd2dB2dBeBBbBb3eBcB1bBB1eBfBa2Ba1d3dB1BBd2a12aBeBa4cBc3BBB1BcBeB3bBdBaBaBeBBcBdB1BbBaBa2d1d1BcB1dBd1a2aBbBBBdBcB1eBaBa1d1bBBeBcBB1BBBcBc4aBeBaB1a1dB1BBd3d2aB1a1f1eBBBb11cBe2bBb21eBdBBdBdBc1cB2a1bB2bBb2BaBa1d2c3bBbBaB2dBBdBcBd1fBa2d2eBbBd1b3aBcB1dBa1a3aBe1cBB2c1bBeBaBd",
+    "task": "a0aB2gBd2aBdBaBaBi1aBbBd1jBBBBcBe2Bd2BBBBb3bBa2a0b0BBeBBfBa0c2b0e1c2dBg1pBc1c1aBb2a1B1fBdBe0BB10aBe00b4g1BeBeBb3aBBiBBh2g0f2f11i1d2eBBBBcBeBcB2BBeBdBiBBf2fBgBhB1iB3a2bBe1e1Bg3bB2eBa1BBBBe0d1fBBBa1bBaBc1cBpBgBdBc1e0b2c0a2fB0e11BbBaBaBbBb1BBB2dBBeBcBBBBj0dBb3a0iBa0aBd2aBd1g1BaBa",
     "puzzleID": "2411075"
   },
   {
@@ -5018,7 +5018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #2129405",
     "width": 25,
     "height": 25,
-    "task": "dB1e0BBdBBBaBdBa1cB0f2f1b2f1Bb2a2bBf0dBe2aBdB1b2b1Bb2bBBBdBa2dBdBBBBa3dBBeBa1c1cBf2fBBBdBa21eBdB1aBdBa2fBa2dBeB3bBa2BeBeBb2a3dBfB2cBaBd4eBd2d0bBaBdBd3cBaBa21a1cB1Bc2aB2aBaBcBdBd1a1b2d1dBe1dBaBcBBfBdBa2bBe1e21a1b2BeBdBaBfBaBdBaBBd1e12aBdBBBfBfBcBcBaBe1Bd3aB1BBd2dBa3dBBBbBbBBb1b2BdBa1eBd1fBbBa2b01fBbBf3fB1c2a0d1a1BBdBBBeB1d",
+    "task": "a1b0B2dBdBd21bBcBfBBa1b1dBf0Bg0bBaBf0bBBBd1Bg1BkBcB0jBBBg4dBbBa0dBbBg3gBBdBb11BcBg1bBc2eB0bBg00Bc1jBB1c1cBcBa3eBa1b1g1fBdB1fBbBd1hBeB1a3Be1hBd3bBfBBd2f0gBbBaBeBa0c0c1c01BjBc0BBgBb2Be2cBbBgBc0BBbBd1Bg2g1b1dBa2b1dBgB0BjBBc1kBBg21d1B1b1f2aBbBg1Bf1dBb3aBBfBc1bBBd1dBd1BBb1a",
     "puzzleID": "2129405"
   },
   {
@@ -5028,7 +5028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1847735",
     "width": 25,
     "height": 25,
-    "task": "dB1d1dBdBcB1eBaBfBa1d3a12b1e2aBa2bBaBb2a2e1Bd2eBdBa1d1BBdBBBcBc1c2BBBc2eBa3d1b1cBBd2BBa1d2dBgBdBcBaB1BdBd4bBb2d1cB2d2d3Bd3d1a1cBcBBeBBb2aBd1aBcBeBfBd2bBa2B1e2dBe2dBeBBBaBbBd2fBeBcBa1dBa1bBBeB3cBcBa3d2d13d3d2BcBd3bBb4dBdBB1aBcBdBgBdBdBaBBBdBBcBb1d2aBe1cBBB1cBcBcB21dB1BdBaBdBeBd11e2a3bBa2bBaBaBe2b1Ba2dBaBf1a3e1Bc1dBd2dBBd",
+    "task": "Bg1bBh1k1c1f2BcBaBa1dBhBaBB1cB1e2g2fB0iBbBcBBBgBg2b0g0e0b2gBa0a0eBdBBBaBa1bBb0BbBB1BeBd00B1cBi3bBhB0d0BaBi2d0BeB2eBBaBg2d1BlBc0BBBBBBB0BBB2cBlBBdBg1aBBe11e02d0i1aBBd0BhBb1i0cB1B1d1eBB10bBBb1bBaBa1B0dBeBa1aBgBb1e0g1b1gBg0B0cBb1iB1f0g0e0BcBBBaBhBd1aBa3c12f1cBkBhBbBg1",
     "puzzleID": "1847735"
   },
   {
@@ -5038,7 +5038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1566065",
     "width": 25,
     "height": 25,
-    "task": "e3eBe1dBcBb2aBcBBcBa2a1dBb1aBBb2dB2a2b1aBbBdBBeBa2bBdB2h1Bc1dBa1dBa3aBBaBaBd1eBaBbBbBb3d11cBBf2cBbBbBBcBb2aBBBcB2c2B2d1dBd2BgBa3b2eBBcBcBBcBdBBBa2bBd22cBbBdBd2aBbBbBc1BcBBBcBcBB2cB1cBbBbBa2d1dBbBc12dBbBa1BBdBcBBcBc21eBb2aBg21dBd2d1BBc1BcBBBaBb2cBBbBb1c2fB1cBBdBb2bBb1aBeBdBa2aB1a1aBdBaBd2cB2hB1d1bBa1eB1dBbBaBbBaBBdBbBBa1b2d2a2a2cBBc2a3bBcBdBe2eBe",
+    "task": "f2BhBc2eBeB1Bd11kBb0b3dBeBa0a0f1aBeB1dBnBg1B1mBb0BfBjBB1gBa1e2Ba11dBb1aB00Ba1dBbBc1a1BbBB1BaBaBBa0Ba1BcBc2aBeBa1d2iBBBeB0fBf2BBaBcBd2Bl0b3cBbBlBBdBcBaBB0f2fBBe12BiBdBaBeBaBc1cB1a3Ba0BaBa0BBBbB3aBcBbBdBaBBB1a1bBdB3a2BeBa0gBB1jBfB1b2m11BgBn0d01eBa1f2aBaBeBdBb1b1k0Bd1B0eBe1c1h1Bf",
     "puzzleID": "1566065"
   },
   {
@@ -5048,7 +5048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1284395",
     "width": 25,
     "height": 25,
-    "task": "B1c1aBaBeBbBaBBgBdBBa3c2BdBgBa3aBd1d1BBBa3f1e1BBcBBc3c1bBc1aBc2a1dBBb1BbBeBBBd3a2eBaB2Bb2a2dBBeBbBdBa4aBdBdBd2c1bBa3dBaBa2cBc2d2dB0aBBe4aBdBcBeB1d1BcBdBBb2dBcBaBeBa1bBd2eBd1b3aBeBaBc1dBbB1d2cBBd1BeBcBdBa1eBBaB1dBdBcBc2a3a2d3aBb2c1d1dBdBaBaBdBb3eBBd4aBbBBBa2eBaBdBBBeBb0BbBBd2aBc1aBc2b0c3c1BcB2Be2f2aBBBBd2dBaBaBgBdB1cBaBBdBgB2a2bBe2a3aBc2B",
+    "task": "h0gBdBbB1b1cBh2gBgBgBBBe1kBc2bB1g0f3BBb2a0bBBbBb11cBgBaB1f2f1h2aBaBhBB0BaBBc2eB1b1aBjBBBBBb0aB0aBBaBhBd1dBa0d4cBBb3dB1fB0cBjBd2dBc01fBc3fBBcBdBdBjBcBBfB2dBb11c0d1a0dBdBhBaBBaBBa0bBBBBBjBa3bBBeBc2BaBB02h1aBa3hBf2f0BaBgBc1BbBbBBbBa1b1B1fBg2Bb2c1k1eBB2g1gBg1hBc1b0BbBd1g2h",
     "puzzleID": "1284395"
   },
   {
@@ -5058,7 +5058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #1002725",
     "width": 25,
     "height": 25,
-    "task": "a2bBe1cBf2bBdBa2dBdBBbBhBe2d2bB3a1BfBd3eB1e1dB2bBa2BbBB0b1b1aBBa2cBdBdBdBdBa1b1BaBBBa2b0aBb2eBdBd3aBdBBeBfBdBBdBcB3cBBBaBeB2bBa22aBb2e2b3aBcB1dBb3gBf2cBBe2BcBBdBBcBBdBBcB2eB1cBf2g2b3d21c2aBb1eBbBaBBa1bB1e3aBB1cBBcBdBBdBf3e21dBa4dBdBeBb1aBbBaBBBa2Bb2aBdBdBdBdBc3aBBa4bBbBB3bBBa2bB0dBe2BeBdBf1BaBBbBdBe1hBb13dBdBaBdBb1f1c2eBb0a",
+    "task": "j1bBc2aBbBb1fBBB1bBBf2B2c0b1BaBaBBc1lBfBa2aB10g0c1eBB2bBfBj1a1aBBgBc1gBc1d2c1BBbBdBa0jBd2aB2b2c1c1BBBbBBBkBBBaBaBe1kBaBBd1cBh2fBg2b2f11eB2cBBeBBfBb0gBf1hBc0dB0a1k2eBaBaBBBk3BBb1BB0cBcBbB1aBd1j1a0d1bBBBcBdBcBg2cBgB1aBaBjBf3bBBBeBc0g1BBaBaBfBlBcBBaBa0Bb4c2BBfB0b00B1fBbBb2a1cBbBj",
     "puzzleID": "1002725"
   },
   {
@@ -5068,7 +5068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9721054",
     "width": 25,
     "height": 25,
-    "task": "BdBBeBBdBaBbBc2cBd2f1BBcBB2bBaBf1BeBb4gBa3f0aBdBdBB3aBBa2B2d1dBc1dBd2dBfBfBfBBB1cB0dBa0cBc2BdB2d3a2gBa2cBaBdBBhB2dBaBbBd2aBdBbBa2bBaBdBcBBb1b4aBcBc2aBb2BdBBBBe2a3cBaBeB2BBdBBb3aBcBcBa1bBbBBcBdBa2b2a2bBd3a2dBbBaBdBBhB2d3a1c3aBgBaBdBBdBBc2c1a2dBBc3BBBf3fBfBdBd2d2c2d3d1BBaBBaBBBdBdBaBf2aBgBbBeBBfBa2bBB3cB21f3dBc4c3bBaBd1BeBBdB",
+    "task": "c0BBa1eBBaBBb2BBb1f1e0bBeBaBeBaBb3g2BaBa0iBb3eBaBcBa1aBdBgBbBB0h00BaBeBa3bB0lBBgBgBB1b02fBaBB1bBc3fBeBbBgBcBaBgBb2f3c3aBa1d0b0gBaB1b2c0i3eBeBcBcBaBcBc2eBe2iBcBbB3aBgBb1d0a2a2cBfBbBgBa2cBgBb0e1fBc2bB1Ba1fBBbBBBgBgBBl0BbBa0eBa2B1hBBBbBgBd0a0a1c1a2eBb0i3a1aBBg4bBa0eBaBeBbBe1f0bBBBb0Ba2Be0aBB1c",
     "puzzleID": "9721054"
   },
   {
@@ -5078,7 +5078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9439384",
     "width": 25,
     "height": 25,
-    "task": "d1dBe2d1a1aBdBf1bBaBBBd2b2d4eB2bBBd2fBBeB2bBaBBBaBcB1aBaBaBbBBdBBdBBcBb2Ba2bBa1f1h3bBaBd1bBbBaBc2dBaBb21f3dBd1dBdB1bBBa1bB1cBeBBdBaBh2Bd3c2BdBaBa1fBBa3bBdBa4eB1dBaBdBaBd3aBd1Be2a1dBbBaB2fBa3aBdBBcBdB1hBaBd2BeBcB1b1aBBb2Bd2d1dBdBfBBb3aBdBc3aBb2bBdBa3b2hBf2aBb2aB2bBc1BdBBdB2b3aBaBa11cBa2BBaBb2BeBBfBdBBbBBe1d2b3dBBBa3b1f1d2a2aBd3e1d1d",
+    "task": "1hBiBcBeBd1g3fBc3eBiBm1f2gB0aBi1BBbBd3aBc1d1fBbBa0b3k1Bc1b1aBaBBBa2aBB1g3aBBBb1aBBBB0aBbBbBgB1Bd2fBBeBaBd0eBeBd0bBb2b0cBBfBgBf0Bb0B11dBaBa2aBd0BB2bBBfBg0fBBc0b2b1bBd0eBeBdBa3eB1fBd010g2bBbBaB1BB0aBbBBBaBgB1Ba1a0BBaBaBbBcBBkBbBa0b2f2dBcBa0dBbB2Bi1aB1g2f1mBiBeBcBf2g1d0eBcBiBhB",
     "puzzleID": "9439384"
   },
   {
@@ -5088,7 +5088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #9157714",
     "width": 25,
     "height": 25,
-    "task": "c1e1cBBaBb1c2d1Ba3Bd1aBe12gBBc1d1bBb1d1fBd2a2aBeBf2cB1BBcBBa2BfBBdBdBBaBdBbBB2BcBBdBfB2bBa2cBBBb3cBb3a1dB2c1d2a4dBeBBfBd3a2BdBdBc1cBaBeBa3b2b2B1h1d1a3dBBdBBB1dBaBeBaBd2BB2dB1dBaBdBh1BBb3b2aBeBaBcBcBd3dBBa3dBfBBe2d4aBd2cBBdBaBbBcBbB2BcBaBb2BfBd2BcBBBBbBdBaBBdBd1BfBBaBBc2B1Bc2f1e1aBaBd0f2d1bBb2d2cBBg1BeBaBdB1aBBd1c3bBaB1c1e1c",
+    "task": "hBhBj2aBaBd21f1bBa1b1c0eBBc1Bc1aBgBdBBg0Ba1hBc1Be3lB1jBc0Bf3aBeBBhB0bBa2aBbBc2e2cBh1jBaBcBe21Bb3dBb1bBc0bBdBBf1gBeBBBaBeBaBaBd1Bb2BBa0e0aBB1bB0dBaBaBeBa1BBe1g2fBBd1bBcBb0b1d1bBBBe0c3aBjBhBcBeBc2b4aBa1bBBh3BeBaBfB1cBjBBlBeBBc1h2a1BgB1d0gBaBcB1cBBeBc1bBaBb4fBBd2aBa2jBh2h",
     "puzzleID": "9157714"
   },
   {
@@ -5098,7 +5098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8876044",
     "width": 25,
     "height": 25,
-    "task": "aBd2d1dBd1b2e3cB1c2bBcBe1a2dBcBb1b1dBe2e1dBaBcBBa2aBB1cBa1d2dB2aBb2Ba1aBd2Ba3BBfBf0aBd2cBbBa3b1eBcBBBeBdBaBa1c1dBfB2aBa2bBbBaBBaBdBb3aBaBcB1d3a1d2bBB2aBBb2dBBb0b1cBd2g1a2eBBaBBeBaBgBd1cBbBbBBdBbBBaBBBbBd3aBdB2cBa2aBb2dBaBBa2bBbBaBaBBf2dBc3aBaBd2eBB1cBeBb3aBbBcBdBa3fBfBBBa22d3aBaBBbBaBBdBdBaBcBBBa2a1BcBaBd1eBeBd2b2bBc2dBaBe2cBb3cB1c2eBb1dBdBdBdBa",
+    "task": "dBBgBaBcBdB2c2c1e2BcBb10aBBfB0jB01bB1j1e2a1fBfBgBg2Ba1d20e1a1Ba2bBBaBb0g10iBhBb1aBBBbBkBB0h0BcBaB3eBBg2b1bBbBlBBd0eBaBdBh1g3BdBa3eBc0e2aBdBBg2hBd0a0eBdBBlBbBbBbBg11eBBa0c22h1BBk3b2BBa1b1h0iBBg0b1aB0b1a0Ba1e1BdBa1Bg1g2fBf1aBe0j0BbB0Bj1Bf2Ba01bBcB2eBcBcBBd1cBaBg10d",
     "puzzleID": "8876044"
   },
   {
@@ -5108,7 +5108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8594374",
     "width": 25,
     "height": 25,
-    "task": "aBa2d2dBaBcBBi1cBcBb2a1b1B2fBdBaBa1bB1hBc2cB1a3f2e3bB1aBa3aBcBaBa1dB2bBaBfBBcBBBb1cBB1dBBaBeBeBb3dBe2a2eBb1eBfBb1aBb2aBc1cBd3BcBdBdBaBeBd1Bc1BcBa2c2Bb1BcBbBd3aBfBBc2eBc2Bf1a1dBb1c21bBBcBaBc11cBBd1eBaBdBdBcB1d2cBc2aBb1aBb3fBeBb1eBaBeBd2b1eBeBa1BdB2BcBbBBBcB2fBaBb11dBa3a2cBa3aBaB3b1eBfBa12c1c1hB1b3aBaBd1f111b1aBbBc2cBiBBcBaBd1d0a1a",
+    "task": "f1j1gBa1d0B2BBBhBkBcBf1c4h1aBBaB1b1b0Bf21f1cBe1g0hBaB0fBBgBaBa0BBBiBBd1aBaBg3gBa1d0hBeBb1Bd1bBa3aBe2k1cBgBf0a00aBdBBcBc1k1e1a3eBkBc1c3Bd3aBBa2f2gBcBkBeBa2a2b0d3Bb1eBhBd4aBgBg1aBaBdBBiB11Ba0a1gBBfB1aBhBg1e1cBf11f10bBbB0aBBaBh3cBf1c3k1hBB1BBBd0a1g1jBf",
     "puzzleID": "8594374"
   },
   {
@@ -5118,7 +5118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8312704",
     "width": 25,
     "height": 25,
-    "task": "c2aBaB1dBbBBBcBBc2dBBbBbB1cBa3aBBf0e2d1b1c2bBBc1eBaBdBBcB1b2BBBb1aBBBBdBe2b1dBBa2d2dBfBBb2b2bBa3d1B1eBfBfBeBb1aBfBdBaBBbBc1bBb0b2eBBd2bBBa21bBaBBaBb1dBc1BcBaBaBBcBBf1BBeBBd2c2d2Be2BBfBBcB1a2a2c1Bc1d1bBaBBaBbBBaBBb2d1BeBb1bBbBcBb2BaBd1fBa2b1e1f1fBeBBBd3aBbBb3bBBfBdBd2aBBd1b1e2dBBBBaBbBBBBb1Bc2BdBaBe2c1BbBc0b2d3e3fBBaBaBcBBbBbBBd1cBBcBB1b1d1BaBa1c",
+    "task": "B1bBd2dBb1cBd1b0BcBgBc1a10gBBBfB0e0b1b1a21aBBBc2BaBlBBcBBg1bBBaBbBd0bBBf2bBaBBiBaBeBb0bB0B0gB3d2bBd1jBeBa1B0bBd01bBc1a0b1dBjBbBbBgBe2jBBgBcBcB3aBBcBBa1Bc3c0gBBj1eBg1bBb2j0d0bBa3cBbB0dBbB0Ba0eBjBd1b0d31gB2BBb1bBeBaBiBBaBbBf1Bb2dBbBaB1b1g1BcBBlBaB0c1BBaBBaBb1bBeB1fBB0g0Ba1cBgBcB1b1dBc1bBd2d1bBB",
     "puzzleID": "8312704"
   },
   {
@@ -5128,7 +5128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #8031034",
     "width": 25,
     "height": 25,
-    "task": "b2c1c2dBdBa1gBe11e2e1dBBdBdBBaBb1h2dBf2a3cBe3bB1Ba2aBBbBaBBe2B2bB0fBa2cBBbB2cBe1a2b2a2d2gB1cBcBbB1c1hBBd2aBfBg3c1BcBe2cB0a1aBaBaBbBBc11cBdBcBeBdBdBcBB2Bc3BdBd21cB1BBcBd1d1e2cBdBcBBcB2b1aBa2aBaBBcBe2cBBc2g4fBa1dBBhBcBBb2cBc2BgBdBa1bBa1eBc21b1BcBaBfBBb1B2e1Ba2bBBaBaB1Bb1eBc2aBfBdBhBbBaBBdBdB2d1e3e1Be3g2aBdBd2cBcBb",
+    "task": "1dB1dBBBg1BaBeBi2dBb1a1b3a2d1BhBgBgBc1BBaB1gBg2iBBcBiBBBBBi0g2c0BaBb0B0b1eBaBBaBdBa0a1h0111hBdBdBb0Bg1eB1d1cBgBB0d2Bc02bBBgBgBaBg0f2c1fBgBa2gBgBBbBBcB1d0BBg0cBd0BeBg1Bb2d1dBhBBBBhBaBaBd2aBBaBe0b100b3aBBc2gBi010BBi3cBBiBgBgB1aBBBc1g1g0h1Bd3aBb0a2bBd3iBeBaB0gBBBd0BdB",
     "puzzleID": "8031034"
   },
   {
@@ -5138,7 +5138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #7749364",
     "width": 25,
     "height": 25,
-    "task": "eBd1cBcBBBcB2aBBd1Bb2aBa1Ba1i3cBd2eBd3e2cBeBcBbBBaBa2bBBBb2BB0f2cBaBaBdBd2d1b2bBb1cB1aBdBa3eBbBdBc3bBd2dBf3BbBbBBeB1Bc3aBeBaBcBdBdBdBBdBBa4bBa1c0gBa3bBc4bBaBBb1aBb1Be2BcB1eB1b2a1bBBaBbBcBb2aBg1c3a3bBaBBdBBd2d2dBcBaBe1a2cB1BeB2bBbB3fBdBdBbBc3dBbBeBa3dBaB2cBbBbBb1dBdBdBa3aBcBfBBBBbBBBbBa1aB3bBc1e3cBeBdBe1d2c3i2a12aBa1b2Bd3Ba1BcBBBc1cBdBe",
+    "task": "aB2gBgBcBBb2hBf3BdBBj1gBhBaBcBBe2aBb2bB1a1Be1BgBBaBlBfBdBk1fBBBbB1e1b2a1d2BBa3b2bBcBd1gBh1eBb2a1dBfBa3kBBb1e1lBBaBaBBBB2gBB11fBaBaBaBfBB10gBBBBBaBa2Bl2e2bBBk2a1fBd2aBb1eBhBg2d1cBbBb1aBBBdBa1bBe2Bb0B2f3kBdBfBlBa0Bg1Be01a1Bb2b0a1eBBcBa0hBgBjB1dB1f1hBbBBcBg1gBBa",
     "puzzleID": "7749364"
   },
   {
@@ -5148,7 +5148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Normal #7467694",
     "width": 25,
     "height": 25,
-    "task": "aBbBaBd2d2b2dBa1dBaBdBdBaBcBfBBcBa2b2bBcBe2d1c1fB2f0BbBbBcBBdBaBaB1BcB21dBdBbBa1BcBb1dBdB1fBBbBdBf1c3dBcBa1BaBBBbBfBa2d3dBd3aB3bBBBc1a2BaBb1c2b2aBd0aBdBBBBfBc2b1dBdBd21cBBdBdBdBb3c1f1B1Bd1a3d3a2bBc1bBa1Ba1cBBBbBBaBdBd2d1a1fBb1B0aBBaBcBdBc2fBdBbBBfB2dBd1bBcBBa2bBd2dBBBcB13aBaBd2BcBbBb2BfBBf2cBd2eBc3bBbBa1c2BfBc3aBdBdBaBdBa1dBb3dBd1aBb2a",
+    "task": "iBa2gBdBg1dBeBBbB1b2BaBb3e1eB2B0cBc1b3f1gBb2gBd02e0aBjBBe2cBBaBhBaB1eBg1aB10d3fB11hBhBBB1i2g0B1BBgBfBbBBbBhBj1BB1g1c1aBa1iB12gBBBi0aBaBcBg1B0BjBh2bB0bBf0gBBB10g2i1BB1h1h11BfBd0B1a0gBeBBa1h1aB0cBeBBj0a1e2Bd3gBb1gBf3bBcBcBBBBe1eBb1a2Bb21bB2eBd1gBd1g0aBi",
     "puzzleID": "7467694"
   },
   {
@@ -5158,7 +5158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #7186024",
     "width": 25,
     "height": 25,
-    "task": "bBBc1e1dBcBaBaBBa1c1BdB2e1a1e1eBdBBcBhBc1Bd2d4dB3aBb2BBa1a3BeBbBbBaBaBb1eBaBb3cB1bBBBdBdBbBBc2h1BdBBa2dBd1c2dB1dBaBdBh2dB1bBa2dBaBbBb3BdBd2b1aBdBBBbBaBbBbBaBB2cB2gB1cBB2BBBBc0BgB1c2BBa1bBbBaBbBB1dBaBbBdBdBBb2b2a1dBa1b1Bd1hBdBaBd2BdBc2d1d2aBBdB1h2c2Bb2dBdBBBbBBc3bBaBeBb4a2aBb2bBeB2a1aBBBb3aBBd1dBdB2cBh2cBBdBeBe2aBeB2d2BcBaB1aBaBcBdBe1cBBb",
+    "task": "bBBgBgBBe0a0aBfBa2cBbB2cBb1g1f3bBcBh1iBb0f1a0i0b0BBj1d1g0gBBi1Ba2b1f3bBb1bBbBaBe2aBa1Bd2BBBgBb3a1d3g00d1BBiBjBBa0aBdBfBg2eB0b11d2b3cBbBd11bBBeBg3fBd0aBaBBj2iBBBd21gBd0aBb1gB1B0dB2aBaBeBaBbBbBbBbBf0b1aBBi03g1g0d1j1BBb2i0a1f1bBi2hBc0bBf1g0bBcB2b1cBaBfBa1a1eB1gBgBBb",
     "puzzleID": "7186024"
   },
   {
@@ -5168,7 +5168,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6904354",
     "width": 25,
     "height": 25,
-    "task": "aBe2dBBe2d1d3eBdBcBbBdBBcBd2a2BaBdBf2c2cBc2cB3c3cBBBbB1Bc4bBg3bBdBb1BBaBd3Ba2d2cBdBB2bBdBaB1Bc1d1e2e2b2aBBdBdBd1BBg2Ba2aBBdBBcBiBbBBbBbBc1iBBcBd2BbBaBBaBa2aBd1cBB2cBdBa1aBaBBaBb22dBcBBi1cBb2bB1bBi1c1BdB1a2a1BgBBBdBdBdBBa1b2eBe1dBc1B0aBd2b2BBdBc1dBaB2dBaBBBb2dBb2gBb4cB1Bb2BBcBcB1c3cBc2cBfBdBaB2aBdBcB3dBb2c1dBe3d2dBeB0dBeBa",
+    "task": "aBhBgBe1a01BB1h0e1BaBeBBf1aBhBb1bBBh2b2d1g0eBg1aBi1b3a1dBb1aBeBeBBBBBa1BBaBBdB2fBBBbBBaBgBjBB0cBf1b0BaBf2aBe1a1dB1aBi1f2Ba3iBhBaBl2iBl3aBhBiBaBBf1iBa0BdBaBeBaBfBaBBb1fBcB02j3gBa2BbBBBf1BdBBaBBBaBBBBBeBe0aBb2d2a2b3i0aBg1e1gBdBb1hB0b0b1hBa0fB0eBa11e1h0BBBBa1e1gBh2a",
     "puzzleID": "6904354"
   },
   {
@@ -5178,7 +5178,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6622684",
     "width": 25,
     "height": 25,
-    "task": "a1bBa1bBb2bBBaBBaBgBdBaBe1cB3f2eBBb2aBaBa2bBBbBaBd1cBeBe2aBBBbBBBb3cB1dB2dBaBBaBBeBa1b2e1cBBeBeBBB1cBd1d2aBa2cBBd1d3BdBBaBeBdBc3c2b2f12dBg1bBBbBaBeBBc2BaBcB2b2c3aBBd1aBb2eBcBeBb1aBdBBaBcBbBBc3aB1cBBeBaBbBBbBg2d2Bf2b1c1cBdBe2aBBdB2dBdBBc1a1aBdBdBc2BBBe1eBBc1eBbBa3eB2aBBaBdBBd2Bc2bBB3bBB1a2eBe1cBdBa2bB1b4aBaBaBbBBeBf1Bc2eBa1dBgBaBBaBBb1b1bBaBb0a",
+    "task": "d1B0gBg0BiBb21g1j2BBbBBBB1g1hBc1bBe2lBcBa1g2lB1g1aBf11BiBaBdB0h1gBBB1eB3aB0b1aBBd3a2BaBBB0cBBe0c0aBcBaBa0c1f1Bh0hBb2bBd1gBgBBeBaBeB1g2g1dBb1b3hBhBBf3cBa1aBc1a2cBeBBcBBBBaBBaBdBBa1b1Ba0Be3BBBg1h00dBa0iB2BfBa0gBBlBg0aBc1l1eBb1cBh1g2B1BBb012j0g10bBiB0g0gBB1d",
     "puzzleID": "6622684"
   },
   {
@@ -5188,7 +5188,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6341014",
     "width": 25,
     "height": 25,
-    "task": "b1Bc2dBBa2cBd2cBBaBc2aBe3cBBaBe2aBd1eBcB2eBf2dBc3dBe0aBaBBaBa2bB3f1bBdB1fBdBdB2c1f1eBc3aBdBBdBd2bB2aBd2a2b2a3b1bBaBBiBbBcBbBBf1g2c1B1dBb1e2aB2dBcBdBcBb2aB2dBb1aBb1d2BaBbBcBdBcBdBBa3eBb1dBBBc2gBfB3bBc1b3i11aBb4b1aBb2aBdBa1BbBd2dBBdBaBc1eBfBcB2d1dBf1Bd2b2f11b2a1aBBa2a3e1dBcBdBfBeB2c2e1dBa2eBaB3cBe1a2cBaBBcBdBc2aBBd1c12b",
+    "task": "bBBBBgBg0eBBg1Bc1Be2b2Ba3gBa3e10dBh1b3BaBaBaB1gBiBBcB1aBe2Bf2Bc0o1hBd2c1aBBeBf1gBbBfBaB1jBBf1gBc2k2BB3fBaB0gBgBBcBBdBe2Bh3a3hB1e0dBBcBBg2g0BaBf2BBBk2cBg0fB2j10aBfBbBgBfBeB1aBcBdBh1o1cBBf2BeBaBBcB0iBg0Ba0aBaB0bBh1d0Be1aBg0aB2b1eBBcB2gBBeBg3gBBBBb",
     "puzzleID": "6341014"
   },
   {
@@ -5198,7 +5198,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #6059344",
     "width": 25,
     "height": 25,
-    "task": "b2c1aBBdBeBaB2b1c2d2d1BdBg2BdBBaBaBa2b22hBd2cBdBBbBaBBaBbBe3fBdBbB1cBaBBeBbBbBa1e3cBd2cBdBgBa2dBaB1BcBa2eBdBaBb1Bd1d2cBBc2bBbBb2aBBd2BBbBBdBfBcBBdB2d2d2f2fBcBb1aBbBc2f3f2dBdBBdB3cBfBd13bB12dBBaBbBbBbBcBBc2dBdB2b1aBdBe0aBc3BBa3d3aBg0dBc3dBc1eBaBb3bBeBBaBc01bBdBfBeBb1aBBa2bBBd2c1d1hBBbBa2a1aB1dB1gBd1Bd1d1c2b2BaBe2dB0a1c2b",
+    "task": "fBBaBi2aBa1i3a3dBg1a1eBaBBaBcB1g2c1a1g2gBc1cBBb2cBBBdBc1aB2cBa0Bg0jBbBh3bBb1dBBBb10bBc2BaBa1aBdB1fBBBgBaBk2cBf1c0iBf11j3j2g00c3bBBBe3aBe2BBbBcBBgBj2j00fBi1cBf2cBkBaBgBBBfB1dBa1a0aB2cBbBBbBBBdBbBbBhBbBj1g11aBcB1aBc2dB1Bc1bB3cBc1g0gBa4cBg00c3aBBaBeBa1g1d3a3iBa1aBi2aB1f",
     "puzzleID": "6059344"
   },
   {
@@ -5208,7 +5208,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #5777674",
     "width": 25,
     "height": 25,
-    "task": "c2d2c1d1Be1BeB2aBdBe2BgBa0BaBbBaBd3cBa2bBdBdBdBb2b2BaB1a2d1Bc1BeBcBBeBc3dBdBaBf1aBdBeB1aBfBBa2dBaBB2eBBeBd1cBBcBaB2aBa3bBBdBa2BdBe1cBb2dBBd2dBbBd2BdBd2c1dBB1cB2B1cBc2BBBc1BBdBcBdBd12dBbBdBd2BdBb2c1eBdB2a2dBBbBaBa2Ba3cB2cBdBeBBeBB2aBdBa2BfBa1Be3dBaBfBaBdBdBcBe1BcBeBBcBBd2aBBa21b1bBd2d1d2bBaBc1d1a3bBaBBaBg21eBd3aB1eBBe11dBc3dBc",
+    "task": "eBBiBa1aBc2gBbB1BfBi2BeB1b1c0BBBBBa1b0a2eBb2dB2bBfB2gBg1b1BBjBe1h3h2BBdBBe0dBBBfBBd3k0hBf1f2B0BBfB2gB1BBBBcBc1hBhBBbBhBaB1h1c1c2hBBa0hBb31h2h1cBcBB1BBBgB1fBBBBBf1f1h1kBdBBfBB1dBe00dBBBh0hBeBjB0BbBg1gB1fBb1Bd1b3e1a2b1aB2BBBBc2bBBeBBiBf1B0bBgBc2aBaBiB2e",
     "puzzleID": "5777674"
   },
   {
@@ -5218,7 +5218,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #5496004",
     "width": 25,
     "height": 25,
-    "task": "b1c2e0BdBd1eBdBc2b1a2BBB1cBb2e2dBd2cBdBdBdBbBaBdB1bBBc2Bf2c2eB3bBBBcBbB1BfBeBeBa1BdBc21dBa2dBdBdBb1a3aBd2aBeBa3aBaBfBdB1aB1e2e1fBfBBBbBBe1Bb2a3dBd3bBa2Bf1b2aBeBa2b2f2BaBbBd1dBaBbBBeBBb1BBfBfBe2eB1aBBd1fBa2a2aBe2a4d1a1aBb3dBdBdBaBd11cBd2BaBe3eBfB2Bb2cB1Bb2BeBcBfBBcB2bBBd1a4bBdBdBd1cBdBdBe1b1cBBBBBaBbBc1dBe1dBd12eBc1b",
+    "task": "BfBa1hBb0aBbBa12dB2cBh2dBBdBd0gBBh1g1c1B1BcBdBBBaBeBa1eBeBBc1cB1BBk2aBBBBBb12cBg2BBgBg1bBbBf1Bb2gBc1aBh1bBgBb3aBb2d1eBBBa3BeBf1h0bB1gB1g0gBBg2Bb1hBfBeB2aBBBeBd2bBaBb2g2bBhBaBcBg2b21f0b1bBgBgBBBg1cB2b1BB1Ba2kB0BBcBcBBeBe2aBeBaB10d1cBBB2c2gBh1BgBd2d11d1hBcB1d00aBb0aBbBhBaBf1",
     "puzzleID": "5496004"
   },
   {
@@ -5228,7 +5228,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #5214334",
     "width": 25,
     "height": 25,
-    "task": "fBd1b3d1dBBd11eBb3b1BBjBc1bBb1B1dB1d1bBd3a2f1d1bB2c2aBd1eBBbBa2BbBfBaBd1a1c1dBBcBbBcBd1aBdBBdB2cBBB2dBc3eBaBeBBd1dBBcBb1B2cBBaBe2BaB2dBdBeBa3d3dBb2aBBBd2cBBBd2dBd3dBB2cBdBBBa1bBdBdBa2eBdBdBBaBBe2aB1cBBBbBcBBdBd1BeBa3eBcBdBB1Bc2BdBBd3a2dBcBbBcBBdBc2aBd2aBf2bB3a3bBBeBd2aBc2Bb0d3f2aBd2b1dB1dBB2bBb1cBjBBBbBbBeB1d1Bd2d2bBdBf",
+    "task": "aBb1bBiBb0BjBBe21h0aBe1gB1aBf1gBgBBB0c2aB1g1c1BB1i1cBcBdBg1h1a0b02d1d1eBa1B1bBe1BgBbB1BBeBg1dBbBhBBg2c1aBa12bB0b0a1iBdBBBh1bB1cB1aBf1gBfBa12c0BbBhBBBdBi2a2bBBb1Ba2aBc1gBBhBbBdBg1eBB11b1g1Be1b0B1aBe1d1dBBb2aBhBg2dBc1cBiBBBBc1gBBa1c2BB1gBgBf3aBBgBe0aBh12eB1j1BbBiBbBbBa",
     "puzzleID": "5214334"
   },
   {
@@ -5238,7 +5238,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4932664",
     "width": 25,
     "height": 25,
-    "task": "BeBa2eB1eBbBd2eB2e2eBaBc2eBdBB1aBdBb22dBdBdBd4cBbBBb2aBBaBe2BBaBBBcBeBBd1BdBB2d2aBdBcBB1d2eBaBa3d1BdBh2BeBb2cBb1dBaBcBa3eB1eBBa1cBeBa2bBb1BbBBfBBeB2cBdBc2BdBBb2c1bB2dB2cBdBcB1eBBfB0bB2bBbBa1eBc2aBBeB1eBaBc3aBdBb3cBbBe2Bh3dB2dBaBaBeBdBB1c2d3aBdBBBdBBdBBeBcBBBa3BBeBaBBa3bBBb2cBd2dBd3d21bBd1aBBBdBeBc1aBe3e11eBdBbBeBBeBa2eB",
+    "task": "BaBB1hBfBf1BBfBa2c1a1B0fBe10BaBbBaBe1i0aBa0h2a1g2g1h0fBB1fBBd11b1Bh1eBd1a1i2cBBa2f2d2dBa1cBc1fBdBBf3aBdB0cBb0BB1gBBa1b0cBcBBf1cBcBb1bBBg1gBg1BbBb3cBcBf1Bc2cBb0aBBg1BB2bBc2BdBaBfBBdBfBcBc2a1d2d1fBa01cBi2a2dBe0hBBb2BdB1f1BBfBh0g0gBa0hBaBaBiBeBa4bBa12BeBf1B1a2cBaBf1B1f0fBh1BBa2",
     "puzzleID": "4932664"
   },
   {
@@ -5248,7 +5248,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4650994",
     "width": 25,
     "height": 25,
-    "task": "e3cBe1BBdBbBc3e3bBd0b2bBBcBd2f2aBdBaBdBdBf3a31e2BBBa2a3bBBBBc3bBg2bBaBeBeB2e3d3a3bBb2bBaBa3Bd2BdBaBd2dBaB1dBbBBBdBd2aBaBd2c3aBBb3bBBd3aBBBcBBdBaBeBfBd2eBa1Bb2aBa2eBcBb3a2b1c3e4aBaBbBBaBeBdBfBe2aBdBBcBBBaBdB1bBb2BaBcBdBaBa1dBdBB1bBd2Ba2dBdBaBdB1dBBa3aBb1bBbBa3dBe2Be2eBa3b1gBb3cBBBBb2aBaBBBBeBBa3fBd4d1a1d2aBfBdBc1BbBbBdBb4e1c1b2d2BBeBcBe",
+    "task": "1fBbBg1dBh1cBf1aBa3a3i3b2gBdB1aBgBe2bBeBb1g1c1cBBfBaBgBgB1Bf0B1BeB02cBaBBb10cBB0jBBa1c1i1g0h0f0BfB1hBcB0bBBa0aBhBb1a2aBgBhBdBBeBB3e0BdBh1gBa1a2bBhBa1aBBb11cBh0BfBBf0hBg1iBcBa1Bj0BBcB2b2Ba3cB1BeB1B1fB1Bg1gBaBfBBc1cBg4bBeBb1eBgBa2Bd0g3b1i1a1a0a1fBcBhBdBg1b1f0",
     "puzzleID": "4650994"
   },
   {
@@ -5258,7 +5258,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4369324",
     "width": 25,
     "height": 25,
-    "task": "eBaBaBd2bBbBBa2c2aBc3aBa3e21dBd1d2dB1BcBcBeBdBBBfBBa2b2BdB1aBc3a2c1Bh3aBeBdBe1dBbBe1aBcBd1BbBb1bBaBd3dBBaBBdBBeBdBB2c1bBcBb2a1aBaBbBBe1Ba2bBa2dBcBaBbBc2c2BdBb3aBb1aB1fBBdBB1cBBBdBBf2BaBb1a3b2dB1cBcBbBaBcBd2aBbBaB1e11bBaBa3a2bBc1bBcBBBdBeBBd11aB2d2dBaBbBb3bBBdBc2aBeBb2dBe2dBe1aBhBBc1aBcBaBBdBBbBaBBfBB1d2e1c3cB1BdBdBdBdBBe3aBa4cBa3cBaBBb3bBdBaBaBe",
+    "task": "e11a0fBh11g1a0a2b00aBB11a1eBhBdBBBdBBB00BhBjBeBh1d10bB2gBcB1Bf0aB1aBfBdBBa1d0aBbB0c2BBa21gB1h0aBdBBB1aBBd0BeB1eBgBbBbBg1Ba3gBa1cB1h3g0fBbBeBe1e1bBf3gBh2Bc0aBg0aBBgBbBb1gBe1Be10dB0aBB1BdBaBhBBgB1a2BBcB1bBaBd1aBBdBfBa1BaBf2B1cBgB2bB1dBh2e1jBhBBBBBBdBBBdBh2e1aBBBBa12b0a1aBg1BhBfBa0Be",
     "puzzleID": "4369324"
   },
   {
@@ -5268,7 +5268,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #4087654",
     "width": 25,
     "height": 25,
-    "task": "dBBb3dBdBaBbBgBbBe2b2b2bBa2BcBdBc1dBaBcBb3dBdBaBaBjBb2aB1c3b1b2gBdBcBBaBcB1d12cBb1b2d3aBdB1dBaBaBBeBdB1B0c2bBBBaBbBeBcBh3cBBb3b3d2dBdBdB3aBb3aBe1aBBbBd1dBaBdBBcBc2BeBBcBcB2dBaBdBd1b1Ba2eBa2b2aBBdBd1dBd4bBbBBcBhBcBe2b2aBB2bBcBBB2dBe2Ba2aBd1BdBaBdBbBb1c2BdBBc2a2BcBdBgBbBb3cBBa3bBjBa2aBdBd1b1c2aBdBc2dBc1Ba2b2bBbBe2bBg2bBaBd1d1bB1d",
+    "task": "jBBc2cBd1BfB2aBBBdB2Bf1gBgBf0aBgB12f2dBb2a11a1cBcBc1f1dBb2Bj1BiBB1dBb0aBaBB2cBa1BcBg1Bi21e1h1a2aBeBc0cBc1BgBcBc1cBBdBBB1hBbBd0d1a2f1d2BBa2c1aBBBd1f3aBdBdBbBhBBBBdBBcBc2cBg11cBc1cBe3a2a0h3eB1iBBgBcB0aBcBBBa0a1b1dBBBi20jBBb4dBf0cBcBcBaBBa0bBd1f012g1a2fBgBgBfBB0d2B1aBBf10d0cBcBBj",
     "puzzleID": "4087654"
   },
   {
@@ -5278,7 +5278,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3805984",
     "width": 25,
     "height": 25,
-    "task": "bBaBeBBeB1bBBBeBb2a2d2eBb2b0b1cBe2aBb1dBdBb1dBbBa1d2bBBa2BBc3BcBBcBdBBc3aBB3dBBe21c1b3aBd1cBbBBaBb1cBeBbBa3bBaBhBfBb1aBd2b2BBa2d2e2BaBb2dBaBdBcBBBa1eBi2b1bBBbBd1aBBfBc2aBcBaBcBfBBa2dBbB1bBb1iBe2aBBBcBd3a2dBbBaBBeBd3aBBBbBdBaBb1fBhBa4b2a2b2eBcBbBaBBbBcBd2a2bBc1BeBBdBBBa2cB1d2cBBcB2cBB2a2Bb2dBa1b2d2bBdBd3bBaBeBcBb1b2b2e1d3aBbBeBBBbB1eBBe1a1b",
+    "task": "bBBdBB1g11gBBg2gBl1BBaBBc0aBa2n2bBfBBBg1fBBa0dBBe2b02cBBb2Bg2bBhBBcBdB2aBBa2Ba1e1BaBaB01aBBcBgBhBgBhBgBb2dBBb3dBBB1BfBc1cBgBBf1BcBc1bBb3c0c2bBbBc1cBBfBBgBc0cBf1B1B0d1bBBd0bBgBhBgBhBgBcB0aBBBa0a1Be1aB2a1Ba2BdBcB1hBbBgBBbBBc0Bb1eBBdBa0BfBg2BBf2bBn0a0aBcB0aB1BlBg3g1BgBBgBBBd10b",
     "puzzleID": "3805984"
   },
   {
@@ -5288,7 +5288,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3524314",
     "width": 25,
     "height": 25,
-    "task": "d1Be2eBBeBBb3dBd2bBbBc2e3eBBBaBdBcBaBe1dBc1b1aB2e1aBc3BBc2dBdBBBc1aBdBBc2Bd3bBdBBBaB2d2d2Ba2a1dBaBBbBcBaBd2c2BeBe2d2Bd1d1dB1fBbBf2cBB1bBBcBBaBB2eBBa2bBfBd3b1cBd2Bc21dBcBbBd1fBb1a2Be1B2aB1cBBbBB1cBfBbBfBBdBdBd2Bd1eBeB1c2dBa1c2b2Ba1dBa2aBBdBdBBaBBBdBb3dBBcBBd1a1c1BBdBd4cBB2c2a2eB3aBb3cBdBe1a2cBdBaBB1eBeBcBb2bBdBd2b1Be2Be2e1Bd",
+    "task": "aBBBBgB0bBd1d1BBiBd0d0c1a4aBa0d1cBc2bBcBaBaBcBc1B1dBBeBa4g0iBc3aBdBBb1iBd2a2dBaBBgB111d2aBa3cBa2d1BcBcBi1g2a1Bb1gBg0gBBd3bB1d0q2fBBg0eBBg0Be2g2BfBq1dBBb1d1BgBgBgBbBBa4gBiBc1cB1dBaBc1aBa4dBBBBg20aBd4aBdBiBb0BdBaBcBiBgBa3e31dB0Bc0cBaBaBcBb1cBc0d3a4aBaBc4d0d1iBBBd0dBbB1gBBB1a",
     "puzzleID": "3524314"
   },
   {
@@ -5298,7 +5298,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #3242644",
     "width": 25,
     "height": 25,
-    "task": "Bc2BdBdBd1eBa3dB2aBaB2cBe2dBcBdBdBa01a2dBBb2d3b2aBdBc2bBBBaBdBe2bBa11BBeBBBbBbBbBdBc1aBb1bBaBd1bBb1d2dBdBbB1aBb3d1c2b2a2b3aBf2Be3b2dBb1a1cBbB2dBdBcBfBgBdBB3dBbBBaBdB1b111cBB1b1Bd2aB0bBdBB3dBgBfBcBdBd12bBcBaBbBd2b2e2Bf2aBb2aBbBcBd3bBaBBb2d3dBdBbBbBd2aBbBbBa4cBd3bBbBbBBBe2BBBaBbBeBd1a1BBbBc2d3aBb3dBb11d2a2Ba1dBdBcBd2eBc2BaBa11d1a2e1dBdBdBBcB",
+    "task": "aBe0bBBh2k1cBBaBd2b0c2gBb1a0gBdBc110g2gBiBe1bBBcBjBBb0dB1b0a1g1gBB3aBBd1b1B0aBBa2a2cBbBBBcBBaBBbBBh3bBc0BdBaBBb0BeBdBc4gBBcBa1jBjBhBaBe1a2gBa0e1aBh0j1j1aBcBBg1c0d0e3Bb0Ba3d0BcBbBhBBbB0aBBc1B1bBcBa1aBBaBB0b1dBBaBBBgBg3aBbB1d1bB2j2c11b0eBiBgBgBB1c1d0g1a0b3g2cBb1dBaBBc1k2hBBbBe2a",
     "puzzleID": "3242644"
   },
   {
@@ -5308,7 +5308,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "25x25 Hard #2960974",
     "width": 25,
     "height": 25,
-    "task": "a2f1bBf1B1bBBd2BdBBeBcB1hBf3d1dBBeBBbBd2d2BhBb2a2dB1BdBBB2a1BBd2BbBBaBbBBB2aBaBBdBcB2Bc2bBj1d3bBcBdBaBd2dBa3d1Bd2e2c1a1d2d2aBaBeBcBBeBc22aBBb1BaBcBfBfBa3a3d1c1BB1Bc1d2a3aBfBf2cBaB0bBBa21cBeBBcBeBa3aBd2d2a3c2eBdB2dBaBd1dBa2d2cBb1d1jBb2cB2BcBdB1aBaBBBBbBaBBbB1d2BBaBBB1dBBBdBaBb2hBBdBdBbBBeB2d2d2f2hB2cBeBBd10d1BbBBBf1b1f1a",
+    "task": "1dBg2g2a1aB1b0fBBBhBc0h2aBBd2b1bBa1cBBb2BbBBgBaBbBgBa0aBB1gBh2b1d1qBgBa00Bi2a11fBdBg0BBBg1gBaBiBd1g0aBBa2b0aBBB1c0c0cBaBBdBBbBbBh1c2fBcBcBf0cBhBbBbB2dBBaBc1c1cBBB3aBb2aBBa1g1d1i1aBgBgBB1Bg1d3f10aBiBB0aBgBqBdBb2hBg2B0a2a0gBbBaBg1BbB2b0Bc2aBbBbBdBBaBhBc4hBBBf3bBBaBa3g1gBdB",
     "puzzleID": "2960974"
   },
   {
@@ -5318,7 +5318,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2679304",
     "width": 14,
     "height": 14,
-    "task": "f2cBc1fBBaBB1cBb1aBb2gBB2aBd1a3aBBe2gBa3bBb2aBa2b2eBdBeBbBa2a2bBbBaBgBeBBa2aBdBa2BBg3bBa1b1c2BBaBBfBcBc2f",
+    "task": "b0c1B1bBa2b0cB1hBe1d1aBBgBa2bBfBaBd1eBaBdBa1b13aBdBBdBaB0bBaBdBa2e1dBa1fBb3a1g10a3dBe1hBBcBbBaBb0B0c1b",
     "puzzleID": "2679304"
   },
   {
@@ -5328,7 +5328,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2397634",
     "width": 14,
     "height": 14,
-    "task": "cBfBi4d1gBaBd1aBb1f3BbBbBBc1BcBb2aBcBBaBc2bBBBbBhBb2BBb2c1aBBcBaBbBcBBcBBb1bB2f1b1a2dBa2g0d3iBf1c",
+    "task": "aBBg1a1c2g1d3eB00eBe1B2eBjBhBBdBa1BBb0bBh4bBb0B2aBdB1h2jBeBBBeBeBB1e3d1gBcBaBg1Ba",
     "puzzleID": "2397634"
   },
   {
@@ -5338,7 +5338,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #2115964",
     "width": 14,
     "height": 14,
-    "task": "dBbBc2aBd2aB1bBd1a2d3dBdB1dBb2a11fBbBaBd21dBe2BdBaBdBaBdB2eBdBBd2a1b2fBBaBb1d2BdBdBd3aBdBbBBaBd0a1c2bBd",
+    "task": "hB1cBf1B0eBc3c0e1cBBb0fBd3cBeBaBBBcBa4c1dBl2dBc1aBcB20aBe3cBdBf0bBBcBeBcBc2eBBBf1cB1h",
     "puzzleID": "2115964"
   },
   {
@@ -5348,7 +5348,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #1834294",
     "width": 14,
     "height": 14,
-    "task": "2cBc1BaBBe2dBd2eBbBc2cBBb12dBaBB1BBcBhBBdB1f1a0dBB2B2BdBa2fBBdBBh3cBBBB1aBd3BbB1cBcBb2e1dBdBeB1aBBc2cB",
+    "task": "2cBgBc1BBBBc3aBfBb3BaBBh4cBBbBgBc3Bg1nBhBn0g02cBg2bBBcBhB0aB3bBf1a0cBB1B0cBgBcB",
     "puzzleID": "1834294"
   },
   {
@@ -5358,7 +5358,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #1552624",
     "width": 14,
     "height": 14,
-    "task": "2cBBe2eBeBBc1d3c2eBdBBBBe1Ba1bBbB2g1f21c1fBbBBbBfBc1Bf2g1BbBb1a1BeBBB2d1e0c3d2cB1eBeBe1Bc2",
+    "task": "1fBeBg1b1dB1dBc0bBfBd1b2eBa2eBaBcBa1aBc2a0aBBaBBhBBaB2a2aBcBa0aBc0a1eBaBeBbBd1fBbBcBdB3d2bBg1e1fB",
     "puzzleID": "1552624"
   },
   {
@@ -5368,7 +5368,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #1270954",
     "width": 14,
     "height": 14,
-    "task": "BdB0d0f3c10c3eBdBh1dBd2b1b11cBbBBcBb1fB1c2d21BBdBcBBf2bBc2BbBcBBb2bBd2dBhBdBe2cB1c1f1dBBd1",
+    "task": "aBhBd2aBB1a2c110aBfBcBcBd3nBBcBb20gBa1g2eBBe3gBaBgB0bBc0BnBd2cBc2fBa0B0c1aB00aBdBh1a",
     "puzzleID": "1270954"
   },
   {
@@ -5378,7 +5378,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #9989283",
     "width": 14,
     "height": 14,
-    "task": "a2fBBb2B2d2aBbBe1eBi1a2b1aBf2eBdB1dBBcB1BbB2bBeBBeBbB3b11BcBBd3Bd3eBf2a3bBa2iBeBeBb2a1d2BBb1Bf2a",
+    "task": "Bf3e1h3aBc1dBa2h2dBbBBBBiBBBcBf11fBBBBaBBBc21cBBBaBBB1fBBfBc2BBiBBB1b2d0h2a1dBc1a2h0eBfB",
     "puzzleID": "9989283"
   },
   {
@@ -5388,7 +5388,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #9707613",
     "width": 14,
     "height": 14,
-    "task": "dBeBa0b2dBB2Bh2b3aBb2bBcBd2cBc0fBBBb2BBe4gBaBaBjBaBaBg2eBB2bBBBfBcBc2d2c2bBbBa3bBhBBBBdBb2a1e2d",
+    "task": "c0i2b1a1iBjBbB0hBlBaBBBh1aBBc1b0BB01bBdBbB00BBb0cB2aBh2BBaBl2h11bBjBi2a3b1iBc",
     "puzzleID": "9707613"
   },
   {
@@ -5398,7 +5398,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #9425943",
     "width": 14,
     "height": 14,
-    "task": "a2b1bB2a3a2d1e3j1cBBBa2cBdBgBa3cBc1d4bBBfBBBcBa4h3aBcBB0fBBbBdBcBc2aBgBdBc1aB2BcBj2e1d1aBa2Bb0b2a",
+    "task": "g0aBe2jBaB1gBa1dB0d1aBaBBc3gBBbB3aBgBbBaBBbBa1h0a2b11aBbBgBaBBbBBg1cB1a2a3d1BdBa3gB2aBj2eBaBg",
     "puzzleID": "9425943"
   },
   {
@@ -5408,7 +5408,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #9144273",
     "width": 14,
     "height": 14,
-    "task": "a3dBb1i2e2BaBbBbBBd2e2cBaBaBBeBdBdBBbB2bBBg1fBa1Ba2fBgBBb21b11dBd2e2Ba3aBc1eBdBBbBb2a1Be3iBb2d0a",
+    "task": "d1hB2c0hBBBBbBBBd3fB1BeBdBcBB1a1fBcBbBi3b1d4bBiBbBc3fBaB1BcBd2eB0BfBd1BBb2BBBh2cB1h1d",
     "puzzleID": "9144273"
   },
   {
@@ -5418,7 +5418,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #8862603",
     "width": 14,
     "height": 14,
-    "task": "eBa21cBa2BbBeBaBBd2dBiBe2c1aBbBdBa2bBdB2dBBc2cBa2aBbBaBaBcBcBBd1BdBb1aBd2bBa2c1e2i1d1d2Ba2e2bBBaBcBBa3e",
+    "task": "a1dBBa0bBgBl3dBdBdB1bB3dBgBaBcBaB2eBBb3cBd0b3Bb2dBc3b1Be21aBc1aBgBd2BbBBdBdBd3lBg1b2a1Bd0a",
     "puzzleID": "8862603"
   },
   {
@@ -5428,7 +5428,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #8580933",
     "width": 14,
     "height": 14,
-    "task": "cBBd2aBdBdBBc2e3c1d1dBe0B2a1cBBBd1d3BaBa1aBaBcBc1f1bBf1c1c2a2a2aBaBBdBdBB2c1aBBBeBd2dBc1eBc21d1dBa2dB1c",
+    "task": "BdBaB1b1BcB2Bg1a0fBn2lBB1B1b11cB1a01eBgBhBgBeBBa0Bc2Bb2BBB0l1n2fBaBg1BBcB0bB1a1dB",
     "puzzleID": "8580933"
   },
   {
@@ -5438,7 +5438,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #8299263",
     "width": 14,
     "height": 14,
-    "task": "a0eBaBb2e22b2aBBBBf2BcBa2d1fBd1BBf0d1Bb1d1bBa2eB1b1b2bB1eBa1bBdBbBBdBf21BdBf1dBaBcBBfB1BBa4bBBeBb2a3e1a",
+    "task": "a1a1gBaBBgBk2e0a1Bb0BaBd2a1cBcBiBd4aBdBgBBdBBg2dBa3dBi4c0cBa1dBa0BbBBa1e1kBg2Ba2gBaBa",
     "puzzleID": "8299263"
   },
   {
@@ -5448,7 +5448,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #8017593",
     "width": 14,
     "height": 14,
-    "task": "d2eBb2BdBb1bBf1e2c0a2dBd1dB3aB2aBBd1cBeBa1b2aBBbBdBBd2bB3aBb2aBeBc2dBBaBBa3BdBdBdBaBcBeBf3b3bBd2BbBe1d",
+    "task": "b2b1B0iBbBd1bBeBb20jBcBbBBa1Bg0h1kB0Bd212Bd0BBk1h2gBBaB0b3c1j2BbBe1b2dBb1i0B2bBb",
     "puzzleID": "8017593"
   },
   {
@@ -5458,7 +5458,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #7735923",
     "width": 14,
     "height": 14,
-    "task": "a2dBBbB0e1e0dBaB1a1f3gBf2Ba0aBcBb1aBdBdBe1b13aBb2aBbBa2bBa3Bb1eBdBd1a2bBcBaBaBBf1g2fBaBBa2dBe2eBBb2BdBa",
+    "task": "a1h2c2h2b0h1BbBc2dBBf2dBdBBd0bBd111BcBa1a3aBhBa3a2a1cBBBBdBbBd1BdBd0f11dBc2bB1h1bBhBc1hBa",
     "puzzleID": "7735923"
   },
   {
@@ -5468,7 +5468,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #7454253",
     "width": 14,
     "height": 14,
-    "task": "d3dBb2bBcBdBb2eBa3aBhBeBc2bBBBb2bBaBb1Bb3c1B1c1aBdBhBdBaBcBB1cBbBBbBa2b1b2BBb3cBeBhBa2a2e2bBdBc2bBbBdBd",
+    "task": "gBc0B1a1a2BgBh3cBfB2eBBkBaBaBfBaBaB0iBBb0B1Bb11iBBaBaBf0aBa4kBBeB2fBc2hBg20aBaBBBcBg",
     "puzzleID": "7454253"
   },
   {
@@ -5478,7 +5478,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #7172583",
     "width": 14,
     "height": 14,
-    "task": "Bc1bBc1b0cBd2aBcBbBc1bB1b0bBc2f2a4aBBcBaBc3bBdBcBb2Bb1aBcBBcBa2b1BbBcBd1b3cBaBc1BaBaBfBcBb1b0BbBcBbBcBa4dBc2bBcBb2cB",
+    "task": "cBg1aBc3b2dBaBeBd0bBfBa1f2Bd1gBBBl0f0a2aB1a1a2fBlBBBg0dB2f2aBfBbBdBeBa0dBb3c0a1gBc",
     "puzzleID": "7172583"
   },
   {
@@ -5488,7 +5488,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #6890913",
     "width": 14,
     "height": 14,
-    "task": "c1Bd2h3a1e1cBdBB2c2eBdBcB3bBd3bBa2dBe2eBaBaBa2aBdBa4aBaBa2e1e1dBaBbBdBbBBc0d3e1c1BBd1cBe1aBh1dB2c",
+    "task": "b1b10cBBBbBBi0Ba20eBgBb0B0BfBBeB1BaBd0i1g1Bd01d00g1i3dBa2BBeBBfBB0BbBgBeBBaB1iBBbB1Bc1Bb0b",
     "puzzleID": "6890913"
   },
   {
@@ -5498,7 +5498,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #6609243",
     "width": 14,
     "height": 14,
-    "task": "d2d2d2aBdB2Bc0eBfBaBd2aBcBeBBdBBcBa2b1BbBe3bBcBd33dBc2b2eBb12bBaBcBBd2BeBc2a2d2a1fBeBcBB2dBa2d1d2d",
+    "task": "gBa10d0a2eBaBB0c1g0BhBi0BhBc1bBd0a1cBbBa2b1Bb3Bb1aBbBcBa2d1b1cBh2Bi1hBBgBcBB2a1e1a1dB0a1g",
     "puzzleID": "6609243"
   },
   {
@@ -5508,7 +5508,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #6327573",
     "width": 14,
     "height": 14,
-    "task": "BcBd1h1dBe2bBf2aBf3cBBcBa1aBaBd2b10dBdBaBc3c4aBf2a2c3cBa1dBdB2bBdBaBaBaBcB1c2f2a1fBb3eBdBh1d2cB",
+    "task": "b1hBd1Bb0dBaBcBf2Bf1eBb0e1a2000bBbBbBeBd1BfBB1bBBBfBBd0e2bBb1bBB1BaBeBbBe3f1BfBc1aBd2bB2dBhBb",
     "puzzleID": "6327573"
   },
   {
@@ -5518,7 +5518,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #6045903",
     "width": 14,
     "height": 14,
-    "task": "dBeB1b1d22dBe1cBBd2dBdBBa1bBd3dBd1aB3dBBb1eBaBaBbB2bBa4aBe2bBBdBBaBdBd2d1bBa2Bd1dBdBBc1eBd2BdBb1Be1d",
+    "task": "d3e0bBe2dBBaBf2f0a11BgB1gB1bBfBbBbBh102fBBfBB0h1bBb1f0bB2g1Bg0B0a0f1f0a10d1eBbBe1d",
     "puzzleID": "6045903"
   },
   {
@@ -5528,7 +5528,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #5764233",
     "width": 14,
     "height": 14,
-    "task": "dBe1Bd11fBa4b01eB0cBdBb3dBaBcB1d02aBd2aBBdBdBd2d23dBd2dBdBBaBdBaB1dBBc0a3d2bBdBcB2eB1b2aBfB1dBBe2d",
+    "task": "a2fBa2eB1f0e1aBBg0dB1bBBBBBi1BBBfBb1j0d0c32c1dBj2b0fBBBBiBBBBBb0Bd1gB1a2e0fB1e0a0fBa",
     "puzzleID": "5764233"
   },
   {
@@ -5538,7 +5538,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #5482563",
     "width": 14,
     "height": 14,
-    "task": "e2Bc2bBd2dBhBc0Be3eBaBaBB1Ba2B1d3a2c3cBdBbBd0B1cBfBc2BBdBbBdBc3c1aBdBB3aB2BBaBa2e2eB2cBhBd2d1bBcBBe",
+    "task": "bBg3bBa3aBcBBBg01dBb1c1bBdBi2n0c1Bb1fBcBBBBc2fBbB1cBn4iBdBbBc2bBd3BgBBBc3a4a1b0gBb",
     "puzzleID": "5482563"
   },
   {
@@ -5548,7 +5548,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #5200893",
     "width": 14,
     "height": 14,
-    "task": "2d1dBgBd3a3gBaBc1g2cBBdBb2aBaBdBBaBBBd2bBg3dB2bBBd2gBb1dBBBaB2d1a1aBb1dB1cBg2c1a2gBa1dBgBd0d2",
+    "task": "BfBhBBhB2a0h1BBkB1c2a2b2a1g2cBBeBc2bBaB1Bf1BBaBb1cBeB1cBg3a2bBa2cBBk0BBh1a1Bh22hBf0",
     "puzzleID": "5200893"
   },
   {
@@ -5558,7 +5558,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #4919223",
     "width": 14,
     "height": 14,
-    "task": "1cBd2b2a1c1c3cB1dBeBd1d1dBaBd1BaBa3d1aBa1cBaBB2dBe1h1eBdBBBa3cBaBa1dBaBaBBdBa2d1dBdBe2dB2cBc1cBaBb2dBc1",
+    "task": "jBc1b1f100aBbBBeBaBd1a2aBBBBaBhBdBcBe3dBg3bBBBbBB1b2g3d0e1cBdBh1aBB00a0a0dBaBeB1b1aB1Bf2b0cBj",
     "puzzleID": "4919223"
   },
   {
@@ -5568,7 +5568,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #4637553",
     "width": 14,
     "height": 14,
-    "task": "e11b2cBfBBc2e2BdBcBBd3bBa2Bb1dBfBBb1aBdBe1bBbBaBBfBBa2bBb2eBd2a1bB3fBdBbBBaBbBdBBc3d22eBcBBfBc2bB1e",
+    "task": "hBl2aBB1aB2a3gBb1c2g1aBgBB0BBBdBBhBe0BBa0aBaBBa2aBaBBBeBh03dBBB1BBgBa0gBcBbBgBa10aB01a4lBh",
     "puzzleID": "4637553"
   },
   {
@@ -5578,7 +5578,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Easy #4355883",
     "width": 14,
     "height": 14,
-    "task": "dBBbBjBf11a2b2c0iBcBBaBd2B1B2cBcBdBa3d2aBcBdBb2BBBb1dBcBa2d3a1d1cBc3BBBBd0aBBcBiBcBb2a1BfBj1bB1d",
+    "task": "hBh21b1cBc0gBb1cBg0b0Ba02a0BBBmBcBi0a1a110Ba1a1i1c0mBBBBa1Ba0Bb1g3c1bBg4c1c1b1Bh0h",
     "puzzleID": "4355883"
   },
   {
@@ -5588,7 +5588,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #4074213",
     "width": 14,
     "height": 14,
-    "task": "cBc2bBc1d1BBc3hBaBdBc11eBBbB1BBe2b2eBdBa2fBBB2bBbBBb4bBBBBfBa2d2e4bBe21BBbBBe2BcBdBaBh2c2B1d0c1bBcBc",
+    "task": "cBb0B1h0BcBcBc10f0a1j1BBf1BB1p0eBc3a2BBBB01BBBBBa3cBeBp11B1f3BBjBa3fB1c0cBc0BhBBBb1c",
     "puzzleID": "4074213"
   },
   {
@@ -5598,7 +5598,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #3792543",
     "width": 14,
     "height": 14,
-    "task": "BaBd2cBc3aBBc2BcBeBa2a1BbBd0e2iBd4bBeBBb3a2b2bB2bBbBdBbBbBBb2b3a2bBBeBb1d2iBe2d1bB1aBa2eBcB1cBBa2c1cBdBaB",
+    "task": "j3j1hBdBcBBB0aBb3Bi0fBB0aBh0aBbBeBb0a1aB01BaBa1bBe0b0aBh1aBBBf0iB3bBaB1B2cBd2h1j0j",
     "puzzleID": "3792543"
   },
   {
@@ -5608,7 +5608,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #3510873",
     "width": 14,
     "height": 14,
-    "task": "f3dBbBfBc3eBdBdB1fBBBBaBb1a1aBaBc3aBa1b1cBgBaBaBaBj3a2a2aBgBcBb1aBa4cBaBa0aBbBaBBBBfB2d3d1eBc4f1bBdBf",
+    "task": "BcBaBd1Bb0j1cBg11fBb0g0dBBBa0dBc3aBaBBb1a1d1BBaBbB1bBaBBBd1aBbB2aBa4cBdBaBBBd0g0bBfB2gBcBjBb1Bd1aBc1",
     "puzzleID": "3510873"
   },
   {
@@ -5618,7 +5618,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #3229203",
     "width": 14,
     "height": 14,
-    "task": "BdBc21d2a1BeB1aBfBdBc2dBBBdBaB12dBa2BBaBcBBc2bB2a3cBcBhBc1c2aBBbBcBBcBaBBBa3d1BBa3dBBBdBcBdBfBa11eBBa1dB1c2d1",
+    "task": "e0i1cBb2cB0e0bBe0bBdBe2cBc0a2h1BBb1aBh2c1d1c2hBaBbB2BhBa0c0cBe0d2bBe0bBeB3cBb0cBiBe",
     "puzzleID": "3229203"
   },
   {
@@ -5628,7 +5628,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #2947533",
     "width": 14,
     "height": 14,
-    "task": "eBd2c1b0c11gBbBd2BaBd1cBBd1Ba2BBBe2BdBBd0BcBd1e0b1eBdBcB2d1BdBBeBBB2aBBd1Bc2d3aBBdBb1gB1c3bBcBdBe",
+    "task": "aBd0f2B1eBgBB1hBgBa2dBaBfBa0e1d3aBBeB2cBBBhBBBc31e1BaBdBe0aBf1a2dBa1g2hB2Bg2eBBBfBdBa",
     "puzzleID": "2947533"
   },
   {
@@ -5638,7 +5638,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #2665863",
     "width": 14,
     "height": 14,
-    "task": "aBe3dBe2dBdBeBaBb2fBa2dBaBdBd2b0a2Ba1aBaBaB3eBaBf2dBfBaBe3Ba3aBaBa11aBb2dBdBaBdBa3f1bBa1e1dBdBe2dBeBa",
+    "task": "h1e1a0B1b0dBbBdBBc1d1hBlBa4dBBc0Bc3b0a1rBaBbBcB1c1BdBaBl3hBdBc1BdBb3d0bB2BaBeBh",
     "puzzleID": "2665863"
   },
   {
@@ -5648,7 +5648,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #2384193",
     "width": 14,
     "height": 14,
-    "task": "dBdBa2f2a22b2c1bBeBBaBe11b1dBBBbBBBe2fBe3aBb3d1bBa2BBBaBbBdBbBaBe1fBe3BBbBBBdBb21e3aB2e1b1cBbB1aBfBaBd1d",
+    "task": "g2aBdBBB1g2aBc2gBh1BhBBB0Bg01BbBBc2iBcBa1b1a1c0iBcB1bB0Bg001BBh1BhBg1c2a3gB1B1d1aBg",
     "puzzleID": "2384193"
   },
   {
@@ -5658,7 +5658,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #2102523",
     "width": 14,
     "height": 14,
-    "task": "e1fBaBdBc2aBdB1BBf3d2cBe3d3a2BbBBcBf2dB2d2cBb3bBb2cBd3Bd3fBc1BbBBa2dBe1c2dBfBBB2d0a1cBdBaBf1e",
+    "task": "gB1e1BeBgBd2B1BBd2cBg2d0o1BBB2dBf1aBBa12a00aBfBdB1B00o2d1gBcBdBBBB1dBgBe11e2Bg",
     "puzzleID": "2102523"
   },
   {
@@ -5668,7 +5668,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #1820853",
     "width": 14,
     "height": 14,
-    "task": "eB1fBb2d1aBcBfBaBb3hBdBBB2cBe1dBB2a3aBbB2fBBf2bBfB2f11b1a2a3BBdBeBcBBB1dBh3b0aBfBcBaBd2bBfB2e",
+    "task": "aBBBa0c0BBeBg3d2fB3aBf10BdBhBa0Ba1iB1bBi0BcB2c10iBbB0iBaB0a1hBdBB1fBa22f0d1gBeBBBc1aBB1a",
     "puzzleID": "1820853"
   },
   {
@@ -5678,7 +5678,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #1539183",
     "width": 14,
     "height": 14,
-    "task": "1dBBc2g2BeBdBcBdBh2a2dBBb2aBa2aBb1Ba2Ba2Bd2e2eBc1b2cBeBeBd12aBBaBBb3a1aBaBb3BdBaBhBdBc2d2eBBgBc2BdB",
+    "task": "e0Bb1Bd2cBg1gBg1aBdBbBc1a0c0e2c0BaBe2hBc2BBB1Bc1h3eBa2Bc3e2cBaBcBb1dBa3g2gBg1c1d1BbBBe",
     "puzzleID": "1539183"
   },
   {
@@ -5688,7 +5688,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #1257513",
     "width": 14,
     "height": 14,
-    "task": "e2Bd0cBdBBa0d2fB1c2aBdBdBdBaBb1eBBd2aBc2b1bBb2BBaBhBaBBBbBb2b2cBaBdBBeBb3a0d2dBdBa2c2BfBd2aB0d2c0dBBe",
+    "task": "i2dB1gBa1cBaBc1Ba2dBBa1dBbBcBBg2aBbBaBgBfBB1lBB0f4gBaBb3a4gB1cBbBdBa1BdBaB1c2aBc0aBgB2dBi",
     "puzzleID": "1257513"
   },
   {
@@ -5698,7 +5698,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #9975842",
     "width": 14,
     "height": 14,
-    "task": "aBb2eBaBBcBcBdBeBBd3c1cBc2BdB11a1aBBaBhBc1d2c1Bf12B1BBfBBcBd2cBhBa2BaBa21Bd1BcBc1c2d1BeBd1cBc1BaBe3b0a",
+    "task": "Bh1d1f2bBBiBbBd01Ba0gBh2b00BgBB2a1BhB1b1d2bBBhBBa3BBgBBBbBh1g0aB12dBb2i0Bb2fBdBhB",
     "puzzleID": "9975842"
   },
   {
@@ -5708,7 +5708,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #9694172",
     "width": 14,
     "height": 14,
-    "task": "BdBB1cBc3Be1b1a2d2dBhBc3aBb2cB1d2dBBcBBeBbBeBb11d2Bb0eBb1eBBcB1d3d1Bc1b2a2c1hBdBdBa1bBeB2c1c2BBdB",
+    "task": "hBj4cBc2f3n3dBd10Bd0a1c11aBeBBcBbBeBB1BBBeBb0c0BeBa12cBa2dBB1d0d0n2f0c2cBj2h",
     "puzzleID": "9694172"
   },
   {
@@ -5718,7 +5718,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #9412502",
     "width": 14,
     "height": 14,
-    "task": "a2bBBd2c2cBeBaBBf2bBaBaBdBb4dBc13aBb3i2e2Bb1Bd1dBdBdBdB2bBBe1i1b2aBBc3dBb1dBaBa2bBfB2aBeBcBcBd2Bb3a",
+    "task": "e2BBb01bBe3pBbBBB1Be0a3b1bBhBBcBeBkBb2h2b1kBe2cBBhBb1bBaBeBBB10bBp1e1bB1bBB1e",
     "puzzleID": "9412502"
   },
   {
@@ -5728,7 +5728,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #9130832",
     "width": 14,
     "height": 14,
-    "task": "fB2bBg2cBBBaB1a1BcBcB1hBbBd1dBe1d2B2bBa2g1dBc112BcBd2gBa1bBB1d2e1dBdBbBh2BcBc22aB2aBB3cBgBbB1f",
+    "task": "B1f1fBf1gBi3cBBg3e12eBaBfBBBa3bBBeBBaBcBb2cBaBBeBBb1aBBBf0aBe21eBgBBc1i2g1fBf1f11",
     "puzzleID": "9130832"
   },
   {
@@ -5738,7 +5738,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #8849162",
     "width": 14,
     "height": 14,
-    "task": "d1d1iBb2aB2g2dBBcBb2bBb2a1a1b0BfBaBaBBaBaBb1hBBf2b3f2BhBb3a2aB2aBaBfB2b2a2aBbBbBbBc2BdBg1Ba4b1iBd1d",
+    "task": "1a0aBcBcBcBb02d0g2lBaBi111aBBjBg01b200hBBh1B0b1BgBj1BaBBBiBaBl2g2d10b1cBcBcBaBa2",
     "puzzleID": "8849162"
   },
   {
@@ -5748,7 +5748,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #8567492",
     "width": 14,
     "height": 14,
-    "task": "f1fBaBe2d2a2dBdBd2BaBc3j11Bc1gBcBc1aB1B2fBaBBaBfBB1BaBcBcBg3cBBBj2c4aB1dBdBd1a2dBeBaBf2f",
+    "task": "cBgBa0b1aBd1gBaBb1Bh1b2c1Ba1bBh1b1bBgBbBg0BaBbBa01gBb0gBbBbBh0b0aB0c3bBhBBb3a3g1dBa2bBa1gBc",
     "puzzleID": "8567492"
   },
   {
@@ -5758,7 +5758,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "14x14 Normal #8285822",
     "width": 14,
     "height": 14,
-    "task": "1c1dBc1c2a1cB2cB0f2d1eBd1Bf3aBBdBf3bBd2BaBBBc2c3b1cBcBBBa12dBb3fBdBBaBfB1d2eBd3fB0cBBcBaBc2c1dBc1",
+    "task": "eBBBeBh2e10aBa0Bf2BfBj2a1b0bBBc1a3kBBaBcBBa32aBBc4aBBkBa2c00b1bBaBjBfBBfB0a1a0Be1hBe01Be",
     "puzzleID": "8285822"
   },
   {
@@ -5768,7 +5768,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #8004152",
     "width": 10,
     "height": 10,
-    "task": "2aBeBcBc1BfBd2c1cBaBB1c3hBcB2BaBcBc1dBfB1c2c1eBa1",
+    "task": "b1c1j1b2dBBa1aBBiBfBb3fBiBBaBaB2dBb0jBc2b",
     "puzzleID": "8004152"
   },
   {
@@ -5778,7 +5778,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #7722482",
     "width": 10,
     "height": 10,
-    "task": "BdBcBa3d2eBb3bB1bBcBBgBhBg2Bc2bBBb3bBe2d3a2cBdB",
+    "task": "eBc1B3gBbBfBbBh12a2j2a2BhBbBfBbBgB21c0e",
     "puzzleID": "7722482"
   },
   {
@@ -5788,7 +5788,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #7440812",
     "width": 10,
     "height": 10,
-    "task": "d2dBc2d2cBeBa2dB0BcBBdBd1dB2c1BBd2aBe1c3dBcBd0d",
+    "task": "b0aB0d2d1dBBdB2iBg1bBb2bBgBi11d2BdBd0dB2aBb",
     "puzzleID": "7440812"
   },
   {
@@ -5798,7 +5798,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #7159142",
     "width": 10,
     "height": 10,
-    "task": "dBdBe2BaBfBb2b2aBe2b1a1bBd1b2a2b1eBa2b0b0f3aBBeBd1d",
+    "task": "1fBk3BBa0cBc0f1BaBaBaBbBBB1b2a1aBa0Bf1cBcBa1BBk1fB",
     "puzzleID": "7159142"
   },
   {
@@ -5808,7 +5808,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6877472",
     "width": 10,
     "height": 10,
-    "task": "eBc1c0eBe3g1c1Ba2Bc1b1b2bBcB2a1BcBgBeBe1cBc2e",
+    "task": "f2bBb0bB1h1b2c02f1cBj0c2fBBc2b1hB1b2bBb0f",
     "puzzleID": "6877472"
   },
   {
@@ -5818,7 +5818,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6595802",
     "width": 10,
     "height": 10,
-    "task": "1cBdBd2a0BBBBdBBcBdBaBcBbBa3f3a4b2c3a3dBc2BdBBBBBaBdBd1c2",
+    "task": "0g1b1d2dBBb2aBbB2f0jBBj2fB0bBa2b2Bd3dBbBgB",
     "puzzleID": "6595802"
   },
   {
@@ -5828,7 +5828,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6314132",
     "width": 10,
     "height": 10,
-    "task": "b1bBb3gBBf3bBBbBa2dBbBc2c02cBcBbBdBa2bB2b0fBBg0b3bBb",
+    "task": "h2dBBa0iBBBb0cBa1a2c2BBhB01c2aBa2cBbBBBi1a11d0h",
     "puzzleID": "6314132"
   },
   {
@@ -5838,7 +5838,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #6032462",
     "width": 10,
     "height": 10,
-    "task": "d0BhBBa1c2Bc3Be1BfBaB1b1aB1aBbBBaBfBBeBBc21c1a0BhB1d",
+    "task": "e1BBb1e0Ba3d1bBBeBb0Be00b1b1bBBeB1b0eB0bBd3aBBeBbBB2e",
     "puzzleID": "6032462"
   },
   {
@@ -5848,7 +5848,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #5750792",
     "width": 10,
     "height": 10,
-    "task": "cBbBfBdBa2d3c0dBaBdBcBBBd2B2c3dBaBd2c3dBa2dBfBb2c",
+    "task": "1BBiBb0a1a1cBh3aBiBbB2bBBb0i0a0hBc0a0a1b0iBBB",
     "puzzleID": "5750792"
   },
   {
@@ -5858,7 +5858,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #5469122",
     "width": 10,
     "height": 10,
-    "task": "BeBa2e1fBdBc1d3bBdB2b3aB3aBb2BdBbBdBcBdBfBe2a2e1",
+    "task": "eBbBc2b10fBaBaBa3gBi1dBi1g3aBa0a2f0Bb2cBbBe",
     "puzzleID": "5469122"
   },
   {
@@ -5868,7 +5868,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #5187452",
     "width": 10,
     "height": 10,
-    "task": "d2jB1d2c0Bb1BBdBBaBc2d1b1d1c1aBBdB22bBBc2d1BjBd",
+    "task": "b1b1iBb1BdBaBaBc0bBa2g2aB2bBBa3gBaBb2cBaBa2d21bBiBb0b",
     "puzzleID": "5187452"
   },
   {
@@ -5878,7 +5878,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4905782",
     "width": 10,
     "height": 10,
-    "task": "aBbBB1a3eBb2a3c2BbBbBd2e2aBa1a2d3aBaBaBeBdBbBbB2cBaBb2eBaBBBbBa",
+    "task": "g1d2BfBBBBB2d1hBBa1a1dBBdBa0aB1hBd11BBB1f1BdBg",
     "puzzleID": "4905782"
   },
   {
@@ -5888,7 +5888,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4624112",
     "width": 10,
     "height": 10,
-    "task": "B1dBgBb0aBa2BaBcB1d11g1Bd21d1Bg2BdBBc2a2Ba2aBbBg1d0B",
+    "task": "aBeBaBhBBa1a0a2c0c0hBBbBfBb12h0cBc0aBa1aB3hBa3e0a",
     "puzzleID": "4624112"
   },
   {
@@ -5898,7 +5898,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4342442",
     "width": 10,
     "height": 10,
-    "task": "eBeBa12aBBBaB2a2e0b3fBdBd1Bd1dBf2bBe2a12a2BBa2BaBeBe",
+    "task": "g1b1BaBaBdBBcBBdBi11n12iBdB1cBBd2a1aBBb2g",
     "puzzleID": "4342442"
   },
   {
@@ -5908,7 +5908,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #4060772",
     "width": 10,
     "height": 10,
-    "task": "BBb1aBa1aBc2a1i2gBb2eBBc1BB3cB1e4b1gBi1aBcBa1aBaBb1B",
+    "task": "hBa0f2b2g0bBd0BBbBbBB0f2BBbBbB21dBbBgBbBf2aBh",
     "puzzleID": "4060772"
   },
   {
@@ -5918,7 +5918,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3779102",
     "width": 10,
     "height": 10,
-    "task": "e2eBb2cB1b2eBgBB0a1cBa2Bd1BaBc1aBBBgBe1b2Bc2bBeBe",
+    "task": "1a0cB1eBBa0bBcB001k1v2k0101cBb2aB1eBBc1a1",
     "puzzleID": "3779102"
   },
   {
@@ -5928,7 +5928,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3497432",
     "width": 10,
     "height": 10,
-    "task": "Bd2c0c1b3eBd2d2cBaBBd1dB1dBd1BaBc3d3dBe3bBcBc2d1",
+    "task": "0b11hBk2b12fBfBbB2d2BbBfBf1Bb1k1h0BbB",
     "puzzleID": "3497432"
   },
   {
@@ -5938,7 +5938,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #3215762",
     "width": 10,
     "height": 10,
-    "task": "Bc2cBb4aBbB11dBdBfBdBaBbBh1b2aBdBf1dBd11Bb3a2bBc2cB",
+    "task": "c1B2eBBBBdBa1aBm3x3mBaBaBdBBB0e2B0c",
     "puzzleID": "3215762"
   },
   {
@@ -5948,7 +5948,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #2934092",
     "width": 10,
     "height": 10,
-    "task": "d21dBeBb2aBcBhB1hBBBB1bB11BBhB1h0cBa1b2e1dB1d",
+    "task": "c1cBa1eB1f2B0f3bBBbBg1B1BB0g1b0BbBfBB1fB1eBa0c0c",
     "puzzleID": "2934092"
   },
   {
@@ -5958,7 +5958,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #2652422",
     "width": 10,
     "height": 10,
-    "task": "dB2d1eBBa1Bd2d1c11e20BBaBf1aBBB1eB1c0dBd11aBBe1d11d",
+    "task": "d1BiBa0jBd11eBfB2BB2Bf2eB1dBj0aBiB1d",
     "puzzleID": "2652422"
   },
   {
@@ -5968,7 +5968,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "10x10 Easy #2370752",
     "width": 10,
     "height": 10,
-    "task": "BcBBcBeBa2d11bBa3a1b1aBeBfBbBfBeBaBb3a2aBbBBdBaBe1c12cB",
+    "task": "g1b1fB1c0a1BaBaBhBBi11iBBhBa2a00a0c30fBbBg",
     "puzzleID": "2370752"
   },
   {
@@ -5978,7 +5978,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #2089082",
     "width": 7,
     "height": 7,
-    "task": "c1d0aBcBh3aBh1cBa0d1c",
+    "task": "b1a0Bb2fBBbBbBcBb0bBBfBbB1a2b",
     "puzzleID": "2089082"
   },
   {
@@ -5988,7 +5988,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1807412",
     "width": 7,
     "height": 7,
-    "task": "iB3b1dBd1aBdBd1bB3i",
+    "task": "h2b2eBb1bBaBb3b2e1bBh",
     "puzzleID": "1807412"
   },
   {
@@ -5998,7 +5998,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1525742",
     "width": 7,
     "height": 7,
-    "task": "h12BBe3dBBaBBd3eB1B1h",
+    "task": "b1b2c1a1f1k1fBa0c2b0b",
     "puzzleID": "1525742"
   },
   {
@@ -6008,7 +6008,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #1244072",
     "width": 7,
     "height": 7,
-    "task": "1a0nB0c1cBcBBnBa2",
+    "task": "b0bBaBgBa3d2BaB2dBa0g0aBb2b",
     "puzzleID": "1244072"
   },
   {
@@ -6018,7 +6018,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #9962401",
     "width": 7,
     "height": 7,
-    "task": "BdBBd3Bw2Bd1Bd2",
+    "task": "a2aBBBe0eBmBe1eBBBa3a",
     "puzzleID": "9962401"
   },
   {
@@ -6028,7 +6028,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #9680731",
     "width": 7,
     "height": 7,
-    "task": "a1aB1eBBh2gBh2BeB1aBa",
+    "task": "gB0cBe2a1g3aBe4cB1g",
     "puzzleID": "9680731"
   },
   {
@@ -6038,7 +6038,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #9399061",
     "width": 7,
     "height": 7,
-    "task": "Ba2e1hBc3e1c2hBeBaB",
+    "task": "fBB2d1a0fBcBf1a1d1BBf",
     "puzzleID": "9399061"
   },
   {
@@ -6048,7 +6048,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #9117391",
     "width": 7,
     "height": 7,
-    "task": "b1BbBg1c2c1BaB0c1cBgBbB1b",
+    "task": "1i12fBb0eBb1f11iB",
     "puzzleID": "9117391"
   },
   {
@@ -6058,7 +6058,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #8835721",
     "width": 7,
     "height": 7,
-    "task": "b2d1h0Ba3i2aBBh2dBb",
+    "task": "a0aBdBd1a1aBd1Ba10dBa1aBd1d1aBa",
     "puzzleID": "8835721"
   },
   {
@@ -6068,7 +6068,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #8554051",
     "width": 7,
     "height": 7,
-    "task": "gB1d1aBd2g1dBaBd2Bg",
+    "task": "2jBbBd0Bg21dBbBj2",
     "puzzleID": "8554051"
   },
   {
@@ -6078,7 +6078,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #8272381",
     "width": 7,
     "height": 7,
-    "task": "bBc1b0a1cBd2a1BaBBaBd2c1a2b0cBb",
+    "task": "c0Bb2hB1m0Bh1b21c",
     "puzzleID": "8272381"
   },
   {
@@ -6088,7 +6088,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7990711",
     "width": 7,
     "height": 7,
-    "task": "Bi3aBcBbBB1e1B2b0cBa1iB",
+    "task": "eBa10cBcBBa2aBeBaBa12cBcB1a1e",
     "puzzleID": "7990711"
   },
   {
@@ -6098,7 +6098,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7709041",
     "width": 7,
     "height": 7,
-    "task": "f1dBaB12aBcBeBc2aBBBa2dBf",
+    "task": "2bBe11aB0uB0a11eBbB",
     "puzzleID": "7709041"
   },
   {
@@ -6108,7 +6108,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7427371",
     "width": 7,
     "height": 7,
-    "task": "j3BbBdBbBaBa2b0d3bBBj",
+    "task": "1b1aBBaBBb1wBb3BaBBa3b1",
     "puzzleID": "7427371"
   },
   {
@@ -6118,7 +6118,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #7145701",
     "width": 7,
     "height": 7,
-    "task": "a2BaB2c1a1cBBe1cBeBBcBa1cB1aBBa",
+    "task": "g1BbBbBBB0mB1B1b2bB1g",
     "puzzleID": "7145701"
   },
   {
@@ -6128,7 +6128,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #6864031",
     "width": 7,
     "height": 7,
-    "task": "2jB1aBaBB1kBB0aBa02jB",
+    "task": "aB0dBe2cBBbBbBb1b31c0eBdBBa",
     "puzzleID": "6864031"
   },
   {
@@ -6138,7 +6138,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #6582361",
     "width": 7,
     "height": 7,
-    "task": "c11cBb1aBfBg1f0aBb2cB1c",
+    "task": "BBc2kBc0bBb2cBk3cBB",
     "puzzleID": "6582361"
   },
   {
@@ -6148,7 +6148,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #6300691",
     "width": 7,
     "height": 7,
-    "task": "1cBj3c1aBe1a3cBj1cB",
+    "task": "c0cBb0BdBo3d01bBcBc",
     "puzzleID": "6300691"
   },
   {
@@ -6158,7 +6158,7 @@ window.OFFLINE_PUZZLE_LIBRARY = [
     "title": "7x7 Easy #6019021",
     "width": 7,
     "height": 7,
-    "task": "d1Bb2dBhBc3hBd3b2Bd",
+    "task": "a0BBg1BaBg3cBg0a21gB1Ba",
     "puzzleID": "6019021"
   }
 ];

@@ -1003,19 +1003,22 @@ class LightUpApp {
   isOverpopulatedSavedTask(task, width, height) {
     if (!task || !width || !height || width * height < 400) return false;
     let clues = 0;
+    let zeros = 0;
     let walls = 0;
     for (let i = 0; i < task.length; i++) {
       const ch = task[i];
       if (ch >= '0' && ch <= '4') {
         clues++;
         walls++;
+        if (ch === '0') zeros++;
       } else if (ch === 'B') {
         walls++;
       }
     }
     const area = width * height;
-    // Invalidate legacy boards that were either over-numbered (>14% clues) or under-walled (<25% total walls)
-    return clues > Math.floor(area * 0.14) || walls < Math.floor(area * 0.25);
+    // Invalidate legacy boards that were over-numbered (>14% clues), ultra-sparse (<18% walls),
+    // or generated before 0-clue rebalancing (<14% 0s among clues)
+    return clues > Math.floor(area * 0.14) || walls < Math.floor(area * 0.18) || (clues >= 20 && (zeros / clues) < 0.14);
   }
 
   loadCategoryPuzzle(cat, diff, forceNew = false) {
@@ -1322,9 +1325,11 @@ class LightUpApp {
 
   getBulbSVG() {
     return `<svg class="bulb-icon-svg" viewBox="0 0 24 24">
-      <path class="bulb-base" d="M9.5 17.2h5v2.3a1.5 1.5 0 0 1-1.5 1.5h-2a1.5 1.5 0 0 1-1.5-1.5v-2.3z"/>
-      <path class="bulb-glass" d="M12 2.8c-3.8 0-6.8 2.9-6.8 6.6 0 2.4 1.3 4.5 3.2 5.7.7.5 1.1 1.2 1.1 2.1h5c0-.9.4-1.6 1.1-2.1 1.9-1.2 3.2-3.3 3.2-5.7 0-3.7-3-6.6-6.8-6.6z"/>
-      <path class="bulb-filament" d="M10.3 17v-4.2c0-1.4 3.4-1.4 3.4 0V17"/>
+      <path class="bulb-glass" d="M12 2.4c-3.95 0-7.1 3.05-7.1 6.85 0 2.38 1.24 4.35 2.86 5.82.72.65 1.24 1.48 1.34 2.43h5.8c.1-.95.62-1.78 1.34-2.43 1.62-1.47 2.86-3.44 2.86-5.82 0-3.8-3.15-6.85-7.1-6.85z"/>
+      <path class="bulb-outline" d="M12 2.4c-3.95 0-7.1 3.05-7.1 6.85 0 2.38 1.24 4.35 2.86 5.82.72.65 1.24 1.48 1.34 2.43h5.8c.1-.95.62-1.78 1.34-2.43 1.62-1.47 2.86-3.44 2.86-5.82 0-3.8-3.15-6.85-7.1-6.85z"/>
+      <path class="bulb-shine" d="M12.4 5.3c1.85.15 3.3 1.55 3.45 3.4"/>
+      <rect class="bulb-base" x="9.1" y="17.5" width="5.8" height="2.6" rx="0.8"/>
+      <path class="bulb-tip" d="M10.3 20.6h3.4a1.7 1.7 0 0 1-3.4 0z"/>
     </svg>`;
   }
 
@@ -1459,9 +1464,10 @@ class LightUpApp {
 
     if (drawStyle === 'cycle') {
       // empty -> bulb -> cross -> empty
+      // Never drag-paint bulbs on mouse movement during a click; only allow drag-sweeping crosses or erasing
       if (!this.bulbs.has(key) && !this.crosses.has(key)) {
         this.setCellState(r, c, 'bulb');
-        this.dragAction = 'bulb';
+        this.dragAction = null;
       } else if (this.bulbs.has(key)) {
         this.setCellState(r, c, 'cross');
         this.dragAction = 'cross';
@@ -1475,7 +1481,7 @@ class LightUpApp {
         this.dragAction = 'erase';
       } else {
         this.setCellState(r, c, 'bulb');
-        this.dragAction = 'bulb';
+        this.dragAction = null;
       }
     } else if (drawStyle === 'cross') {
       if (this.crosses.has(key)) {
@@ -1523,6 +1529,20 @@ class LightUpApp {
     this.applyDragToCell(r, c);
   }
 
+  wouldClashWithExistingBulb(r, c) {
+    const dirs = [[0, -1], [0, 1], [-1, 0], [1, 0]];
+    for (const [dr, dc] of dirs) {
+      let nr = r + dr;
+      let nc = c + dc;
+      while (nr >= 0 && nr < this.height && nc >= 0 && nc < this.width && this.board[nr] && this.board[nr][nc] === -1) {
+        if (this.bulbs.has(`${nr},${nc}`)) return true;
+        nr += dr;
+        nc += dc;
+      }
+    }
+    return false;
+  }
+
   applyDragToCell(r, c) {
     if (this.board[r][c] !== -1) return;
     const key = `${r},${c}`;
@@ -1530,7 +1550,7 @@ class LightUpApp {
     this.lastDragCell = key;
 
     if (this.dragAction === 'bulb') {
-      if (!this.bulbs.has(key)) {
+      if (!this.bulbs.has(key) && !this.wouldClashWithExistingBulb(r, c)) {
         this.setCellState(r, c, 'bulb');
       }
     } else if (this.dragAction === 'cross') {

@@ -1,4 +1,4 @@
-const CACHE_NAME = 'light-up-offline-v28';
+const CACHE_NAME = 'light-up-offline-v29';
 const ASSETS = [
   './',
   './index.html',
